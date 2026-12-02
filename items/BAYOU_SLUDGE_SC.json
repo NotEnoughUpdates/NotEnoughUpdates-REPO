@@ -14,17 +14,17 @@
   "internalname": "BAYOU_SLUDGE_SC",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Bayou_Sludge"
   ],
   "recipes": [
     {
-      "level": 64,
-      "coins": 96,
-      "fishing_xp": 960,
-      "xp": 96,
+      "level": 12,
+      "coins": 18,
+      "fishing_xp": 180,
+      "xp": 18,
       "name": "§2Bayou Sludge",
       "render": "Slime",
       "panorama": "fishing_1",
@@ -37,12 +37,20 @@
       ],
       "drops": [
         {
+          "id": "RAW_FISH-3:32",
+          "chance": "100%"
+        },
+        {
           "id": "WATER_LILY:32",
           "chance": "100%"
         },
         {
           "id": "SLIME_BALL:32",
           "chance": "100%"
+        },
+        {
+          "id": "ENCHANTED_PUFFERFISH",
+          "chance": "20%"
         },
         {
           "id": "ENCHANTED_SLIME_BALL",
@@ -79,15 +87,19 @@
       ]
     },
     {
-      "level": 29,
-      "coins": 43,
-      "fishing_xp": 435,
-      "xp": 44,
+      "level": 1,
+      "coins": 1,
+      "fishing_xp": 25,
+      "xp": 1,
       "name": "§2Bayou Sludgling",
       "render": "Slime",
       "panorama": "fishing_1",
       "type": "drops",
       "drops": [
+        {
+          "id": "RAW_FISH-3:32",
+          "chance": "100%"
+        },
         {
           "id": "WATER_LILY:32",
           "chance": "100%"
@@ -95,6 +107,10 @@
         {
           "id": "SLIME_BALL:32",
           "chance": "100%"
+        },
+        {
+          "id": "ENCHANTED_PUFFERFISH",
+          "chance": "20%"
         },
         {
           "id": "ENCHANTED_SLIME_BALL",
