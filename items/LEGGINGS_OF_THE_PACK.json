@@ -29,16 +29,21 @@
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Leggings_of_the_Pack"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_MUTTON:32",
-    "A2": "GOLDEN_TOOTH:1",
-    "A3": "ENCHANTED_MUTTON:32",
-    "B1": "ENCHANTED_MUTTON:32",
-    "B2": "",
-    "B3": "ENCHANTED_MUTTON:32",
-    "C1": "ENCHANTED_MUTTON:32",
-    "C2": "",
-    "C3": "ENCHANTED_MUTTON:32"
-  },
-  "slayer_req": "WOLF_6"
+  "slayer_req": "WOLF_6",
+  "recipes": [
+    {
+      "A1": "WOLF_TOOTH:32",
+      "A2": "ENCHANTED_MUTTON:16",
+      "A3": "WOLF_TOOTH:32",
+      "B1": "ENCHANTED_MUTTON:16",
+      "B2": "GROWTH_LEGGINGS:1",
+      "B3": "ENCHANTED_MUTTON:16",
+      "C1": "WOLF_TOOTH:32",
+      "C2": "ENCHANTED_MUTTON:16",
+      "C3": "WOLF_TOOTH:32",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "LEGGINGS_OF_THE_PACK"
+    }
+  ]
 }

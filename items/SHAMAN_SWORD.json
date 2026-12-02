@@ -1,15 +1,13 @@
 {
   "itemid": "minecraft:iron_sword",
   "displayname": "§5Shaman Sword",
-  "nbttag": "{ExtraAttributes:{id:\"SHAMAN_SWORD\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/slayer/wolf/weapons/shaman_sword\",Unbreakable:1B,display:{Lore:[0:\"§7Damage: §c+100\",1:\"§7Strength: §c+20\",2:\"§7Speed: §f+5\",3:\"\",4:\"§7Add §c+10 Damage §7to this weapon per\",5:\"§dWolf Slayer §7level you have.\",6:\"§7Deal §c+100%  Damage §7to Wolves.\",7:\"§7Take §c-20%  Damage §7from §a Animals§7.\",8:\"§7Grants §3+30☯ Combat Wisdom §7towards\",9:\"§a Animals§7.\",10:\"\",11:\"§6Ability: ME SMASH HEAD §e§lRIGHT CLICK\",12:\"§7Bonk a §fWolf Slayer Boss§7, removing half of its\",13:\"§cBloodfrenzy §7and interrupting its §cHowl §7ability.\",14:\"§7Deals §c150,000 §7damage increased by §c10% §7per\",15:\"§cBloodfrenzy §7stack removed.\",16:\"§8Mana Cost: §b150\",17:\"§8Cooldown: §a2s §8(per Bloodfrenzy)\",18:\"\",19:\"§8This item can be reforged!\",20:\"§4☠ §cRequires §5Wolf Slayer 4§c.\",21:\"§5§lEPIC SLAYER SWORD\"],Name:\"§5Shaman Sword\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"SHAMAN_SWORD\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/slayer/wolf/weapons/shaman_sword\",Unbreakable:1B,display:{Lore:[0:\"§7Damage: §c+100\",1:\"§7Strength: §c+20\",2:\"§7Speed: §f+5\",3:\"\",4:\"§7Deal §c+100%  Damage §7to Wolves.\",5:\"§7Take §c-20%  Damage §7from §a Animals§7.\",6:\"§7Grants §3+30☯ Combat Wisdom §7towards\",7:\"§a Animals§7.\",8:\"\",9:\"§6Ability: ME SMASH HEAD §e§lRIGHT CLICK\",10:\"§7Bonk a §fWolf Slayer Boss§7, removing half of its\",11:\"§4 Bloodfrenzy §7and interrupting its §cHowl\",12:\"§7ability. Deals §c150,750 §7damage increased by §c10%\",13:\"§7per §4 Bloodfrenzy §7stack removed.\",14:\"§8Mana Cost: §b150\",15:\"§8Cooldown: §a2s §8(per §4 Bloodfrenzy§8)\",16:\"\",17:\"§6Ability: Pack Mentality\",18:\"§7Deal §c+100%  Damage §7against wolves\",19:\"§7when wearing a full set of §9Armor of\",20:\"§9the Pack§7, §5Mastiff Armor §7or §6Wolfhound\",21:\"§6Armor§7.\",22:\"\",23:\"§8This item can be reforged!\",24:\"§4☠ §cRequires §5Wolf Slayer 4§c.\",25:\"§5§lEPIC SLAYER SWORD\"],Name:\"§5Shaman Sword\"}}",
   "damage": 0,
   "lore": [
     "§7Damage: §c+100",
     "§7Strength: §c+20",
     "§7Speed: §f+5",
     "",
-    "§7Add §c+10 Damage §7to this weapon per",
-    "§dWolf Slayer §7level you have.",
     "§7Deal §c+100%  Damage §7to Wolves.",
     "§7Take §c-20%  Damage §7from §a Animals§7.",
     "§7Grants §3+30☯ Combat Wisdom §7towards",
@@ -17,11 +15,17 @@
     "",
     "§6Ability: ME SMASH HEAD §e§lRIGHT CLICK",
     "§7Bonk a §fWolf Slayer Boss§7, removing half of its",
-    "§cBloodfrenzy §7and interrupting its §cHowl §7ability.",
-    "§7Deals §c150,000 §7damage increased by §c10% §7per",
-    "§cBloodfrenzy §7stack removed.",
+    "§4 Bloodfrenzy §7and interrupting its §cHowl",
+    "§7ability. Deals §c150,750 §7damage increased by §c10%",
+    "§7per §4 Bloodfrenzy §7stack removed.",
     "§8Mana Cost: §b150",
-    "§8Cooldown: §a2s §8(per Bloodfrenzy)",
+    "§8Cooldown: §a2s §8(per §4 Bloodfrenzy§8)",
+    "",
+    "§6Ability: Pack Mentality",
+    "§7Deal §c+100%  Damage §7against wolves",
+    "§7when wearing a full set of §9Armor of",
+    "§9the Pack§7, §5Mastiff Armor §7or §6Wolfhound",
+    "§6Armor§7.",
     "",
     "§8This item can be reforged!",
     "§4☠ §cRequires §5Wolf Slayer 4§c.",
@@ -30,21 +34,26 @@
   "internalname": "SHAMAN_SWORD",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 44.2.0-dev+mc26.2+g8fc86f6b",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Shaman_Sword"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "GOLDEN_TOOTH:2",
-    "A3": "",
-    "B1": "",
-    "B2": "ENCHANTED_IRON:8",
-    "B3": "",
-    "C1": "",
-    "C2": "ENCHANTED_BONE:4",
-    "C3": ""
-  },
-  "slayer_req": "WOLF_3"
+  "slayer_req": "WOLF_3",
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "GOLDEN_TOOTH:2",
+      "A3": "",
+      "B1": "",
+      "B2": "ENCHANTED_IRON:64",
+      "B3": "",
+      "C1": "",
+      "C2": "EDIBLE_MACE:1",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "SHAMAN_SWORD"
+    }
+  ]
 }
