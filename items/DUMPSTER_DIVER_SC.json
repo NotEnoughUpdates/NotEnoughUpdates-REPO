@@ -14,17 +14,17 @@
   "internalname": "DUMPSTER_DIVER_SC",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Dumpster_Diver"
   ],
   "recipes": [
     {
-      "level": 21,
-      "coins": 21,
-      "fishing_xp": 210,
-      "xp": 26,
+      "level": 8,
+      "coins": 8,
+      "fishing_xp": 80,
+      "xp": 9,
       "name": "§2Dumpster Diver",
       "render": "@neurepo:mobs/dumpster_diver.json",
       "panorama": "fishing_1",
@@ -35,6 +35,10 @@
         "§7- §bFished from water"
       ],
       "drops": [
+        {
+          "id": "RAW_FISH-3:2",
+          "chance": "100%"
+        },
         {
           "id": "WATER_LILY:2",
           "chance": "100%"
