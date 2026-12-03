@@ -14,22 +14,27 @@
     "§a§lUNCOMMON ACCESSORY"
   ],
   "internalname": "EMERALD_RING",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Emerald V",
+  "clickcommand": "",
+  "crafttext": "Requires: Emerald VII",
   "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Emerald_Ring"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_EMERALD:4",
-    "A2": "ENCHANTED_EMERALD:4",
-    "A3": "ENCHANTED_EMERALD:4",
-    "B1": "ENCHANTED_EMERALD:4",
-    "B2": "",
-    "B3": "ENCHANTED_EMERALD:4",
-    "C1": "ENCHANTED_EMERALD:4",
-    "C2": "ENCHANTED_EMERALD:4",
-    "C3": "ENCHANTED_EMERALD:4"
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_EMERALD:8",
+      "A2": "ENCHANTED_EMERALD:8",
+      "A3": "ENCHANTED_EMERALD:8",
+      "B1": "ENCHANTED_EMERALD:8",
+      "B2": "EMERALD_TALISMAN:1",
+      "B3": "ENCHANTED_EMERALD:8",
+      "C1": "ENCHANTED_EMERALD:8",
+      "C2": "ENCHANTED_EMERALD:8",
+      "C3": "ENCHANTED_EMERALD:8",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "EMERALD_RING"
+    }
+  ]
 }

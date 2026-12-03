@@ -17,8 +17,24 @@
   ],
   "internalname": "OXIDIZED_POCKET_LIGHTNING_ROD",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Copper Ingot IX",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "A1": "ENCHANTED_COPPER_BLOCK:8",
+      "A2": "ENCHANTED_COPPER_BLOCK:8",
+      "A3": "ENCHANTED_COPPER_BLOCK:8",
+      "B1": "ENCHANTED_COPPER_BLOCK:8",
+      "B2": "WEATHERED_POCKET_LIGHTNING_ROD:1",
+      "B3": "ENCHANTED_COPPER_BLOCK:8",
+      "C1": "ENCHANTED_COPPER_BLOCK:8",
+      "C2": "ENCHANTED_COPPER_BLOCK:8",
+      "C3": "ENCHANTED_COPPER_BLOCK:8",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "OXIDIZED_POCKET_LIGHTNING_ROD"
+    }
+  ]
 }

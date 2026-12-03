@@ -23,8 +23,24 @@
   ],
   "internalname": "SLIMERALD",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Emerald IV",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "A1": "ENCHANTED_EMERALD:1",
+      "A2": "ENCHANTED_EMERALD:1",
+      "A3": "ENCHANTED_EMERALD:1",
+      "B1": "ENCHANTED_EMERALD:1",
+      "B2": "ENCHANTED_SLIME_BALL:1",
+      "B3": "ENCHANTED_EMERALD:1",
+      "C1": "ENCHANTED_EMERALD:1",
+      "C2": "ENCHANTED_EMERALD:1",
+      "C3": "ENCHANTED_EMERALD:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "SLIMERALD"
+    }
+  ]
 }

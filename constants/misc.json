@@ -49,7 +49,7 @@
   "area_names": {
     "dynamic": "Private Island",
     "hub": "Hub",
-    "mining_1": "Gold Mine",
+    "mining_1": "Golemforge",
     "mining_2": "Deep Caverns",
     "mining_3": "Dwarven Mines",
     "combat_1": "Spider's Den",
@@ -3199,6 +3199,10 @@
     "ARTIFACT_OF_COINS": [
       "RELIC_OF_COINS"
     ],
+    "EMERALD_TALISMAN": [
+      "EMERALD_RING",
+      "EMERALD_ARTIFACT"
+    ],
     "EMERALD_RING": [
       "EMERALD_ARTIFACT"
     ],
@@ -4913,6 +4917,21 @@
     ],
     "BAIT_RING": [
       "BAIT_ARTIFACT"
+    ],
+    "EXPERIENCE_RING": [
+      "EXPERIENCE_ARTIFACT"
+    ],
+    "POCKET_LIGHTNING_ROD": [
+      "EXPOSED_POCKET_LIGHTNING_ROD",
+      "WEATHERED_POCKET_LIGHTNING_ROD",
+      "OXIDIZED_POCKET_LIGHTNING_ROD"
+    ],
+    "EXPOSED_POCKET_LIGHTNING_ROD": [
+      "WEATHERED_POCKET_LIGHTNING_ROD",
+      "OXIDIZED_POCKET_LIGHTNING_ROD"
+    ],
+    "WEATHERED_POCKET_LIGHTNING_ROD": [
+      "OXIDIZED_POCKET_LIGHTNING_ROD"
     ]
   },
   "ignored_talisman": [
@@ -5265,7 +5284,8 @@
     "COD_GENERATOR": 12,
     "PUFFERFISH_GENERATOR": 11,
     "TROPICAL_FISH_GENERATOR": 11,
-    "SALMON_GENERATOR": 11
+    "SALMON_GENERATOR": 11,
+    "COPPER_GENERATOR": 11
   },
   "credits": {
     "itemid": "writable_book",

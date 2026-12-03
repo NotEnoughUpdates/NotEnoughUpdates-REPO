@@ -14,22 +14,27 @@
     "§9§lRARE CHESTPLATE"
   ],
   "internalname": "GOLEM_ARMOR_CHESTPLATE",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Iron Ingot VI",
+  "clickcommand": "",
+  "crafttext": "Requires: Iron Ingot IV",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Chestplate"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_IRON:10",
-    "A2": "",
-    "A3": "ENCHANTED_IRON:10",
-    "B1": "ENCHANTED_IRON:10",
-    "B2": "ENCHANTED_IRON:10",
-    "B3": "ENCHANTED_IRON:10",
-    "C1": "ENCHANTED_IRON:10",
-    "C2": "ENCHANTED_IRON:10",
-    "C3": "ENCHANTED_IRON:10"
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_IRON:1",
+      "A2": "",
+      "A3": "ENCHANTED_IRON:1",
+      "B1": "ENCHANTED_IRON:1",
+      "B2": "ENCHANTED_IRON:1",
+      "B3": "ENCHANTED_IRON:1",
+      "C1": "ENCHANTED_IRON:1",
+      "C2": "ENCHANTED_IRON:1",
+      "C3": "ENCHANTED_IRON:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "GOLEM_ARMOR_CHESTPLATE"
+    }
+  ]
 }

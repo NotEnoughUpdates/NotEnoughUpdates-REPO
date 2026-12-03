@@ -17,8 +17,24 @@
   ],
   "internalname": "WEATHERED_POCKET_LIGHTNING_ROD",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Copper Ingot VIII",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "A1": "ENCHANTED_COPPER_BLOCK:2",
+      "A2": "ENCHANTED_COPPER_BLOCK:2",
+      "A3": "ENCHANTED_COPPER_BLOCK:2",
+      "B1": "ENCHANTED_COPPER_BLOCK:2",
+      "B2": "EXPOSED_POCKET_LIGHTNING_ROD:1",
+      "B3": "ENCHANTED_COPPER_BLOCK:2",
+      "C1": "ENCHANTED_COPPER_BLOCK:2",
+      "C2": "ENCHANTED_COPPER_BLOCK:2",
+      "C3": "ENCHANTED_COPPER_BLOCK:2",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "WEATHERED_POCKET_LIGHTNING_ROD"
+    }
+  ]
 }

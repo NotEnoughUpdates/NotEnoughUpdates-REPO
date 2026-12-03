@@ -16,22 +16,27 @@
     "§6§lLEGENDARY"
   ],
   "internalname": "ENCHANTED_TIME_CLOCK",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Gold Ingot X",
+  "clickcommand": "",
+  "crafttext": "Requires: Gold Ingot IX",
   "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clock"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "ENCHANTED_GOLD_BLOCK:32",
-    "A3": "",
-    "B1": "HIGHLITE:32",
-    "B2": "ENCHANTED_REDSTONE_BLOCK:64",
-    "B3": "HIGHLITE:32",
-    "C1": "",
-    "C2": "ENCHANTED_GOLD_BLOCK:32",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "ENCHANTED_GOLD_BLOCK:32",
+      "A3": "",
+      "B1": "HIGHLITE:32",
+      "B2": "ENCHANTED_REDSTONE_BLOCK:64",
+      "B3": "HIGHLITE:32",
+      "C1": "",
+      "C2": "ENCHANTED_GOLD_BLOCK:32",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "ENCHANTED_TIME_CLOCK"
+    }
+  ]
 }

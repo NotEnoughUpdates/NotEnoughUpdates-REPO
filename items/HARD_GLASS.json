@@ -10,22 +10,27 @@
     "§f§lCOMMON"
   ],
   "internalname": "HARD_GLASS",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Sand VII",
-  "modver": "Firmament 3.2.0-dev+mc1.21.5+g0b9d5bd",
+  "clickcommand": "",
+  "crafttext": "Requires: Sand IV",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Hard_Glass"
   ],
-  "recipe": {
-    "A1": "COAL:1",
-    "A2": "COAL:1",
-    "A3": "COAL:1",
-    "B1": "COAL:1",
-    "B2": "ENCHANTED_SAND:1",
-    "B3": "COAL:1",
-    "C1": "COAL:1",
-    "C2": "COAL:1",
-    "C3": "COAL:1"
-  }
+  "recipes": [
+    {
+      "A1": "COAL:1",
+      "A2": "COAL:1",
+      "A3": "COAL:1",
+      "B1": "COAL:1",
+      "B2": "ENCHANTED_SAND:1",
+      "B3": "COAL:1",
+      "C1": "COAL:1",
+      "C2": "COAL:1",
+      "C3": "COAL:1",
+      "type": "crafting",
+      "count": 8,
+      "overrideOutputId": "HARD_GLASS"
+    }
+  ]
 }

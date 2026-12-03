@@ -13,21 +13,26 @@
   ],
   "internalname": "MAGNETIC_TALISMAN",
   "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Emerald III",
+  "crafttext": "Requires: Redstone Dust VIII",
   "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Magnetic_Talisman"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "EMERALD:32",
-    "A3": "",
-    "B1": "EMERALD:32",
-    "B2": "REDSTONE:32",
-    "B3": "EMERALD:32",
-    "C1": "",
-    "C2": "EMERALD:32",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_REDSTONE_BLOCK:1",
+      "A2": "ENCHANTED_REDSTONE_BLOCK:1",
+      "A3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "B1": "ENCHANTED_REDSTONE_BLOCK:1",
+      "B2": "",
+      "B3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "C1": "ENCHANTED_REDSTONE_BLOCK:1",
+      "C2": "",
+      "C3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "MAGNETIC_TALISMAN"
+    }
+  ]
 }

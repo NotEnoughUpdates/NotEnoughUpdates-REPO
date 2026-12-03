@@ -17,21 +17,26 @@
   ],
   "internalname": "LARGE_MINING_SACK",
   "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Coal IX",
+  "crafttext": "Requires: Coal VIII",
   "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Large_Mining_Sack"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_COAL:8",
-    "A2": "ENCHANTED_COAL:8",
-    "A3": "ENCHANTED_COAL:8",
-    "B1": "ENCHANTED_COAL:8",
-    "B2": "MEDIUM_MINING_SACK:1",
-    "B3": "ENCHANTED_COAL:8",
-    "C1": "ENCHANTED_COAL:8",
-    "C2": "ENCHANTED_COAL:8",
-    "C3": "ENCHANTED_COAL:8"
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_COAL:8",
+      "A2": "ENCHANTED_COAL:8",
+      "A3": "ENCHANTED_COAL:8",
+      "B1": "ENCHANTED_COAL:8",
+      "B2": "MEDIUM_MINING_SACK:1",
+      "B3": "ENCHANTED_COAL:8",
+      "C1": "ENCHANTED_COAL:8",
+      "C2": "ENCHANTED_COAL:8",
+      "C3": "ENCHANTED_COAL:8",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "LARGE_MINING_SACK"
+    }
+  ]
 }

@@ -17,22 +17,27 @@
     "§9§lRARE SWORD"
   ],
   "internalname": "GOLEM_SWORD",
-  "clickcommand": "viewrecipe",
+  "clickcommand": "",
   "crafttext": "Requires: Iron Ingot VIII",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Golem_Sword"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "ENCHANTED_IRON_BLOCK:1",
-    "A3": "",
-    "B1": "",
-    "B2": "ENCHANTED_IRON_BLOCK:1",
-    "B3": "",
-    "C1": "",
-    "C2": "STICK:1",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "ENCHANTED_IRON_BLOCK:1",
+      "A3": "",
+      "B1": "",
+      "B2": "ENCHANTED_IRON_BLOCK:1",
+      "B3": "",
+      "C1": "",
+      "C2": "STICK:1",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "GOLEM_SWORD"
+    }
+  ]
 }

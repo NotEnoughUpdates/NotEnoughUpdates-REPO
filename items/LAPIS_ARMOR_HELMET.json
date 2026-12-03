@@ -1,26 +1,41 @@
 {
   "itemid": "minecraft:sea_lantern",
-  "displayname": "§aLapis Armor Helmet",
-  "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_HELMET\"},HideFlags:254,ItemModel:\"minecraft:sea_lantern\",display:{Lore:[0:\"§7Defense: §a+25\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+2\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§4❣ §cRequires §aMining Skill 5§c.\",9:\"§a§lUNCOMMON HELMET\"],Name:\"§aLapis Armor Helmet\"}}",
+  "displayname": "§aLapis Helmet",
+  "nbttag": "{ExtraAttributes:{id:\"LAPIS_ARMOR_HELMET\"},HideFlags:254,ItemModel:\"minecraft:sea_lantern\",display:{Lore:[0:\"§7Defense: §a+25\",1:\"§7Mining Speed: §6+20\",2:\"§7Mining Fortune: §6+10\",3:\"\",4:\"§6Piece Bonus: Magnetic\",5:\"§7Earn §a+50% XP Orbs §7from mining.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON HELMET\"],Name:\"§aLapis Helmet\"}}",
   "damage": 0,
   "lore": [
     "§7Defense: §a+25",
     "§7Mining Speed: §6+20",
-    "§7Mining Fortune: §6+2",
+    "§7Mining Fortune: §6+10",
     "",
     "§6Piece Bonus: Magnetic",
     "§7Earn §a+50% XP Orbs §7from mining.",
     "",
     "§8This item can be reforged!",
-    "§4❣ §cRequires §aMining Skill 5§c.",
     "§a§lUNCOMMON HELMET"
   ],
   "internalname": "LAPIS_ARMOR_HELMET",
   "clickcommand": "",
-  "crafttext": "",
-  "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
+  "crafttext": "Requires: Lapis Lazuli III",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Helmet"
+  ],
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "ENCHANTED_LAPIS_LAZULI:1",
+      "A3": "",
+      "B1": "ENCHANTED_LAPIS_LAZULI:1",
+      "B2": "MINER_OUTFIT_HELMET:1",
+      "B3": "ENCHANTED_LAPIS_LAZULI:1",
+      "C1": "",
+      "C2": "ENCHANTED_LAPIS_LAZULI:1",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "LAPIS_ARMOR_HELMET"
+    }
   ]
 }

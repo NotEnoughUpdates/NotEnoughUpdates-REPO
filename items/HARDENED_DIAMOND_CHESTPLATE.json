@@ -14,22 +14,27 @@
     "§9§lRARE CHESTPLATE"
   ],
   "internalname": "HARDENED_DIAMOND_CHESTPLATE",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Diamond VII",
+  "clickcommand": "",
+  "crafttext": "Requires: Diamond V",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Hardened_Diamond_Chestplate"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_DIAMOND:1",
-    "A2": "",
-    "A3": "ENCHANTED_DIAMOND:1",
-    "B1": "ENCHANTED_DIAMOND:1",
-    "B2": "ENCHANTED_DIAMOND:1",
-    "B3": "ENCHANTED_DIAMOND:1",
-    "C1": "ENCHANTED_DIAMOND:1",
-    "C2": "ENCHANTED_DIAMOND:1",
-    "C3": "ENCHANTED_DIAMOND:1"
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_DIAMOND:1",
+      "A2": "",
+      "A3": "ENCHANTED_DIAMOND:1",
+      "B1": "ENCHANTED_DIAMOND:1",
+      "B2": "ENCHANTED_DIAMOND:1",
+      "B3": "ENCHANTED_DIAMOND:1",
+      "C1": "ENCHANTED_DIAMOND:1",
+      "C2": "ENCHANTED_DIAMOND:1",
+      "C3": "ENCHANTED_DIAMOND:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "HARDENED_DIAMOND_CHESTPLATE"
+    }
+  ]
 }

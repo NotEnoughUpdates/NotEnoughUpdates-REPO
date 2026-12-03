@@ -14,8 +14,24 @@
   ],
   "internalname": "LAZULIAN_BRAIN",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Lapis Lazuli VI",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "A1": "ENCHANTED_LAPIS_LAZULI:32",
+      "A2": "ENCHANTED_ROTTEN_FLESH:1",
+      "A3": "ENCHANTED_LAPIS_LAZULI:32",
+      "B1": "ENCHANTED_ROTTEN_FLESH:1",
+      "B2": "ENCHANTED_LAPIS_LAZULI:32",
+      "B3": "ENCHANTED_ROTTEN_FLESH:1",
+      "C1": "ENCHANTED_LAPIS_LAZULI:32",
+      "C2": "ENCHANTED_ROTTEN_FLESH:1",
+      "C3": "ENCHANTED_LAPIS_LAZULI:32",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "LAZULIAN_BRAIN"
+    }
+  ]
 }

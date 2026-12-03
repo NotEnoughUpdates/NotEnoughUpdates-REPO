@@ -18,8 +18,24 @@
   ],
   "internalname": "SMELTING_TALISMAN",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Coal I",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "A1": "COAL:4",
+      "A2": "COAL:4",
+      "A3": "COAL:4",
+      "B1": "COAL:4",
+      "B2": "",
+      "B3": "COAL:4",
+      "C1": "COAL:4",
+      "C2": "COAL:4",
+      "C3": "COAL:4",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "SMELTING_TALISMAN"
+    }
+  ]
 }

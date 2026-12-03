@@ -15,8 +15,24 @@
   ],
   "internalname": "ANOMALY_DETECTOR",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Iron Ingot VI",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "A1": "ENCHANTED_IRON:8",
+      "A2": "ENCHANTED_IRON:8",
+      "A3": "ENCHANTED_IRON:8",
+      "B1": "ENCHANTED_IRON:8",
+      "B2": "ENCHANTED_COPPER_INGOT:8",
+      "B3": "ENCHANTED_IRON:8",
+      "C1": "ENCHANTED_IRON:8",
+      "C2": "ENCHANTED_IRON:8",
+      "C3": "ENCHANTED_IRON:8",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "ANOMALY_DETECTOR"
+    }
+  ]
 }

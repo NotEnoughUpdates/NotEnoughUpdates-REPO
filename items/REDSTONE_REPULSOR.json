@@ -27,8 +27,24 @@
   ],
   "internalname": "REDSTONE_REPULSOR",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Redstone Dust VI",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "A1": "ENCHANTED_REDSTONE:48",
+      "A2": "ENCHANTED_LAPIS_LAZULI:48",
+      "A3": "ENCHANTED_LAPIS_LAZULI:48",
+      "B1": "ENCHANTED_REDSTONE:48",
+      "B2": "ENCHANTED_ROTTEN_FLESH:4",
+      "B3": "ENCHANTED_LAPIS_LAZULI:48",
+      "C1": "ENCHANTED_REDSTONE:48",
+      "C2": "ENCHANTED_REDSTONE:48",
+      "C3": "ENCHANTED_LAPIS_LAZULI:48",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "REDSTONE_REPULSOR"
+    }
+  ]
 }

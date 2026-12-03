@@ -1,7 +1,7 @@
 {
-  "itemid": "minecraft:hopper",
-  "displayname": "§aBudget Hopper",
-  "nbttag": "{ExtraAttributes:{id:\"BUDGET_HOPPER\"},HideFlags:254,ItemModel:\"minecraft:hopper\",display:{Lore:[0:\"§8Minion Shipping\",1:\"\",2:\"§7This item can be placed inside any\",3:\"§7minion. Automatically sells generated\",4:\"§7items when the minion has no space.\",5:\"§7Items are sold for §a50% §7of their\",6:\"§7selling price.\",7:\"\",8:\"§a§lUNCOMMON\"],Name:\"§aBudget Hopper\"}}",
+  "itemid": "minecraft:paper",
+  "displayname": "§aGolden Hopper",
+  "nbttag": "{ExtraAttributes:{id:\"BUDGET_HOPPER\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/budget_hopper\",display:{Lore:[0:\"§8Minion Shipping\",1:\"\",2:\"§7This item can be placed inside any\",3:\"§7minion. Automatically sells generated\",4:\"§7items when the minion has no space.\",5:\"§7Items are sold for §a50% §7of their\",6:\"§7selling price.\",7:\"\",8:\"§a§lUNCOMMON\"],Name:\"§aGolden Hopper\"}}",
   "damage": 0,
   "lore": [
     "§8Minion Shipping",
@@ -16,21 +16,26 @@
   ],
   "internalname": "BUDGET_HOPPER",
   "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Iron Ingot V",
-  "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+  "crafttext": "Requires: Gold Ingot IV",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Budget_Hopper"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_IRON:1",
-    "A2": "",
-    "A3": "ENCHANTED_IRON:1",
-    "B1": "ENCHANTED_IRON:1",
-    "B2": "CHEST:1",
-    "B3": "ENCHANTED_IRON:1",
-    "C1": "",
-    "C2": "ENCHANTED_IRON:1",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_GOLD:1",
+      "A2": "",
+      "A3": "ENCHANTED_GOLD:1",
+      "B1": "ENCHANTED_GOLD:1",
+      "B2": "CHEST:1",
+      "B3": "ENCHANTED_GOLD:1",
+      "C1": "",
+      "C2": "ENCHANTED_GOLD:1",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "BUDGET_HOPPER"
+    }
+  ]
 }

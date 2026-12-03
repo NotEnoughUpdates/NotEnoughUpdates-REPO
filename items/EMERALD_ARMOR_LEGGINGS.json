@@ -13,22 +13,27 @@
     "§5§lEPIC LEGGINGS"
   ],
   "internalname": "EMERALD_ARMOR_LEGGINGS",
-  "clickcommand": "viewrecipe",
+  "clickcommand": "",
   "crafttext": "Requires: Emerald IX",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Leggings"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_EMERALD_BLOCK:1",
-    "A2": "ENCHANTED_EMERALD_BLOCK:1",
-    "A3": "ENCHANTED_EMERALD_BLOCK:1",
-    "B1": "ENCHANTED_EMERALD_BLOCK:1",
-    "B2": "",
-    "B3": "ENCHANTED_EMERALD_BLOCK:1",
-    "C1": "ENCHANTED_EMERALD_BLOCK:1",
-    "C2": "",
-    "C3": "ENCHANTED_EMERALD_BLOCK:1"
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_EMERALD_BLOCK:1",
+      "A2": "ENCHANTED_EMERALD_BLOCK:1",
+      "A3": "ENCHANTED_EMERALD_BLOCK:1",
+      "B1": "ENCHANTED_EMERALD_BLOCK:1",
+      "B2": "",
+      "B3": "ENCHANTED_EMERALD_BLOCK:1",
+      "C1": "ENCHANTED_EMERALD_BLOCK:1",
+      "C2": "",
+      "C3": "ENCHANTED_EMERALD_BLOCK:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "EMERALD_ARMOR_LEGGINGS"
+    }
+  ]
 }

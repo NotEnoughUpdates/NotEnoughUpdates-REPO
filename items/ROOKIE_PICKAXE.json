@@ -1,7 +1,7 @@
 {
   "itemid": "minecraft:copper_pickaxe",
   "displayname": "§aGolemheart Ripper",
-  "nbttag": "{ExtraAttributes:{id:\"ROOKIE_PICKAXE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/golemheart_ripper\",Unbreakable:1B,display:{Lore:[0:\"§8Breaking Power 2\",1:\"\",2:\"§7Mining Speed: §6+50\",3:\"\",4:\"§7Can extract §aGolemhearts §7once they\",5:\"§7are sufficiently heated.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§a§lUNCOMMON PICKAXE\"],Name:\"§aGolemheart Ripper\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"ROOKIE_PICKAXE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/golemheart_ripper\",Unbreakable:1B,display:{Lore:[0:\"§8Breaking Power 2\",1:\"\",2:\"§7Mining Speed: §6+50\",3:\"\",4:\"§7Can extract §aGolemhearts §7once they\",5:\"§7are sufficiently heated by tracing\",6:\"§7their pattern.\",7:\"\",8:\"§8This item can be reforged!\",9:\"§a§lUNCOMMON PICKAXE\"],Name:\"§aGolemheart Ripper\"}}",
   "damage": 0,
   "lore": [
     "§8Breaking Power 2",
@@ -9,17 +9,34 @@
     "§7Mining Speed: §6+50",
     "",
     "§7Can extract §aGolemhearts §7once they",
-    "§7are sufficiently heated.",
+    "§7are sufficiently heated by tracing",
+    "§7their pattern.",
     "",
     "§8This item can be reforged!",
     "§a§lUNCOMMON PICKAXE"
   ],
   "internalname": "ROOKIE_PICKAXE",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Copper Ingot II",
   "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Rookie_Pickaxe"
+  ],
+  "recipes": [
+    {
+      "A1": "COPPER_INGOT:1",
+      "A2": "",
+      "A3": "COPPER_INGOT:1",
+      "B1": "COPPER_INGOT:1",
+      "B2": "STICK:1",
+      "B3": "COPPER_INGOT:1",
+      "C1": "",
+      "C2": "STICK:1",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "ROOKIE_PICKAXE"
+    }
   ]
 }
