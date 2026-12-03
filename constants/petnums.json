@@ -497,7 +497,6 @@
           0.25,
           0.2,
           0.05
-          
         ],
         "statNums": {
           "FISHING_SPEED": 0.4,
@@ -1256,6 +1255,112 @@
         "statNums": {
           "SPEED": 50,
           "FARMING_FORTUNE": 50
+        }
+      }
+    }
+  },
+  "COPPER_GOLEM": {
+    "COMMON": {
+      "1": {
+        "otherNums": [
+          0.5
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          50
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
+          1
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          1,
+          0.75,
+          0.5
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          75,
+          50
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    },
+    "EPIC": {
+      "1": {
+        "otherNums": [
+          1,
+          1.5,
+          1
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          150,
+          100
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    },
+    "LEGENDARY": {
+      "1": {
+        "otherNums": [
+          1,
+          1.5,
+          1,
+          0.1
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          150,
+          100,
+          10
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
         }
       }
     }
@@ -2659,47 +2764,111 @@
     }
   },
   "GOLEM": {
-    "EPIC": {
+    "COMMON": {
       "1": {
         "otherNums": [
-          0.2
+          0.5
         ],
         "statNums": {
-          "HEALTH": 1.0,
-          "STRENGTH": 0.05,
-          "SWING_RANGE": 0.01
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
         }
       },
       "100": {
         "otherNums": [
-          25
+          50
         ],
         "statNums": {
-          "HEALTH": 150.0,
-          "STRENGTH": 50.0,
-          "SWING_RANGE": 1
+          "DEFENSE": 100,
+          "STRENGTH": 50
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
+          1
+        ],
+        "statNums": {
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100
+        ],
+        "statNums": {
+          "DEFENSE": 100,
+          "STRENGTH": 50
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          1,
+          0.15
+        ],
+        "statNums": {
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          15
+        ],
+        "statNums": {
+          "DEFENSE": 100,
+          "STRENGTH": 50
+        }
+      }
+    },
+    "EPIC": {
+      "1": {
+        "otherNums": [
+          1,
+          0.33
+        ],
+        "statNums": {
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          33
+        ],
+        "statNums": {
+          "DEFENSE": 100,
+          "STRENGTH": 50
         }
       }
     },
     "LEGENDARY": {
       "1": {
         "otherNums": [
-          0.2
+          1,
+          0.33,
+          0.4
         ],
         "statNums": {
-          "HEALTH": 1.0,
-          "STRENGTH": 0.05,
-          "SWING_RANGE": 0.01
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
         }
       },
       "100": {
         "otherNums": [
-          25
+          100,
+          33,
+          40
         ],
         "statNums": {
-          "HEALTH": 150.0,
-          "STRENGTH": 50.0,
-          "SWING_RANGE": 1
+          "DEFENSE": 100,
+          "STRENGTH": 50
         }
       }
     }
@@ -5060,7 +5229,7 @@
     "EPIC": {
       "1": {
         "otherNums": [
-          0.25
+          0.2
         ],
         "statNums": {
           "DEFENSE": 2.0,

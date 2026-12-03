@@ -1,10 +1,8 @@
 {
 	components: {
 		"minecraft:custom_data": {
-			bossId: "71d7e41d-ad61-4b39-b203-a6935f2c99d2",
 			id: "PET",
-			petInfo: '{"type":"GOLEM","tier":"EPIC","exp":0.0,"candyUsed":0}',
-			spawnedFor: "51a1a4a8-2ed5-4998-8927-0a01c607a1ff"
+			petInfo: '{"type":"GOLEM","tier":"RARE","exp":0.0,"candyUsed":0}'
 		},
 		"minecraft:profile": {
 			id: [I;
@@ -37,12 +35,12 @@
 				"minecraft:charged_projectiles"
 			]
 		},
-		"minecraft:tooltip_style": "hypixel_skyblock:epic"
+		"minecraft:tooltip_style": "hypixel_skyblock:rare"
 	},
 	count: 1,
 	id: "minecraft:player_head",
 	source: {
-		dataVersion: 4790,
-		modVersion: "Firmament 44.2.0-dev+mc26.1.2+g02e85d46"
+		dataVersion: 4903,
+		modVersion: "Firmament 44.3.0-dev+mc26.2+g60a6a1b9"
 	}
 }
