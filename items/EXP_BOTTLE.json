@@ -9,22 +9,27 @@
     "§f§lCOMMON"
   ],
   "internalname": "EXP_BOTTLE",
-  "clickcommand": "viewrecipe",
+  "clickcommand": "",
   "crafttext": "Requires: Lapis Lazuli II",
   "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Experience_Bottle"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "INK_SACK-4:1",
-    "A3": "",
-    "B1": "INK_SACK-4:1",
-    "B2": "GLASS_BOTTLE:1",
-    "B3": "INK_SACK-4:1",
-    "C1": "INK_SACK-4:1",
-    "C2": "INK_SACK-4:1",
-    "C3": "INK_SACK-4:1"
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "INK_SACK-4:1",
+      "A3": "",
+      "B1": "INK_SACK-4:1",
+      "B2": "GLASS_BOTTLE:1",
+      "B3": "INK_SACK-4:1",
+      "C1": "INK_SACK-4:1",
+      "C2": "INK_SACK-4:1",
+      "C3": "INK_SACK-4:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "EXP_BOTTLE"
+    }
+  ]
 }

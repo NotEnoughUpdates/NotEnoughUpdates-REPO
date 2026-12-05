@@ -1,24 +1,42 @@
 {
-  "itemid": "minecraft:stone_pickaxe",
-  "displayname": "§fRookie Pickaxe",
-  "nbttag": "{ExtraAttributes:{id:\"ROOKIE_PICKAXE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/rookie_pickaxe\",Unbreakable:1B,display:{Lore:[0:\"§8Breaking Power 2\",1:\"\",2:\"§7Damage: §c+15\",3:\"§7Mining Speed: §6+150\",4:\"§7Ore Fortune: §6+5\",5:\"\",6:\"§8This item can be reforged!\",7:\"§f§lCOMMON PICKAXE\"],Name:\"§fRookie Pickaxe\"}}",
+  "itemid": "minecraft:copper_pickaxe",
+  "displayname": "§aGolemheart Ripper",
+  "nbttag": "{ExtraAttributes:{id:\"ROOKIE_PICKAXE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/uncategorized/golemheart_ripper\",Unbreakable:1B,display:{Lore:[0:\"§8Breaking Power 2\",1:\"\",2:\"§7Mining Speed: §6+50\",3:\"\",4:\"§7Can extract §aGolemhearts §7once they\",5:\"§7are sufficiently heated by tracing\",6:\"§7their pattern.\",7:\"\",8:\"§8This item can be reforged!\",9:\"§a§lUNCOMMON PICKAXE\"],Name:\"§aGolemheart Ripper\"}}",
   "damage": 0,
   "lore": [
     "§8Breaking Power 2",
     "",
-    "§7Damage: §c+15",
-    "§7Mining Speed: §6+150",
-    "§7Ore Fortune: §6+5",
+    "§7Mining Speed: §6+50",
+    "",
+    "§7Can extract §aGolemhearts §7once they",
+    "§7are sufficiently heated by tracing",
+    "§7their pattern.",
     "",
     "§8This item can be reforged!",
-    "§f§lCOMMON PICKAXE"
+    "§a§lUNCOMMON PICKAXE"
   ],
   "internalname": "ROOKIE_PICKAXE",
   "clickcommand": "",
-  "crafttext": "",
-  "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+  "crafttext": "Requires: Copper Ingot II",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Rookie_Pickaxe"
+  ],
+  "recipes": [
+    {
+      "A1": "COPPER_INGOT:1",
+      "A2": "",
+      "A3": "COPPER_INGOT:1",
+      "B1": "COPPER_INGOT:1",
+      "B2": "STICK:1",
+      "B3": "COPPER_INGOT:1",
+      "C1": "",
+      "C2": "STICK:1",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "ROOKIE_PICKAXE"
+    }
   ]
 }

@@ -1,33 +1,38 @@
 {
   "itemid": "minecraft:stick",
   "displayname": "§aWeather Wand",
-  "nbttag": "{ExtraAttributes:{id:\"WEATHER_STICK\"},HideFlags:254,ItemModel:\"minecraft:stick\",display:{Lore:[0:\"§6Ability: Weather §e§lRIGHT CLICK\",1:\"§7Allows you to change the weather on your\",2:\"§7island.\",3:\"§8Cooldown: §a5s\",4:\"\",5:\"§a§lUNCOMMON WAND\"],Name:\"§aWeather Wand\"},ench:[]}",
+  "nbttag": "{ExtraAttributes:{id:\"WEATHER_STICK\"},HideFlags:254,ItemModel:\"minecraft:lightning_rod\",display:{Lore:[0:\"§6Ability: Weatherwarper §e§lRIGHT CLICK\",1:\"§7Allows you to change the weather on your \",2:\"§bPrivate Island§7.\",3:\"§8Cooldown: §a5s\",4:\"\",5:\"§a§lUNCOMMON WAND\"],Name:\"§aWeather Wand\"},ench:[]}",
   "damage": 0,
   "lore": [
-    "§6Ability: Weather §e§lRIGHT CLICK",
-    "§7Allows you to change the weather on your",
-    "§7island.",
+    "§6Ability: Weatherwarper §e§lRIGHT CLICK",
+    "§7Allows you to change the weather on your ",
+    "§bPrivate Island§7.",
     "§8Cooldown: §a5s",
     "",
     "§a§lUNCOMMON WAND"
   ],
   "internalname": "WEATHER_STICK",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Redstone Dust IV",
-  "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
+  "clickcommand": "",
+  "crafttext": "Requires: Copper Ingot III",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Weather_Wand"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "ENCHANTED_REDSTONE:1",
-    "A3": "",
-    "B1": "",
-    "B2": "ENCHANTED_REDSTONE:1",
-    "B3": "",
-    "C1": "",
-    "C2": "STICK:1",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "ENCHANTED_COPPER_INGOT:1",
+      "A3": "",
+      "B1": "",
+      "B2": "ENCHANTED_COPPER_INGOT:1",
+      "B3": "",
+      "C1": "",
+      "C2": "ENCHANTED_COPPER_INGOT:1",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "WEATHER_STICK"
+    }
+  ]
 }

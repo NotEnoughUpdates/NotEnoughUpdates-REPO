@@ -28,11 +28,13 @@
   "recipes": [
     {
       "type": "katgrade",
-      "coins": 1000,
-      "time": 86400,
+      "coins": 50000,
+      "time": 3600,
       "input": "ENDERMAN;0",
       "output": "ENDERMAN;1",
-      "items": []
+      "items": [
+        "ENCHANTED_ENDER_PEARL:16"
+      ]
     }
   ]
 }

@@ -16,7 +16,7 @@
   ],
   "internalname": "SCAVENGER_TALISMAN",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Gold Ingot V",
   "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
   "infoType": "WIKI_URL",
   "info": [
@@ -27,6 +27,20 @@
       "type": "trade",
       "cost": "EMERALD:100",
       "result": "SCAVENGER_TALISMAN"
+    },
+    {
+      "A1": "ENCHANTED_GOLD:2",
+      "A2": "ENCHANTED_GOLD:2",
+      "A3": "ENCHANTED_GOLD:2",
+      "B1": "ENCHANTED_GOLD:2",
+      "B2": "GOLD_SWORD:1",
+      "B3": "ENCHANTED_GOLD:2",
+      "C1": "ENCHANTED_GOLD:2",
+      "C2": "ENCHANTED_GOLD:2",
+      "C3": "ENCHANTED_GOLD:2",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "SCAVENGER_TALISMAN"
     }
   ]
 }

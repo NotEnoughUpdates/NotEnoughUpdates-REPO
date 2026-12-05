@@ -2,7 +2,7 @@
   "area_names": {
     "dynamic": "Private Island",
     "hub": "Hub",
-    "mining_1": "Gold Mine",
+    "mining_1": "Golemforge",
     "mining_2": "Deep Caverns",
     "mining_3": "Dwarven Mines",
     "combat_1": "Spider's Den",
@@ -63,30 +63,30 @@
     {
       "from": "mining_1",
       "to": "hub",
-      "x": -4.5,
-      "y": 76,
-      "z": -272.5
+      "x": -0.5,
+      "y": 64,
+      "z": -187.5
     },
     {
       "from": "hub",
       "to": "mining_1",
-      "x": -9.5,
-      "y": 68,
-      "z": -228.5
+      "x": -7.5,
+      "y": 71,
+      "z": -240.5
     },
     {
       "from": "mining_2",
       "to": "mining_1",
-      "x": -4,
-      "y": 159,
-      "z": 85
+      "x": -11.5,
+      "y": 91,
+      "z": -314.5
     },
     {
       "from": "mining_1",
       "to": "mining_2",
-      "x": -8,
-      "y": 70,
-      "z": -393
+      "x": -28,
+      "y": 109,
+      "z": -382
     },
     {
       "from": "farming_1",
@@ -196,22 +196,26 @@
     {
       "warp": "deep",
       "mode": "mining_2",
-      "x": 4,
-      "y": 157,
-      "z": 80
+      "x": -28,
+      "y": 109,
+      "z": -382
     },
     {
-      "warp": "gold",
+      "warp": "golem",
       "mode": "mining_1",
-      "x": -8,
-      "y": 68,
-      "z": -393
+      "aliases": [
+        "golemforge"
+      ],
+      "x": -7,
+      "y": 71,
+      "z": -239
     },
     {
       "warp": "mines",
       "mode": "mining_3",
       "aliases": [
-        "dmines"
+        "dmines",
+        "deeper"
       ],
       "x": -49,
       "y": 200,
@@ -529,6 +533,27 @@
       "x": -635,
       "y": 161,
       "z": 162
+    },
+    {
+      "warp": "restless",
+      "mode": "foraging_2",
+      "x": -701,
+      "y": 82,
+      "z": 5
+    },
+    {
+      "warp": "spirit",
+      "mode": "foraging_1",
+      "x": -470,
+      "y": 118,
+      "z": -83
+    },
+    {
+      "warp": "soul",
+      "mode": "foraging_1",
+      "x": -437,
+      "y": 104,
+      "z": 54
     }
   ]
 }

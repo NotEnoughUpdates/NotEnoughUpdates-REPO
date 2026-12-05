@@ -21,10 +21,26 @@
   ],
   "internalname": "PET_ITEM_HARDENED_SCALES_UNCOMMON",
   "clickcommand": "",
-  "crafttext": "",
+  "crafttext": "Requires: Diamond IV",
   "modver": "Firmament 42.0.0+mc1.21.10",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Hardened_Scales"
+  ],
+  "recipes": [
+    {
+      "A1": "ENCHANTED_DIAMOND:1",
+      "A2": "ENCHANTED_IRON:1",
+      "A3": "ENCHANTED_DIAMOND:1",
+      "B1": "ENCHANTED_IRON:1",
+      "B2": "ENCHANTED_DIAMOND:1",
+      "B3": "ENCHANTED_IRON:1",
+      "C1": "ENCHANTED_DIAMOND:1",
+      "C2": "ENCHANTED_IRON:1",
+      "C3": "ENCHANTED_DIAMOND:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "PET_ITEM_HARDENED_SCALES_UNCOMMON"
+    }
   ]
 }

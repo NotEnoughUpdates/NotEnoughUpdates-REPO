@@ -13,22 +13,27 @@
     "§5§lEPIC ACCESSORY"
   ],
   "internalname": "HASTE_ARTIFACT",
-  "clickcommand": "viewrecipe",
-  "crafttext": "",
+  "clickcommand": "",
+  "crafttext": "Requires: Cobblestone VIII",
   "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Haste_Artifact"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_COBBLESTONE:32",
-    "A2": "ENCHANTED_COBBLESTONE:32",
-    "A3": "ENCHANTED_COBBLESTONE:32",
-    "B1": "ENCHANTED_COBBLESTONE:32",
-    "B2": "HASTE_RING:1",
-    "B3": "ENCHANTED_COBBLESTONE:32",
-    "C1": "ENCHANTED_COBBLESTONE:32",
-    "C2": "ENCHANTED_COBBLESTONE:32",
-    "C3": "ENCHANTED_COBBLESTONE:32"
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_COBBLESTONE:32",
+      "A2": "ENCHANTED_COBBLESTONE:32",
+      "A3": "ENCHANTED_COBBLESTONE:32",
+      "B1": "ENCHANTED_COBBLESTONE:32",
+      "B2": "HASTE_RING:1",
+      "B3": "ENCHANTED_COBBLESTONE:32",
+      "C1": "ENCHANTED_COBBLESTONE:32",
+      "C2": "ENCHANTED_COBBLESTONE:32",
+      "C3": "ENCHANTED_COBBLESTONE:32",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "HASTE_ARTIFACT"
+    }
+  ]
 }

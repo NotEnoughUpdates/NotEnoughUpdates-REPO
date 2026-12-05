@@ -1,58 +1,65 @@
 {
-  "itemid": "minecraft:skull",
+  "itemid": "minecraft:spawn_egg",
   "displayname": "§9Smithmonger (NPC)",
-  "nbttag": "{ExtraAttributes:{id:\"SMITHMONGER_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c9540683-51e4-3942-ad17-4f2c3f3ae4b7\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgyMmQ4ZTc1MWM4ZjJmZDRjODk0MmM0NGJkYjJmNWNhNGQ4YWU4ZTU3NWVkM2ViMzRjMThhODZlOTNiIn19fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Smithmonger (NPC)\"}}",
-  "damage": 3,
+  "nbttag": "{ExtraAttributes:{id:\"SMITHMONGER_NPC\"},HideFlags:254,ItemModel:\"minecraft:villager_spawn_egg\",display:{Lore:[0:\"\"],Name:\"§9Smithmonger (NPC)\"}}",
+  "damage": 120,
   "lore": [
     ""
   ],
   "internalname": "SMITHMONGER_NPC",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 44.2.0-dev+mc1.21.11+g36d974dd",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Smithmonger"
   ],
   "x": 15,
-  "y": 63,
-  "z": -136,
-  "island": "hub",
+  "y": 43,
+  "z": -426,
+  "island": "mining_2",
   "recipes": [
     {
       "type": "npc_shop",
       "cost": [
-        "SKYBLOCK_COIN:50000"
+        "TRADE_TOKEN:16.0"
       ],
-      "result": "MOIL_LOG"
+      "result": "TOIL_LOG:1"
     },
     {
       "type": "npc_shop",
       "cost": [
-        "SKYBLOCK_COIN:100000"
+        "TRADE_TOKEN:16.0"
       ],
-      "result": "DIRT_BOTTLE"
+      "result": "REFINED_AMBER:1"
     },
     {
       "type": "npc_shop",
       "cost": [
-        "SKYBLOCK_COIN:1000000"
+        "TRADE_TOKEN:16.0"
       ],
-      "result": "TOIL_LOG"
+      "result": "BLESSED_FRUIT:1"
     },
     {
       "type": "npc_shop",
       "cost": [
-        "SKYBLOCK_COIN:1000000"
+        "TRADE_TOKEN:16.0"
       ],
-      "result": "REFINED_AMBER"
+      "result": "WATERMENS_ENCYCLOPEDIA:1"
     },
     {
       "type": "npc_shop",
       "cost": [
-        "SKYBLOCK_COIN:1000000"
+        "TRADE_TOKEN:64.0"
       ],
-      "result": "BLESSED_FRUIT"
+      "result": "GORDIAN_KNOT:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "TRADE_TOKEN:64.0"
+      ],
+      "result": "BLADE_OIL:1"
     }
   ]
 }

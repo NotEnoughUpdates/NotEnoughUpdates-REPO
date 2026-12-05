@@ -14,16 +14,34 @@
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Sulphuric_Coal"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "ENCHANTED_COAL:4",
-    "A3": "",
-    "B1": "ENCHANTED_COAL:4",
-    "B2": "ENCHANTED_SULPHUR:1",
-    "B3": "ENCHANTED_COAL:4",
-    "C1": "",
-    "C2": "ENCHANTED_COAL:4",
-    "C3": "",
-    "count": 4
-  }
+  "recipes": [
+    {
+      "A1": "CHILI_PEPPER:1",
+      "A2": "ENCHANTED_COAL:3",
+      "A3": "CHILI_PEPPER:1",
+      "B1": "ENCHANTED_COAL:3",
+      "B2": "ENCHANTED_SULPHUR:1",
+      "B3": "ENCHANTED_COAL:3",
+      "C1": "CHILI_PEPPER:1",
+      "C2": "ENCHANTED_COAL:3",
+      "C3": "CHILI_PEPPER:1",
+      "type": "crafting",
+      "count": 12,
+      "overrideOutputId": "SULPHURIC_COAL"
+    },
+    {
+      "A1": "",
+      "A2": "ENCHANTED_COAL:3",
+      "A3": "",
+      "B1": "ENCHANTED_COAL:3",
+      "B2": "ENCHANTED_SULPHUR:1",
+      "B3": "ENCHANTED_COAL:3",
+      "C1": "",
+      "C2": "ENCHANTED_COAL:3",
+      "C3": "",
+      "type": "crafting",
+      "count": 4,
+      "overrideOutputId": "SULPHURIC_COAL"
+    }
+  ]
 }

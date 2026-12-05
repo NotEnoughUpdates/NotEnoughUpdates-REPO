@@ -13,22 +13,27 @@
     "§9§lRARE"
   ],
   "internalname": "DIAMOND_SPREADING",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Diamond VI",
+  "clickcommand": "",
+  "crafttext": "Requires: Diamond III",
   "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Diamond_Spreading"
   ],
-  "recipe": {
-    "A1": "VINE:1",
-    "A2": "VINE:1",
-    "A3": "VINE:1",
-    "B1": "VINE:1",
-    "B2": "ENCHANTED_DIAMOND:1",
-    "B3": "VINE:1",
-    "C1": "VINE:1",
-    "C2": "VINE:1",
-    "C3": "VINE:1"
-  }
+  "recipes": [
+    {
+      "A1": "VINE:1",
+      "A2": "VINE:1",
+      "A3": "VINE:1",
+      "B1": "VINE:1",
+      "B2": "ENCHANTED_DIAMOND:1",
+      "B3": "VINE:1",
+      "C1": "VINE:1",
+      "C2": "VINE:1",
+      "C3": "VINE:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "DIAMOND_SPREADING"
+    }
+  ]
 }
