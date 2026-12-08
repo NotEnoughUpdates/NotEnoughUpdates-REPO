@@ -1,0 +1,53 @@
+{
+  "itemid": "minecraft:paper",
+  "displayname": "§bRedstone Piglin §7(§cMonster§7)",
+  "nbttag": "{ExtraAttributes:{id:\"REDSTONE_PIGLIN_MONSTER\"},HideFlags:254,ItemModel:\"minecraft:piglin_head\",display:{Lore:[0:\"§7Mob Type: §2 Undead\",1:\"\",2:\"§7These pigmen will defend their\",3:\"§7redstone to the death\",4:\"\",5:\"§7Found in the  §cRedstone Caverns §7in\",6:\"§7the  §eDeep Caverns§7.\"],Name:\"§bRedstone Piglin §7(§cMonster§7)\"}}",
+  "damage": 0,
+  "lore": [
+    "§7Mob Type: §2 Undead",
+    "",
+    "§7These pigmen will defend their",
+    "§7redstone to the death",
+    "",
+    "§7Found in the  §cRedstone Caverns §7in",
+    "§7the  §eDeep Caverns§7."
+  ],
+  "internalname": "REDSTONE_PIGLIN_MONSTER",
+  "clickcommand": "viewrecipe",
+  "crafttext": "",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+  "infoType": "WIKI_URL",
+  "info": [
+    "https://hypixelskyblock.minecraft.wiki/w/Redstone_Pigman"
+  ],
+  "recipes": [
+    {
+      "level": 8,
+      "coins": 2,
+      "combat_xp": 12,
+      "xp": 8,
+      "name": "§bRedstone Piglin",
+      "panorama": "mining_2",
+      "render": "@neurepo:mobs/redstone_pigman.json",
+      "type": "drops",
+      "drops": [
+        {
+          "id": "REDSTONE:4",
+          "chance": "100%"
+        },
+        {
+          "id": "FLAMING_SWORD",
+          "chance": "2.5%"
+        },
+        {
+          "id": "ENCHANTED_REDSTONE",
+          "chance": "1%"
+        },
+        {
+          "id": "PET_ITEM_EXP_SHARE_DROP",
+          "chance": "0.01%"
+        }
+      ]
+    }
+  ]
+}

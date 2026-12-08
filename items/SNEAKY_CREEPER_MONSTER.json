@@ -1,15 +1,15 @@
 {
   "itemid": "minecraft:skull",
   "displayname": "§bSneaky Creeper §7(§cMonster§7)",
-  "nbttag": "{ExtraAttributes:{id:\"SNEAKY_CREEPER_MONSTER\"},HideFlags:254,ItemModel:\"minecraft:creeper_head\",display:{Lore:[0:\"§7Mob Type: §a Cubic\",1:\"\",2:\"§7They be creepin'.\",3:\"\",4:\"§7Found in the Hidden Cavern of the\",5:\"§eDeep Caverns§7.\"],Name:\"§bSneaky Creeper §7(§cMonster§7)\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"SNEAKY_CREEPER_MONSTER\"},HideFlags:254,ItemModel:\"minecraft:creeper_head\",display:{Lore:[0:\"§7Mob Type: §a Cubic\",1:\"\",2:\"§7They be creepin'.\",3:\"\",4:\"§7Found in the  Hidden Caverns of the\",5:\"§7 §eDeep Caverns§7.\"],Name:\"§bSneaky Creeper §7(§cMonster§7)\"}}",
   "damage": 4,
   "lore": [
     "§7Mob Type: §a Cubic",
     "",
     "§7They be creepin'.",
     "",
-    "§7Found in the Hidden Cavern of the",
-    "§eDeep Caverns§7."
+    "§7Found in the  Hidden Caverns of the",
+    "§7 §eDeep Caverns§7."
   ],
   "internalname": "SNEAKY_CREEPER_MONSTER",
   "clickcommand": "viewrecipe",
@@ -37,6 +37,10 @@
         {
           "id": "ENCHANTED_GUNPOWDER",
           "chance": "0.5%"
+        },
+        {
+          "id": "LAPIS_LEGACY_DISC",
+          "chance": "0.1%"
         },
         {
           "id": "PET_ITEM_EXP_SHARE_DROP",
