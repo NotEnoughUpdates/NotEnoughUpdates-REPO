@@ -1,0 +1,19 @@
+{
+	components: {
+		"minecraft:custom_data": {
+			id: "REDSTONE_PIGLIN_MONSTER"
+		},
+		"minecraft:item_model": "minecraft:piglin_head",
+		"minecraft:tooltip_display": {
+			hidden_components: [
+				"minecraft:dyed_color"
+			]
+		}
+	},
+	count: 1,
+	id: "minecraft:paper",
+	source: {
+		dataVersion: 4903,
+		modVersion: "Firmament 44.2.0-dev+mc26.2+g613848a"
+	}
+}
