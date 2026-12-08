@@ -1,0 +1,74 @@
+{
+  "itemid": "minecraft:skull",
+  "displayname": "§9Poochtergeist §7(§cMonster§7)",
+  "nbttag": "{ExtraAttributes:{id:\"POOCHTERGEIST_MONSTER\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7e9af289-f295-3f8c-bd54-58b7667d5759\",Properties:{textures:[0:{Name:\"textures\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjE0OTE0Mjc3OCwKICAicHJvZmlsZUlkIiA6ICJjNGRiNjkxZDNkYmU0ZWI5YThiNjgzM2I4ODNkYmM0NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJpbW5reXkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzVkYzU5OWJmNzJjMTFlNzA5MTlmMzc0OGIxY2RkYjg1ZTBkZDJhZDA5OWMyY2U1YTVlMmY0NzY3NjBkOTBlMCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Mob type: §a Animal§7, §5 Arcane\",1:\"\",2:\"§7The strongest wolf, surpassed only\",3:\"§7by the Packmaster and its Alpha\",4:\"§7Chiefs.\",5:\"\",6:\"§7Found in the §bRestless Cave §7in the\",7:\"§2Moonglade Marsh§7.\"],Name:\"§9Poochtergeist §7(§cMonster§7)\"}}",
+  "damage": 3,
+  "lore": [
+    "§7Mob type: §a Animal§7, §5 Arcane",
+    "",
+    "§7The strongest wolf, surpassed only",
+    "§7by the Packmaster and its Alpha",
+    "§7Chiefs.",
+    "",
+    "§7Found in the §bRestless Cave §7in the",
+    "§2Moonglade Marsh§7."
+  ],
+  "internalname": "POOCHTERGEIST_MONSTER",
+  "clickcommand": "viewrecipe",
+  "crafttext": "",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+  "infoType": "WIKI_URL",
+  "info": [
+    "https://hypixelskyblock.minecraft.wiki/w/Poochtergeist"
+  ],
+  "recipes": [
+    {
+      "level": 160,
+      "coins": 53,
+      "combat_xp": 240,
+      "xp": 176,
+      "name": "§9Poochtergeist",
+      "render": "Wolf",
+      "panorama": "foraging_2",
+      "type": "drops",
+      "drops": [
+        {
+          "id": "FIG_LOG:8",
+          "chance": "100%"
+        },
+        {
+          "id": "MANGROVE_LOG:4",
+          "chance": "100%"
+        },
+        {
+          "id": "ENCHANTED_FIG_LOG",
+          "chance": "25%"
+        },
+        {
+          "id": "ENCHANTED_MANGROVE_LOG",
+          "chance": "15%"
+        },
+        {
+          "id": "STRONG_WOLF_CATALYST",
+          "chance": "0.5%"
+        },
+        {
+          "id": "PET_ITEM_FORAGING_SKILL_BOOST_RARE",
+          "chance": "0.3%"
+        },
+        {
+          "id": "RESTLESS_CAVE_TRAVEL_SCROLL",
+          "chance": "0.05%"
+        },
+        {
+          "id": "HOUND;3",
+          "chance": "0.04%"
+        },
+        {
+          "id": "HOUND;4",
+          "chance": "0.01%"
+        }
+      ]
+    }
+  ]
+}

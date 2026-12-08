@@ -16,17 +16,17 @@
   "internalname": "ALLIGATOR_SC",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Alligator"
   ],
   "recipes": [
     {
-      "level": 132,
-      "coins": 264,
-      "fishing_xp": 2310,
-      "xp": 332,
+      "level": 15,
+      "coins": 20,
+      "fishing_xp": 262,
+      "xp": 39,
       "name": "§2Alligator",
       "render": "@neurepo:mobs/alligator.json",
       "panorama": "fishing_1",
@@ -38,6 +38,10 @@
         "§7- §2Backwater Bayou"
       ],
       "drops": [
+        {
+          "id": "ENCHANTED_PUFFERFISH",
+          "chance": "100%"
+        },
         {
           "id": "ENCHANTED_WATER_LILY",
           "chance": "100%"
@@ -51,7 +55,7 @@
           "chance": "20%"
         },
         {
-          "id": "CONDENSED_WATER_LILY:1",
+          "id": "CONDENSED_WATER_LILY",
           "chance": "1%"
         },
         {

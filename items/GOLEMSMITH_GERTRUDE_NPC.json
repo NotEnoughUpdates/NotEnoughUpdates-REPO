@@ -1,0 +1,126 @@
+{
+  "itemid": "minecraft:skull",
+  "displayname": "§9Golemsmith Gertrude (NPC)",
+  "nbttag": "{ExtraAttributes:{id:\"GOLEMSMITH_GERTRUDE_NPC\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"2beb942a-eb26-25af-87bc-309591407979\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWMzNDM1MTYwNmE5OWY2MmNhYjllN2M1MTI4Mzg2NDc1M2QyZTY3OTQ4YjFmMTI2YmFmNzBjMTI5MTcyMzNmMCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyYmViOTQyYWViMjYyNWFmODdiYzMwOTU5MTQwNzk3OSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2MjYwODc5NjkwfQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"\"],Name:\"§9Golemsmith Gertrude (NPC)\"}}",
+  "damage": 3,
+  "lore": [
+    ""
+  ],
+  "internalname": "GOLEMSMITH_GERTRUDE_NPC",
+  "clickcommand": "",
+  "crafttext": "",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+  "infoType": "",
+  "info": [],
+  "island": "mining_1",
+  "x": 9,
+  "y": 68,
+  "z": -293,
+  "recipes": [
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART_CHAMBER:9.0"
+      ],
+      "result": "GOLEMHEART:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART_CHAMBER:1.0",
+        "COPPER_INGOT:64"
+      ],
+      "result": "COPPER_GOLEM;0:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:2.0",
+        "COPPER_INGOT:256.0"
+      ],
+      "result": "SMALL_COPPER_ENGINE:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:4.0",
+        "ENCHANTED_COPPER_INGOT:8.0"
+      ],
+      "result": "MEDIUM_COPPER_ENGINE:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:8.0",
+        "ENCHANTED_COPPER_INGOT:16.0"
+      ],
+      "result": "LARGE_COPPER_ENGINE:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:16.0",
+        "ENCHANTED_COPPER_INGOT:32.0"
+      ],
+      "result": "GIANT_COPPER_ENGINE:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:4.0",
+        "ENCHANTED_COPPER_INGOT:64.0"
+      ],
+      "result": "LANTERN:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:1.0",
+        "ENCHANTED_IRON:5.0",
+        "ENCHANTED_COPPER_INGOT:5.0",
+        "ENCHANTED_GOLD:5.0"
+      ],
+      "result": "GOLEM_HAT:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART_CHAMBER:1.0",
+        "IRON_INGOT:64"
+      ],
+      "result": "GOLEM;0:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:2.0",
+        "IRON_INGOT:256.0"
+      ],
+      "result": "SMALL_IRON_ENGINE:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:4.0",
+        "ENCHANTED_IRON:8.0"
+      ],
+      "result": "MEDIUM_IRON_ENGINE:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:8.0",
+        "ENCHANTED_IRON:16.0"
+      ],
+      "result": "LARGE_IRON_ENGINE:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "GOLEMHEART:16.0",
+        "ENCHANTED_IRON:32.0"
+      ],
+      "result": "GIANT_IRON_ENGINE:1"
+    }
+  ]
+}

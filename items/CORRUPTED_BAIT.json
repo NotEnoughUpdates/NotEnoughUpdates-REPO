@@ -1,7 +1,7 @@
 {
   "itemid": "minecraft:paper",
   "displayname": "§fCorrupted Bait",
-  "nbttag": "{ExtraAttributes:{id:\"CORRUPTED_BAIT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/bait/corrupted_bait\",display:{Lore:[0:\"§8Fishing Bait\",1:\"§8Consumes on Catch\",2:\"\",3:\"§7Decreases your §b Fishing Speed §7by\",4:\"§c50%§7, but lures a special Trophy Fish\",5:\"§7in the §cCrimson Isle§7.\",6:\"\",7:\"§f§lCOMMON BAIT\"],Name:\"§fCorrupted Bait\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"CORRUPTED_BAIT\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/bait/corrupted_bait\",display:{Lore:[0:\"§8Fishing Bait\",1:\"§8Consumes on Catch\",2:\"\",3:\"§7Decreases your §b Fishing Speed §7by\",4:\"§c50%§7, but lures a special Trophy Fish\",5:\"§7in the  §cCrimson Isle§7.\",6:\"\",7:\"§f§lCOMMON BAIT\"],Name:\"§fCorrupted Bait\"}}",
   "damage": 0,
   "lore": [
     "§8Fishing Bait",
@@ -9,27 +9,32 @@
     "",
     "§7Decreases your §b Fishing Speed §7by",
     "§c50%§7, but lures a special Trophy Fish",
-    "§7in the §cCrimson Isle§7.",
+    "§7in the  §cCrimson Isle§7.",
     "",
     "§f§lCOMMON BAIT"
   ],
   "internalname": "CORRUPTED_BAIT",
   "clickcommand": "viewrecipe",
   "crafttext": "Requires: Magmafish V",
-  "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Corrupted_Bait"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "",
-    "A3": "",
-    "B1": "CORRUPTED_FRAGMENT:1",
-    "B2": "MAGMA_FISH:1",
-    "B3": "",
-    "C1": "",
-    "C2": "",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "",
+      "A3": "",
+      "B1": "CORRUPTED_FRAGMENT:1",
+      "B2": "MAGMA_FISH:1",
+      "B3": "",
+      "C1": "",
+      "C2": "",
+      "C3": "",
+      "type": "crafting",
+      "count": 16,
+      "overrideOutputId": "CORRUPTED_BAIT"
+    }
+  ]
 }

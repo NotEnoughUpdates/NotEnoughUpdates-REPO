@@ -161,6 +161,61 @@
       }
     }
   },
+  "BLADE_OIL": {
+    "internalName": "BLADE_OIL",
+    "reforgeName": "Slippery",
+    "reforgeType": "blacksmith/reforge_stone",
+    "itemTypes": "SWORD",
+    "requiredRarities": [
+      "COMMON",
+      "UNCOMMON",
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "DIVINE"
+    ],
+    "reforgeCosts": {
+      "COMMON": 100000,
+      "UNCOMMON": 100000,
+      "RARE": 100000,
+      "EPIC": 100000,
+      "LEGENDARY": 100000,
+      "MYTHIC": 100000,
+      "DIVINE": 100000
+    },
+    "reforgeAbility": "§3Combat XP §7gained while using this §7weapon doesn't count toward §4Slayer §4Quests§7.",
+    "reforgeStats": {
+      "COMMON": {
+        "speed": 3,
+        "combat_wisdom": 1
+      },
+      "UNCOMMON": {
+        "speed": 6,
+        "combat_wisdom": 2
+      },
+      "RARE": {
+        "speed": 9,
+        "combat_wisdom": 3
+      },
+      "EPIC": {
+        "speed": 12,
+        "combat_wisdom": 4
+      },
+      "LEGENDARY": {
+        "speed": 15,
+        "combat_wisdom": 5
+      },
+      "MYTHIC": {
+        "speed": 18,
+        "combat_wisdom": 6
+      },
+      "DIVINE": {
+        "speed": 21,
+        "combat_wisdom": 7
+      }
+    }
+  },
   "BLAZEN_SPHERE": {
     "internalName": "BLAZEN_SPHERE",
     "reforgeName": "Blazing",
@@ -709,6 +764,60 @@
       },
       "DIVINE": {
         "farming_fortune": 13
+      }
+    }
+  },
+  "CROSSGUARD_POLISH": {
+    "internalName": "CROSSGUARD_POLISH",
+    "reforgeName": "Polished",
+    "reforgeType": "blacksmith/reforge_stone",
+    "itemTypes": "SWORD",
+    "requiredRarities": [
+      "COMMON",
+      "UNCOMMON",
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "DIVINE"
+    ],
+    "reforgeCosts": {
+      "COMMON": 100000,
+      "UNCOMMON": 100000,
+      "RARE": 100000,
+      "EPIC": 100000,
+      "LEGENDARY": 100000,
+      "MYTHIC": 100000,
+      "DIVINE": 100000
+    },
+    "reforgeStats": {
+      "COMMON": {
+        "defense": 3,
+        "true_defense": 1
+      },
+      "UNCOMMON": {
+        "defense": 6,
+        "true_defense": 2
+      },
+      "RARE": {
+        "defense": 9,
+        "true_defense": 3
+      },
+      "EPIC": {
+        "defense": 12,
+        "true_defense": 4
+      },
+      "LEGENDARY": {
+        "defense": 15,
+        "true_defense": 5
+      },
+      "MYTHIC": {
+        "defense": 18,
+        "true_defense": 6
+      },
+      "DIVINE": {
+        "defense": 21,
+        "true_defense": 7
       }
     }
   },
@@ -1920,6 +2029,54 @@
       }
     }
   },
+  "GORDIAN_KNOT": {
+    "internalName": "GORDIAN_KNOT",
+    "reforgeName": "Tangled",
+    "reforgeType": "blacksmith/reforge_stone",
+    "itemTypes": "BOW",
+    "requiredRarities": [
+      "COMMON",
+      "UNCOMMON",
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "DIVINE"
+    ],
+    "reforgeCosts": {
+      "COMMON": 100000,
+      "UNCOMMON": 100000,
+      "RARE": 100000,
+      "EPIC": 100000,
+      "LEGENDARY": 100000,
+      "MYTHIC": 100000,
+      "DIVINE": 100000
+    },
+    "reforgeAbility": "§3Combat XP §7gained while using this §7weapon doesn't count toward §4Slayer §4Quests§7.",
+    "reforgeStats": {
+      "COMMON": {
+        "combat_wisdom": 1
+      },
+      "UNCOMMON": {
+        "combat_wisdom": 2
+      },
+      "RARE": {
+        "combat_wisdom": 3
+      },
+      "EPIC": {
+        "combat_wisdom": 4
+      },
+      "LEGENDARY": {
+        "combat_wisdom": 5
+      },
+      "MYTHIC": {
+        "combat_wisdom": 6
+      },
+      "DIVINE": {
+        "combat_wisdom": 7
+      }
+    }
+  },
   "HARDENED_WOOD": {
     "internalName": "HARDENED_WOOD",
     "reforgeName": "Stiff",
@@ -2354,6 +2511,54 @@
       },
       "DIVINE": {
         "farming_fortune": 35
+      }
+    }
+  },
+  "LIVING_ALLOY": {
+    "internalName": "LIVING_ALLOY",
+    "reforgeName": "Lively",
+    "reforgeType": "blacksmith/reforge_stone",
+    "itemTypes": "PICKAXE",
+    "requiredRarities": [
+      "COMMON",
+      "UNCOMMON",
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "DIVINE"
+    ],
+    "reforgeCosts": {
+      "COMMON": 25000,
+      "UNCOMMON": 25000,
+      "RARE": 25000,
+      "EPIC": 25000,
+      "LEGENDARY": 25000,
+      "MYTHIC": 25000,
+      "DIVINE": 25000
+    },
+    "reforgeAbility": "§6Ores §7you break regenerate §atwice as §aquickly§7.",
+    "reforgeStats": {
+      "COMMON": {
+        "ore_fortune": 5
+      },
+      "UNCOMMON": {
+        "ore_fortune": 10
+      },
+      "RARE": {
+        "ore_fortune": 20
+      },
+      "EPIC": {
+        "ore_fortune": 30
+      },
+      "LEGENDARY": {
+        "ore_fortune": 40
+      },
+      "MYTHIC": {
+        "ore_fortune": 50
+      },
+      "DIVINE": {
+        "ore_fortune": 65
       }
     }
   },
@@ -3268,6 +3473,54 @@
       "DIVINE": {
         "overbloom": 12,
         "farming_fortune": 35
+      }
+    }
+  },
+  "OXIDIZING_SUBSTANCE": {
+    "internalName": "OXIDIZING_SUBSTANCE",
+    "reforgeName": "Oxidizing",
+    "reforgeType": "blacksmith/reforge_stone",
+    "itemTypes": "EQUIPMENT",
+    "requiredRarities": [
+      "COMMON",
+      "UNCOMMON",
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "DIVINE"
+    ],
+    "reforgeCosts": {
+      "COMMON": 25000,
+      "UNCOMMON": 25000,
+      "RARE": 25000,
+      "EPIC": 25000,
+      "LEGENDARY": 25000,
+      "MYTHIC": 25000,
+      "DIVINE": 25000
+    },
+    "reforgeAbility": "§7Grants §f+25 Speed §7if you've mined §7at least §a10 §7blocks in the last §a30s§7.",
+    "reforgeStats": {
+      "COMMON": {
+        "mining_speed": 12
+      },
+      "UNCOMMON": {
+        "mining_speed": 18
+      },
+      "RARE": {
+        "mining_speed": 24
+      },
+      "EPIC": {
+        "mining_speed": 30
+      },
+      "LEGENDARY": {
+        "mining_speed": 42
+      },
+      "MYTHIC": {
+        "mining_speed": 54
+      },
+      "DIVINE": {
+        "mining_speed": 66
       }
     }
   },
@@ -4411,6 +4664,60 @@
       }
     }
   },
+  "SLIMERALD": {
+    "internalName": "SLIMERALD",
+    "reforgeName": "Slimy",
+    "reforgeType": "blacksmith/reforge_stone",
+    "itemTypes": "ARMOR",
+    "requiredRarities": [
+      "COMMON",
+      "UNCOMMON",
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "DIVINE"
+    ],
+    "reforgeCosts": {
+      "COMMON": 25000,
+      "UNCOMMON": 25000,
+      "RARE": 25000,
+      "EPIC": 25000,
+      "LEGENDARY": 25000,
+      "MYTHIC": 25000,
+      "DIVINE": 25000
+    },
+    "reforgeStats": {
+      "COMMON": {
+        "mining_speed": -2,
+        "mining_fortune": 2
+      },
+      "UNCOMMON": {
+        "mining_speed": -5,
+        "mining_fortune": 5
+      },
+      "RARE": {
+        "mining_speed": -8,
+        "mining_fortune": 8
+      },
+      "EPIC": {
+        "mining_speed": -11,
+        "mining_fortune": 11
+      },
+      "LEGENDARY": {
+        "mining_speed": -14,
+        "mining_fortune": 14
+      },
+      "MYTHIC": {
+        "mining_speed": -17,
+        "mining_fortune": 17
+      },
+      "DIVINE": {
+        "mining_speed": -20,
+        "mining_fortune": 20
+      }
+    }
+  },
   "SPIRIT_DECOY": {
     "internalName": "SPIRIT_DECOY",
     "reforgeName": "Spiritual",
@@ -4796,6 +5103,61 @@
       },
       "DIVINE": {
         "foraging_wisdom": 10
+      }
+    }
+  },
+  "WATERMENS_ENCYCLOPEDIA": {
+    "internalName": "WATERMENS_ENCYCLOPEDIA",
+    "reforgeName": "Can be used to apply the",
+    "reforgeType": "blacksmith/reforge_stone",
+    "itemTypes": "ROD",
+    "requiredRarities": [
+      "COMMON",
+      "UNCOMMON",
+      "RARE",
+      "EPIC",
+      "LEGENDARY",
+      "MYTHIC",
+      "DIVINE"
+    ],
+    "reforgeCosts": {
+      "COMMON": 100000,
+      "UNCOMMON": 100000,
+      "RARE": 100000,
+      "EPIC": 100000,
+      "LEGENDARY": 100000,
+      "MYTHIC": 100000,
+      "DIVINE": 100000
+    },
+    "reforgeAbility": "§7Grants §3+10☯ Fishing Wisdom §7towards §7non §3 Sea Creature §7catches.",
+    "reforgeStats": {
+      "COMMON": {
+        "trophy_chance": 0.1,
+        "treasure_chance": 0.1
+      },
+      "UNCOMMON": {
+        "trophy_chance": 0.2,
+        "treasure_chance": 0.2
+      },
+      "RARE": {
+        "trophy_chance": 0.3,
+        "treasure_chance": 0.3
+      },
+      "EPIC": {
+        "trophy_chance": 0.4,
+        "treasure_chance": 0.4
+      },
+      "LEGENDARY": {
+        "trophy_chance": 0.6,
+        "treasure_chance": 0.6
+      },
+      "MYTHIC": {
+        "trophy_chance": 0.8,
+        "treasure_chance": 0.8
+      },
+      "DIVINE": {
+        "trophy_chance": 1,
+        "treasure_chance": 1
       }
     }
   },

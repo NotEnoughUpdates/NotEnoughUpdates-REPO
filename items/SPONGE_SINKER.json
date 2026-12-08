@@ -1,14 +1,14 @@
 {
   "itemid": "minecraft:paper",
   "displayname": "§fSponge Sinker",
-  "nbttag": "{ExtraAttributes:{id:\"SPONGE_SINKER\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/rod_part/sinker/sponge_sinker\",display:{Lore:[0:\"§7Materializes §fSponge §7in your\",1:\"§7inventory whenever you catch\",2:\"§7something.\",3:\"\",4:\"§7Talk to §2Roddy §7in the §2Backwater\",5:\"§2Bayou §7to apply this §9Sinker §7to a\",6:\"§7Fishing Rod.\",7:\"\",8:\"§4❣ §cRequires §aFishing Skill 5§c.\",9:\"§f§lCOMMON ROD PART\"],Name:\"§fSponge Sinker\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"SPONGE_SINKER\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/fishing/rod_part/sinker/sponge_sinker\",display:{Lore:[0:\"§7Materializes §fSponge §7in your\",1:\"§7inventory whenever you catch\",2:\"§7something.\",3:\"\",4:\"§7Talk to §2Roddy §7in the  §2Backwater\",5:\"§2Bayou §7to apply this §9Sinker §7to a\",6:\"§7Fishing Rod.\",7:\"\",8:\"§4❣ §cRequires §aFishing Skill 5§c.\",9:\"§f§lCOMMON ROD PART\"],Name:\"§fSponge Sinker\"}}",
   "damage": 0,
   "lore": [
     "§7Materializes §fSponge §7in your",
     "§7inventory whenever you catch",
     "§7something.",
     "",
-    "§7Talk to §2Roddy §7in the §2Backwater",
+    "§7Talk to §2Roddy §7in the  §2Backwater",
     "§2Bayou §7to apply this §9Sinker §7to a",
     "§7Fishing Rod.",
     "",
@@ -18,20 +18,25 @@
   "internalname": "SPONGE_SINKER",
   "clickcommand": "viewrecipe",
   "crafttext": "Requires: Sponge II",
-  "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Sponge_Sinker"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "WATER_LILY:16",
-    "A3": "",
-    "B1": "",
-    "B2": "SPONGE:4",
-    "B3": "",
-    "C1": "",
-    "C2": "SPONGE:4",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "WATER_LILY:16",
+      "A3": "",
+      "B1": "",
+      "B2": "SPONGE:4",
+      "B3": "",
+      "C1": "",
+      "C2": "SPONGE:4",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "SPONGE_SINKER"
+    }
+  ]
 }

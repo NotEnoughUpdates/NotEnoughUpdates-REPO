@@ -1,21 +1,30 @@
 {
-  "itemid": "minecraft:skull",
+  "itemid": "minecraft:spawn_egg",
   "displayname": "§9Rusty (NPC)",
-  "nbttag": "{HideFlags:254,SkullOwner:{Id:\"c9540683-51e4-3942-ad17-4f2c3f3ae4b7\",Properties:{textures:[0:{Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgyMmQ4ZTc1MWM4ZjJmZDRjODk0MmM0NGJkYjJmNWNhNGQ4YWU4ZTU3NWVkM2ViMzRjMThhODZlOTNiIn19fQ==\"}]},Name:\"c9540683-51e4-3942-ad17-4f2c3f3ae4b7\"},display:{Lore:[0:\"\"],Name:\"§9Rusty (NPC)\"},ExtraAttributes:{id:\"RUSTY_NPC\"}}",
-  "damage": 3,
+  "nbttag": "{ExtraAttributes:{id:\"RUSTY_NPC\"},HideFlags:254,ItemModel:\"minecraft:villager_spawn_egg\",display:{Lore:[0:\"\"],Name:\"§9Rusty (NPC)\"}}",
+  "damage": 120,
   "lore": [
     ""
   ],
   "internalname": "RUSTY_NPC",
   "clickcommand": "",
-  "modver": "2.1.1-PRE",
-  "x": -20,
-  "y": 79,
-  "z": -326,
-  "island": "mining_1",
   "crafttext": "",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Rusty"
+  ],
+  "x": -4,
+  "y": 76,
+  "z": -273,
+  "island": "mining_1",
+  "recipes": [
+    {
+      "type": "npc_shop",
+      "result": "RUSTYS_MINECART:1",
+      "cost": [
+        "SKYBLOCK_COIN:500"
+      ]
+    }
   ]
 }

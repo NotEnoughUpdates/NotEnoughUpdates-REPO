@@ -1,29 +1,45 @@
 {
   "itemid": "minecraft:skull",
-  "displayname": "§aSven Packmaster II §7(§c§lBOSS§r§7)",
-  "nbttag": "{ExtraAttributes:{id:\"SVEN_PACKMASTER_2_BOSS\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7e9af289-f295-3f8c-bd54-58b7667d5759\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjlkMWQzMTEzZWM0M2FjMjk2MWRkNTlmMjgxNzVmYjQ3MTg4NzNjNmM0NDhkZmNhODcyMjMxN2Q2NyJ9fX0\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Strong\",1:\"\",2:\"§aAgile\",3:\"§7The wolf is small and fast, making\",4:\"§7it hard to hit.\",5:\"\",6:\"§fTrue Damage\",7:\"§7Ignores your defense. Very painful.\"],Name:\"§aSven Packmaster II §7(§c§lBOSS§r§7)\"},ench:[]}",
+  "displayname": "§aSven Packmaster II §7(§c§lBOSS§7)",
+  "nbttag": "{ExtraAttributes:{id:\"SVEN_PACKMASTER_2_BOSS\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"7e9af289-f295-3f8c-bd54-58b7667d5759\",Properties:{textures:[0:{Name:\"textures\",Value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjlkMWQzMTEzZWM0M2FjMjk2MWRkNTlmMjgxNzVmYjQ3MTg4NzNjNmM0NDhkZmNhODcyMjMxN2Q2NyJ9fX0\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Strong\",1:\"\",2:\"§eMaul\",3:\"§8Passive\",4:\"§7Deals AOE damage to you every second.\",5:\"\",6:\"§cBloodfrenzy\",7:\"§8Passive\",8:\"§7Getting hit by most attacks grants the\",9:\"§7boss §c1 §7stack of §cBloodfrenzy§7. Killing pups\",10:\"§7grants §c3§7.\",11:\"§7Buffs §eMaul§7's damage, the boss' speed and\",12:\"§7its abilities.\",13:\"\",14:\"§2Ferocious Charge\",15:\"§8Ability\",16:\"§7Stops moving, then lunges towards you.\",17:\"\",18:\"§9Call the Alpha Pups\",19:\"§8At 50% HP\",20:\"§7Calls §e2 §fAlpha Chief Pups§7, each with their\",21:\"§7own movement and attack pattern. Each\",22:\"§7pup gives §e25% §7damage resistance to the\",23:\"§7boss.\"],Name:\"§aSven Packmaster II §7(§c§lBOSS§7)\"},ench:[]}",
   "damage": 3,
   "lore": [
     "§8Strong",
     "",
-    "§aAgile",
-    "§7The wolf is small and fast, making",
-    "§7it hard to hit.",
+    "§eMaul",
+    "§8Passive",
+    "§7Deals AOE damage to you every second.",
     "",
-    "§fTrue Damage",
-    "§7Ignores your defense. Very painful."
+    "§cBloodfrenzy",
+    "§8Passive",
+    "§7Getting hit by most attacks grants the",
+    "§7boss §c1 §7stack of §cBloodfrenzy§7. Killing pups",
+    "§7grants §c3§7.",
+    "§7Buffs §eMaul§7's damage, the boss' speed and",
+    "§7its abilities.",
+    "",
+    "§2Ferocious Charge",
+    "§8Ability",
+    "§7Stops moving, then lunges towards you.",
+    "",
+    "§9Call the Alpha Pups",
+    "§8At 50% HP",
+    "§7Calls §e2 §fAlpha Chief Pups§7, each with their",
+    "§7own movement and attack pattern. Each",
+    "§7pup gives §e25% §7damage resistance to the",
+    "§7boss."
   ],
   "internalname": "SVEN_PACKMASTER_2_BOSS",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 3.7.1-dev+mc1.21.5+g19c6b28",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Sven_Packmaster"
   ],
   "recipes": [
     {
-      "level": 75,
+      "level": 88,
       "xp": 25,
       "name": "§aSven Packmaster II",
       "render": "Wolf",
@@ -47,7 +63,7 @@
         },
         {
           "id": "DYE_CELESTE",
-          "chance": "0.0004%"
+          "chance": "0.0001%"
         }
       ]
     }

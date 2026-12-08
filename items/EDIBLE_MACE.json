@@ -1,41 +1,58 @@
 {
   "itemid": "minecraft:mutton",
   "displayname": "§9Edible Mace",
-  "nbttag": "{ExtraAttributes:{id:\"EDIBLE_MACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/slayer/wolf/weapons/edible_mace\",display:{Lore:[0:\"§7Damage: §c+125\",1:\"§7Strength: §c+25\",2:\"\",3:\"§6Ability: ME SMASH HEAD §e§lRIGHT CLICK\",4:\"§7Your next attack deals §cdouble damage §7and\",5:\"§7weakens §a Animal §7mobs, making them deal §c-35%\",6:\"§7damage for §a30 §7seconds.\",7:\"§8Debuff doesn't stack.\",8:\"§8Mana Cost: §b100\",9:\"\",10:\"§8This item can be reforged!\",11:\"§4☠ §cRequires §5Wolf Slayer 5§c.\",12:\"§9§lRARE SWORD\"],Name:\"§9Edible Mace\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"EDIBLE_MACE\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/slayer/wolf/weapons/edible_mace\",display:{Lore:[0:\"§7Damage: §c+60\",1:\"§7Strength: §c+10\",2:\"\",3:\"§7Deal §c+50%  Damage §7to Wolves.\",4:\"§7Take §c-20%  Damage §7from §a Animals§7.\",5:\"§7Grants §3+15☯ Combat Wisdom §7towards\",6:\"§a Animals§7.\",7:\"\",8:\"§6Ability: ME SMASH HEAD §e§lRIGHT CLICK\",9:\"§7Bonk a §fWolf Slayer Boss§7, removing half of its\",10:\"§4 Bloodfrenzy §7and interrupting its §cHowl\",11:\"§7ability. Deals §c50,000 §7damage increased by §c10%\",12:\"§7per §4 Bloodfrenzy §7stack removed.\",13:\"§8Mana Cost: §b150\",14:\"§8Cooldown: §a2s §8(per §4 Bloodfrenzy§8)\",15:\"\",16:\"§6Ability: Pack Mentality\",17:\"§7Deal §c+50%  Damage §7against wolves\",18:\"§7when wearing a full set of §9Armor of\",19:\"§9the Pack§7, §5Mastiff Armor §7or §6Wolfhound\",20:\"§6Armor§7.\",21:\"\",22:\"§8This item can be reforged!\",23:\"§4☠ §cRequires §5Wolf Slayer 2§c.\",24:\"§9§lRARE SLAYER SWORD\"],Name:\"§9Edible Mace\"}}",
   "damage": 0,
   "lore": [
-    "§7Damage: §c+125",
-    "§7Strength: §c+25",
+    "§7Damage: §c+60",
+    "§7Strength: §c+10",
+    "",
+    "§7Deal §c+50%  Damage §7to Wolves.",
+    "§7Take §c-20%  Damage §7from §a Animals§7.",
+    "§7Grants §3+15☯ Combat Wisdom §7towards",
+    "§a Animals§7.",
     "",
     "§6Ability: ME SMASH HEAD §e§lRIGHT CLICK",
-    "§7Your next attack deals §cdouble damage §7and",
-    "§7weakens §a Animal §7mobs, making them deal §c-35%",
-    "§7damage for §a30 §7seconds.",
-    "§8Debuff doesn't stack.",
-    "§8Mana Cost: §b100",
+    "§7Bonk a §fWolf Slayer Boss§7, removing half of its",
+    "§4 Bloodfrenzy §7and interrupting its §cHowl",
+    "§7ability. Deals §c50,000 §7damage increased by §c10%",
+    "§7per §4 Bloodfrenzy §7stack removed.",
+    "§8Mana Cost: §b150",
+    "§8Cooldown: §a2s §8(per §4 Bloodfrenzy§8)",
+    "",
+    "§6Ability: Pack Mentality",
+    "§7Deal §c+50%  Damage §7against wolves",
+    "§7when wearing a full set of §9Armor of",
+    "§9the Pack§7, §5Mastiff Armor §7or §6Wolfhound",
+    "§6Armor§7.",
     "",
     "§8This item can be reforged!",
-    "§4☠ §cRequires §5Wolf Slayer 5§c.",
-    "§9§lRARE SWORD"
+    "§4☠ §cRequires §5Wolf Slayer 2§c.",
+    "§9§lRARE SLAYER SWORD"
   ],
   "internalname": "EDIBLE_MACE",
   "clickcommand": "viewrecipe",
   "crafttext": "Requires: Wolf Slayer 5",
-  "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Edible_Mace"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "ENCHANTED_MUTTON:9",
-    "A3": "",
-    "B1": "",
-    "B2": "ENCHANTED_MUTTON:9",
-    "B3": "",
-    "C1": "",
-    "C2": "GOLDEN_TOOTH:18",
-    "C3": ""
-  },
-  "slayer_req": "WOLF_5"
+  "slayer_req": "WOLF_5",
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "ENCHANTED_MUTTON:9",
+      "A3": "",
+      "B1": "",
+      "B2": "ENCHANTED_MUTTON:9",
+      "B3": "",
+      "C1": "",
+      "C2": "WOLF_TOOTH:32",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "EDIBLE_MACE"
+    }
+  ]
 }

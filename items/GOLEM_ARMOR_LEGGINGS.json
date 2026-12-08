@@ -1,36 +1,40 @@
 {
   "itemid": "minecraft:iron_leggings",
-  "displayname": "§9Golem Armor Leggings",
-  "nbttag": "{ExtraAttributes:{id:\"GOLEM_ARMOR_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:iron_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+55\",1:\"§7Defense: §a+75\",2:\"\",3:\"§6Full Set Bonus: Absorption §7(0/4)\",4:\"§7Grants the wearer §aAbsorption 3§7 for\",5:\"§a20 seconds§7 when they kill an enemy.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§9§lRARE LEGGINGS\"],Name:\"§9Golem Armor Leggings\"}}",
+  "displayname": "§9Golem Leggings",
+  "nbttag": "{ExtraAttributes:{id:\"GOLEM_ARMOR_LEGGINGS\"},HideFlags:254,ItemModel:\"minecraft:iron_leggings\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+55\",1:\"§7Defense: §a+75\",2:\"\",3:\"§6Full Set Bonus: Absolute Tank §7(0/4)\",4:\"§7Grants immunity to knockback.\",5:\"\",6:\"§8This item can be reforged!\",7:\"§9§lRARE LEGGINGS\"],Name:\"§9Golem Leggings\"}}",
   "damage": 0,
   "lore": [
     "§7Health: §c+55",
     "§7Defense: §a+75",
     "",
-    "§6Full Set Bonus: Absorption §7(0/4)",
-    "§7Grants the wearer §aAbsorption 3§7 for",
-    "§a20 seconds§7 when they kill an enemy.",
+    "§6Full Set Bonus: Absolute Tank §7(0/4)",
+    "§7Grants immunity to knockback.",
     "",
     "§8This item can be reforged!",
     "§9§lRARE LEGGINGS"
   ],
   "internalname": "GOLEM_ARMOR_LEGGINGS",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Iron Ingot VI",
-  "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
+  "clickcommand": "",
+  "crafttext": "Requires: Iron Ingot IV",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Leggings"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_IRON:10",
-    "A2": "ENCHANTED_IRON:10",
-    "A3": "ENCHANTED_IRON:10",
-    "B1": "ENCHANTED_IRON:10",
-    "B2": "",
-    "B3": "ENCHANTED_IRON:10",
-    "C1": "ENCHANTED_IRON:10",
-    "C2": "",
-    "C3": "ENCHANTED_IRON:10"
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_IRON:1",
+      "A2": "ENCHANTED_IRON:1",
+      "A3": "ENCHANTED_IRON:1",
+      "B1": "ENCHANTED_IRON:1",
+      "B2": "",
+      "B3": "ENCHANTED_IRON:1",
+      "C1": "ENCHANTED_IRON:1",
+      "C2": "",
+      "C3": "ENCHANTED_IRON:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "GOLEM_ARMOR_LEGGINGS"
+    }
+  ]
 }

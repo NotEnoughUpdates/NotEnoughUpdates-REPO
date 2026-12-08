@@ -1,0 +1,49 @@
+{
+  "itemid": "minecraft:spawn_egg",
+  "displayname": "§9Old Man Duke (NPC)",
+  "nbttag": "{ExtraAttributes:{id:\"OLD_MAN_DUKE_NPC\"},HideFlags:254,ItemModel:\"minecraft:villager_spawn_egg\",display:{Lore:[0:\"\"],Name:\"§9Old Man Duke (NPC)\"}}",
+  "damage": 120,
+  "lore": [
+    ""
+  ],
+  "internalname": "OLD_MAN_DUKE_NPC",
+  "clickcommand": "",
+  "crafttext": "",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+  "infoType": "",
+  "info": [],
+  "island": "mining_2",
+  "x": -16,
+  "y": 40,
+  "z": -425,
+  "recipes": [
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_COIN:5000.0"
+      ],
+      "result": "SMALL_ANDESITE_CHUNK:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_COIN:50000.0"
+      ],
+      "result": "MEDIUM_ANDESITE_CHUNK:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_COIN:500000.0"
+      ],
+      "result": "LARGE_ANDESITE_CHUNK:1"
+    },
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_COIN:5000000.0"
+      ],
+      "result": "GIANT_ANDESITE_CHUNK:1"
+    }
+  ]
+}

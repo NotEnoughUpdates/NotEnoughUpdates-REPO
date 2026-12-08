@@ -10,22 +10,27 @@
     "§9§lRARE"
   ],
   "internalname": "TITANIC_EXP_BOTTLE",
-  "clickcommand": "viewrecipe",
+  "clickcommand": "",
   "crafttext": "Requires: Lapis Lazuli VIII",
   "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Titanic_Experience_Bottle"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-    "A3": "",
-    "B1": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-    "B2": "GLASS_BOTTLE:1",
-    "B3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-    "C1": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-    "C2": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
-    "C3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1"
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "A3": "",
+      "B1": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "B2": "GLASS_BOTTLE:1",
+      "B3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "C1": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "C2": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "C3": "ENCHANTED_LAPIS_LAZULI_BLOCK:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "TITANIC_EXP_BOTTLE"
+    }
+  ]
 }

@@ -1,36 +1,40 @@
 {
-  "itemid": "minecraft:iron_helmet",
-  "displayname": "§9Golem Armor Helmet",
-  "nbttag": "{ExtraAttributes:{id:\"GOLEM_ARMOR_HELMET\"},HideFlags:254,ItemModel:\"minecraft:iron_helmet\",Unbreakable:1B,display:{Lore:[0:\"§7Health: §c+45\",1:\"§7Defense: §a+45\",2:\"\",3:\"§6Full Set Bonus: Absorption §7(0/4)\",4:\"§7Grants the wearer §aAbsorption 3§7 for\",5:\"§a20 seconds§7 when they kill an enemy.\",6:\"\",7:\"§8This item can be reforged!\",8:\"§9§lRARE HELMET\"],Name:\"§9Golem Armor Helmet\"}}",
-  "damage": 0,
+  "itemid": "minecraft:skull",
+  "displayname": "§9Golem Helmet",
+  "nbttag": "{ExtraAttributes:{id:\"GOLEM_ARMOR_HELMET\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"c167abcd-3e49-3efd-a590-b54febd621af\",Properties:{textures:[0:{Name:\"textures\",Signature:\"LKPNStMNLlbl1Ku+7Afr+eh86VgSlpOkldzdmzjisJjsulxAm5RO+scviC/i5ZkyB9Q17xjz6OvB7KSfP4n0zMHhdAglHk4yDM2NgvARB0D5xSchKKzkQfM9feFsbdQ6yxWz9BlDfvqCoY+l81ZeWuEtXJvzCSoeVDBCVc6RwgTiC2zwFNvTztdTqyG/GaMzcCJ35oyxt7N5fZL3SvSxjqa3WSQxe6uAYVuIoTaxTZUz0xgLpVTeSRLj5iDCTRkNKe5LYr55Diq4fsjXJpljnIeLQBrowQ8m1Cng2lQhYyun49ggWPbn5k5r4/1JDE8O+/C0XSesZLdlCGPFE2VUcA04kh2EwC2MhGoFTevHHbTPCT6DRKJx80AbWcFmKpV0w5Kpc9JlmB3all2Dm+aSOpsllCku1sTCXwKGNKZUhYB467Pr887TO5PVU7Cw8BMsFjSVzLSKo2N2ii90mWu5iLc5fYCckL8xZkx/eGoRjGD1/cPOwe+8l70xa0TTFqv9aa91S7xCe3UKjHFolIrVMyyfYuz3C89TLSfpNWHTzAD1IFzXGqoG1JpKjbRtnsA65tvkTjvww5FKjDuguTew72WLlXbsBU+Os3H5dpIFB9JWnkMXQVerJxqlcGhjGDuacOKRFSFiCA7OQs4zcmM+FqI/apfZ+XIKCFm/nv7dR48=\",Value:\"eyJ0aW1lc3RhbXAiOjE0OTg2ODk3NjgzNTAsInByb2ZpbGVJZCI6Ijc1N2Y5MGIyMjM0NDRiOGQ4ZGFjODI0MjMyZTJjZWNlIiwicHJvZmlsZU5hbWUiOiJNSEZfR29sZW0iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5MDkxZDc5ZWEwZjU5ZWY3ZWY5NGQ3YmJhNmU1ZjE3ZjJmN2Q0NTcyYzQ0ZjkwZjc2YzQ4MTlhNzE0In19fQ==\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Health: §c+45\",1:\"§7Defense: §a+45\",2:\"\",3:\"§6Full Set Bonus: Absolute Tank §7(0/4)\",4:\"§7Grants immunity to knockback.\",5:\"\",6:\"§8This item can be reforged!\",7:\"§9§lRARE HELMET\"],Name:\"§9Golem Helmet\"}}",
+  "damage": 3,
   "lore": [
     "§7Health: §c+45",
     "§7Defense: §a+45",
     "",
-    "§6Full Set Bonus: Absorption §7(0/4)",
-    "§7Grants the wearer §aAbsorption 3§7 for",
-    "§a20 seconds§7 when they kill an enemy.",
+    "§6Full Set Bonus: Absolute Tank §7(0/4)",
+    "§7Grants immunity to knockback.",
     "",
     "§8This item can be reforged!",
     "§9§lRARE HELMET"
   ],
   "internalname": "GOLEM_ARMOR_HELMET",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Iron Ingot VI",
-  "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
+  "clickcommand": "",
+  "crafttext": "Requires: Iron Ingot IV",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Helmet"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_IRON:10",
-    "A2": "ENCHANTED_IRON:10",
-    "A3": "ENCHANTED_IRON:10",
-    "B1": "ENCHANTED_IRON:10",
-    "B2": "",
-    "B3": "ENCHANTED_IRON:10",
-    "C1": "",
-    "C2": "",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "ENCHANTED_IRON:1",
+      "A2": "ENCHANTED_IRON:1",
+      "A3": "ENCHANTED_IRON:1",
+      "B1": "ENCHANTED_IRON:1",
+      "B2": "",
+      "B3": "ENCHANTED_IRON:1",
+      "C1": "",
+      "C2": "",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "GOLEM_ARMOR_HELMET"
+    }
+  ]
 }

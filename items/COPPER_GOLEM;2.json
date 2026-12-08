@@ -1,0 +1,44 @@
+{
+  "itemid": "minecraft:skull",
+  "displayname": "§7[Lvl {LVL}] §9Copper Golem",
+  "nbttag": "{ExtraAttributes:{id:\"COPPER_GOLEM;2\",petInfo:\"{\\\"type\\\":\\\"COPPER_GOLEM\\\",\\\"tier\\\":\\\"RARE\\\",\\\"exp\\\":0.0,\\\"candyUsed\\\":0}\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"652d79f8-a9f3-3eeb-9fd3-abe4274646d1\",Properties:{textures:[0:{Name:\"textures\",Signature:\"tX+yfFCoXbwuh2EtCjvVvzT+sN1tdxIMkprDtBm896fG26X40cyIF6pXAcVqJbdiHNP05ifd9lyK49OJvfQ07zw1/zPwlswRBmkGyoRNEZqHmLUrbLQG4dOXNy/+o5rAWBXdUaL1BWEqONCjebl7Lc6wTvUWMt3HRT4VGX3ic4OXjBaB61S6I+bOEeshPbMf+MIK0QR8Pu6mIR73YO6rOCUyyUHtIGL5eI5bHvdPaFAAvL/goRYgVqU95gkwmqq4IqxKmxEfBK76w+xBgd5H49wKbdCAEWpXUfTR/wIejsVcPxoyL95Nd9fd0nVAnjCL+TQtbuJDThvPUk5C/qNUhNPnxJkHoU5NKfZ8AlbdSfCHqHSlEusJmPIoCwXocQJ3SJPCdLhpsIfurJr7b4PNsGuD3aQP1JZ6qGdrg5EwV7EUBwVDCZHFDdDZZ/+pRnBIj+6LAKc0pRdBsJDUL1S6sPULArKRb0Ww+eRPkSLTedqN/acbv1pk2zMxBhD0vNyPlw2fcg54RIRjwE3pzY3ilY0XEOhjTZ1RiB6GRSCSHICDiRvzabk5hR8oqoTpcP/P/QUGBiJ1xfCQ+U+uTYSr7XfPYLhcdmnnpfDKwTM2ONYeY5lynuhKNcqiiDVsnmDkjIpxkfDMyqchoBd2hP5bJrQ+QZa3bl8zKnJ+cQzzWZg=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5NjE2NzQ3ODU0MCwKICAicHJvZmlsZUlkIiA6ICJlYjM0ODc2ODEyZDU0YjVhOGJkZmEwY2U0YWQwNDNkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJSYXJlczUwMDAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY0MGMxZTAzYjFhZjgxNjE1MWYyN2NmZDUzMzQ0MTRiMGNiZDJmZmVhZDQ4ZjNkYzAzYmMxNzdlMTg5NDhmMiIKICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§8Mining Pet\",1:\"\",2:\"§7Mining Speed: §6+{MINING_SPEED}\",3:\"\",4:\"§6Metallic Affinity\",5:\"§7Grants §6+{0} Mining Fortune §7towards\",6:\"§6Copper§7, §6Iron§7, and §6Gold Ore§7.\",7:\"\",8:\"§6Well-Oiled\",9:\"§7Entering an  Area you haven't\",10:\"§7visited in §a5m §7grants §6+{1} Mining\",11:\"§6Speed §7and §6+{2} Mining Fortune §7for\",12:\"§a60s§7.\",13:\"\",14:\"§eRight-click to add this pet to your pet menu!\",15:\"\",16:\"§8Can be upgraded at Kat in The Hub!\",17:\"§9§lRARE PET\"],Name:\"§7[Lvl {LVL}] §9Copper Golem\"}}",
+  "damage": 3,
+  "lore": [
+    "§8Mining Pet",
+    "",
+    "§7Mining Speed: §6+{MINING_SPEED}",
+    "",
+    "§6Metallic Affinity",
+    "§7Grants §6+{0} Mining Fortune §7towards",
+    "§6Copper§7, §6Iron§7, and §6Gold Ore§7.",
+    "",
+    "§6Well-Oiled",
+    "§7Entering an  Area you haven't",
+    "§7visited in §a5m §7grants §6+{1} Mining",
+    "§6Speed §7and §6+{2} Mining Fortune §7for",
+    "§a60s§7.",
+    "",
+    "§eRight-click to add this pet to your pet menu!",
+    "",
+    "§8Can be upgraded at Kat in The Hub!",
+    "§9§lRARE PET"
+  ],
+  "internalname": "COPPER_GOLEM;2",
+  "clickcommand": "",
+  "crafttext": "",
+  "modver": "Firmament 44.3.0-dev+mc26.2+g60a6a1b9",
+  "infoType": "",
+  "info": [],
+  "recipes": [
+    {
+      "type": "katgrade",
+      "coins": 0,
+      "time": 600,
+      "input": "COPPER_GOLEM;1",
+      "output": "COPPER_GOLEM;2",
+      "items": [
+        "MEDIUM_COPPER_ENGINE:1"
+      ]
+    }
+  ]
+}

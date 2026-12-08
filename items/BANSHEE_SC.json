@@ -14,17 +14,17 @@
   "internalname": "BANSHEE_SC",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 44.2.0-dev+mc26.2+g955aae4",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Banshee"
   ],
   "recipes": [
     {
-      "level": 56,
-      "coins": 70,
-      "fishing_xp": 700,
-      "xp": 73,
+      "level": 10,
+      "coins": 12,
+      "fishing_xp": 125,
+      "xp": 13,
       "name": "§2Banshee",
       "render": "@neurepo:mobs/banshee.json",
       "panorama": "fishing_1",
@@ -37,8 +37,16 @@
       ],
       "drops": [
         {
+          "id": "RAW_FISH-3:8",
+          "chance": "100%"
+        },
+        {
           "id": "WATER_LILY:8",
           "chance": "100%"
+        },
+        {
+          "id": "ENCHANTED_PUFFERFISH",
+          "chance": "5%"
         },
         {
           "id": "TORN_CLOTH",

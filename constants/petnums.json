@@ -497,7 +497,6 @@
           0.25,
           0.2,
           0.05
-          
         ],
         "statNums": {
           "FISHING_SPEED": 0.4,
@@ -1260,6 +1259,110 @@
       }
     }
   },
+  "COPPER_GOLEM": {
+    "COMMON": {
+      "1": {
+        "otherNums": [
+          0.5
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          50
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
+          1
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          1,
+          0.75,
+          0.5
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          75,
+          50
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    },
+    "EPIC": {
+      "1": {
+        "otherNums": [
+          1,
+          1.5,
+          1
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          150,
+          100
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    },
+    "LEGENDARY": {
+      "1": {
+        "otherNums": [
+          1,
+          1.5,
+          1
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          150,
+          100
+        ],
+        "statNums": {
+          "MINING_SPEED": 150
+        }
+      }
+    }
+  },
   "CROW": {
     "COMMON": {
       "1": {
@@ -1374,106 +1477,146 @@
     "COMMON": {
       "1": {
         "otherNums": [
-          0.06
+          0.5
         ],
         "statNums": {
-          "INTELLIGENCE": 1.0,
-          "SEA_CREATURE_CHANCE": 0.05
+          "FISHING_SPEED": 0.2,
+          "SEA_CREATURE_CHANCE": 0.03,
+          "PET_GROWTH": 2.5
         }
       },
       "100": {
         "otherNums": [
-          6
+          1
         ],
         "statNums": {
-          "INTELLIGENCE": 100.0,
-          "SEA_CREATURE_CHANCE": 5.0
+          "FISHING_SPEED": 20,
+          "SEA_CREATURE_CHANCE": 2.5,
+          "PET_GROWTH": 25
         }
       }
     },
     "UNCOMMON": {
       "1": {
         "otherNums": [
-          0.08
+          0.75
         ],
         "statNums": {
-          "INTELLIGENCE": 1.0,
-          "SEA_CREATURE_CHANCE": 0.05
+          "FISHING_SPEED": 0.2,
+          "SEA_CREATURE_CHANCE": 0.03,
+          "PET_GROWTH": 2.5
         }
       },
       "100": {
         "otherNums": [
-          8
+          1.5
         ],
         "statNums": {
-          "INTELLIGENCE": 100.0,
-          "SEA_CREATURE_CHANCE": 5.0
+          "FISHING_SPEED": 20,
+          "SEA_CREATURE_CHANCE": 2.5,
+          "PET_GROWTH": 25
         }
       }
     },
     "RARE": {
       "1": {
         "otherNums": [
-          0.08,
-          0.07
+          0.75,
+          0.04
         ],
         "statNums": {
-          "INTELLIGENCE": 1.0,
-          "SEA_CREATURE_CHANCE": 0.05
+          "FISHING_SPEED": 0.2,
+          "SEA_CREATURE_CHANCE": 0.03,
+          "PET_GROWTH": 2.5
         }
       },
       "100": {
         "otherNums": [
-          8,
-          7
+          1.5,
+          4
         ],
         "statNums": {
-          "INTELLIGENCE": 100.0,
-          "SEA_CREATURE_CHANCE": 5.0
+          "FISHING_SPEED": 20,
+          "SEA_CREATURE_CHANCE": 2.5,
+          "PET_GROWTH": 25
         }
       }
     },
     "EPIC": {
       "1": {
         "otherNums": [
-          0.1,
-          0.1
+          1,
+          0.05
         ],
         "statNums": {
-          "INTELLIGENCE": 1.0,
-          "SEA_CREATURE_CHANCE": 0.05
+          "FISHING_SPEED": 0.2,
+          "SEA_CREATURE_CHANCE": 0.03,
+          "PET_GROWTH": 2.5
         }
       },
       "100": {
         "otherNums": [
-          10,
-          10
+          2,
+          5
         ],
         "statNums": {
-          "INTELLIGENCE": 100.0,
-          "SEA_CREATURE_CHANCE": 5.0
+          "FISHING_SPEED": 20,
+          "SEA_CREATURE_CHANCE": 2.5,
+          "PET_GROWTH": 25
         }
       }
     },
     "LEGENDARY": {
       "1": {
         "otherNums": [
-          0.1,
-          0.1
+          1,
+          0.05,
+          0.05
         ],
         "statNums": {
-          "INTELLIGENCE": 1.0,
-          "SEA_CREATURE_CHANCE": 0.05
+          "FISHING_SPEED": 0.2,
+          "SEA_CREATURE_CHANCE": 0.03,
+          "PET_GROWTH": 2.5
         }
       },
       "100": {
         "otherNums": [
-          10,
-          10
+          2.5,
+          5,
+          5
         ],
         "statNums": {
-          "INTELLIGENCE": 100.0,
-          "SEA_CREATURE_CHANCE": 5.0
+          "FISHING_SPEED": 20,
+          "SEA_CREATURE_CHANCE": 2.5,
+          "PET_GROWTH": 25
+        }
+      }
+    },
+    "MYTHIC": {
+      "1": {
+        "otherNums": [
+          1,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "statNums": {
+          "FISHING_SPEED": 0.2,
+          "SEA_CREATURE_CHANCE": 0.03,
+          "PET_GROWTH": 2.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          2.5,
+          5,
+          5,
+          20
+        ],
+        "statNums": {
+          "FISHING_SPEED": 20,
+          "SEA_CREATURE_CHANCE": 2.5,
+          "PET_GROWTH": 25
         }
       }
     }
@@ -2619,47 +2762,111 @@
     }
   },
   "GOLEM": {
-    "EPIC": {
+    "COMMON": {
       "1": {
         "otherNums": [
-          0.2
+          0.5
         ],
         "statNums": {
-          "HEALTH": 1.0,
-          "STRENGTH": 0.05,
-          "SWING_RANGE": 0.01
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
         }
       },
       "100": {
         "otherNums": [
-          25
+          50
         ],
         "statNums": {
-          "HEALTH": 150.0,
-          "STRENGTH": 50.0,
-          "SWING_RANGE": 1
+          "DEFENSE": 100,
+          "STRENGTH": 50
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
+          1
+        ],
+        "statNums": {
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100
+        ],
+        "statNums": {
+          "DEFENSE": 100,
+          "STRENGTH": 50
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          1,
+          0.15
+        ],
+        "statNums": {
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          15
+        ],
+        "statNums": {
+          "DEFENSE": 100,
+          "STRENGTH": 50
+        }
+      }
+    },
+    "EPIC": {
+      "1": {
+        "otherNums": [
+          1,
+          0.33
+        ],
+        "statNums": {
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          100,
+          33
+        ],
+        "statNums": {
+          "DEFENSE": 100,
+          "STRENGTH": 50
         }
       }
     },
     "LEGENDARY": {
       "1": {
         "otherNums": [
-          0.2
+          1,
+          0.33,
+          0.4
         ],
         "statNums": {
-          "HEALTH": 1.0,
-          "STRENGTH": 0.05,
-          "SWING_RANGE": 0.01
+          "DEFENSE": 1,
+          "STRENGTH": 0.5
         }
       },
       "100": {
         "otherNums": [
-          25
+          100,
+          33,
+          40
         ],
         "statNums": {
-          "HEALTH": 150.0,
-          "STRENGTH": 50.0,
-          "SWING_RANGE": 1
+          "DEFENSE": 100,
+          "STRENGTH": 50
         }
       }
     }
@@ -3132,6 +3339,30 @@
     }
   },
   "HOUND": {
+    "COMMON": {
+      "1": {
+        "otherNums": [
+          0.1
+        ],
+        "statNums": {
+          "BONUS_ATTACK_SPEED": 0.25,
+          "FEROCITY": 0.05,
+          "STRENGTH": 0.4,
+          "SPEED": 0.1
+        }
+      },
+      "100": {
+        "otherNums": [
+          3
+        ],
+        "statNums": {
+          "BONUS_ATTACK_SPEED": 25.0,
+          "FEROCITY": 5.0,
+          "STRENGTH": 40.0,
+          "SPEED": 10
+        }
+      }
+    },
     "EPIC": {
       "1": {
         "otherNums": [
@@ -4996,7 +5227,7 @@
     "EPIC": {
       "1": {
         "otherNums": [
-          0.25
+          0.2
         ],
         "statNums": {
           "DEFENSE": 2.0,
@@ -5046,6 +5277,7 @@
         ],
         "statNums": {
           "HEALTH": 1.0,
+          "PET_GROWTH": 1.0,
           "SEA_CREATURE_CHANCE": 0.05,
           "FISHING_SPEED": 0.25
         }
@@ -5058,6 +5290,7 @@
         ],
         "statNums": {
           "HEALTH": 100.0,
+          "PET_GROWTH": 100.0,
           "SEA_CREATURE_CHANCE": 5.0,
           "FISHING_SPEED": 25.0
         }
