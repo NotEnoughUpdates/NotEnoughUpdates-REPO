@@ -16,15 +16,34 @@
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Ice"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "ICE:32",
-    "A3": "",
-    "B1": "ICE:32",
-    "B2": "ICE:32",
-    "B3": "ICE:32",
-    "C1": "",
-    "C2": "ICE:32",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "PACKED_ICE:32",
+      "A3": "",
+      "B1": "PACKED_ICE:32",
+      "B2": "PACKED_ICE:32",
+      "B3": "PACKED_ICE:32",
+      "C1": "",
+      "C2": "PACKED_ICE:32",
+      "C3": "",
+      "type": "crafting",
+      "count": 9,
+      "overrideOutputId": "ENCHANTED_ICE"
+    },
+    {
+      "A1": "",
+      "A2": "ICE:32",
+      "A3": "",
+      "B1": "ICE:32",
+      "B2": "ICE:32",
+      "B3": "ICE:32",
+      "C1": "",
+      "C2": "ICE:32",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "ENCHANTED_ICE"
+    }
+  ]
 }
