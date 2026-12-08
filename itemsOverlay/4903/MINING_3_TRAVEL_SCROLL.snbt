@@ -1,7 +1,7 @@
 {
 	components: {
 		"minecraft:custom_data": {
-			id: "FORAGING_1_TRAVEL_SCROLL"
+			id: "MINING_3_TRAVEL_SCROLL"
 		},
 		"minecraft:tooltip_display": {
 			hidden_components: [
@@ -15,8 +15,8 @@
 				"minecraft:banner_patterns",
 				"minecraft:trim",
 				"minecraft:potion_contents",
-				"minecraft:block_entity_data",
-				"minecraft:dyed_color"
+				"minecraft:dyed_color",
+				"minecraft:charged_projectiles"
 			]
 		},
 		"minecraft:tooltip_style": "hypixel_skyblock:rare"
@@ -24,7 +24,7 @@
 	count: 1,
 	id: "minecraft:map",
 	source: {
-		dataVersion: 4325,
-		modVersion: "Firmament 3.1.0-dev+mc1.21.5+g4907900"
+		dataVersion: 4903,
+		modVersion: "Firmament 44.2.0-dev+mc26.2+g613848a"
 	}
 }

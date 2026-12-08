@@ -3,16 +3,44 @@
 		"minecraft:custom_data": {
 			id: "MINER_SKELETON_MONSTER"
 		},
+		"minecraft:profile": {
+			id: [I;
+				-211121015,
+				-907723626,
+				-1381145310,
+				-578874605
+			],
+			name: "",
+			properties: [
+				{
+					name: "textures",
+					value: "ewogICJ0aW1lc3RhbXAiIDogMTY2NDU1MTc0NjI4MSwKICAicHJvZmlsZUlkIiA6ICI5NTE3OTkxNjljYzE0MGY1OGM2MmRjOGZmZTU3NjBiZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJZdWFyaWciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGRlOGJiZDdmNmQ3N2ExNjE0ODY1ZWY2YTFkMzFmNTNmNzk3NTUwZDE0ZWUyMWQxMDdhODQxNWMxNGI0OGNhNiIKICAgIH0KICB9Cn0="
+				}
+			]
+		},
 		"minecraft:tooltip_display": {
 			hidden_components: [
+				"minecraft:painting/variant",
+				"minecraft:fireworks",
+				"minecraft:attribute_modifiers",
+				"minecraft:enchantments",
+				"minecraft:stored_enchantments",
+				"minecraft:trim",
+				"minecraft:charged_projectiles",
+				"minecraft:jukebox_playable",
+				"minecraft:map_id",
+				"minecraft:unbreakable",
+				"minecraft:written_book_content",
+				"minecraft:banner_patterns",
+				"minecraft:potion_contents",
 				"minecraft:dyed_color"
 			]
 		}
 	},
 	count: 1,
-	id: "minecraft:skeleton_skull",
+	id: "minecraft:player_head",
 	source: {
 		dataVersion: 4903,
-		modVersion: "Firmament 44.2.0-dev+mc26.2+g955aae4"
+		modVersion: "Firmament 44.2.0-dev+mc26.2+g613848a"
 	}
 }
