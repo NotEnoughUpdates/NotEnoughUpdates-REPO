@@ -56,6 +56,68 @@
     }
   },
   "BAL": {
+    "COMMON": {
+      "1": {
+        "otherNums": [
+          0.01
+        ],
+        "statNums": {
+          "MINING_FORTUNE": 1.0,
+          "HEAT_RESISTANCE": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          1
+        ],
+        "statNums": {
+          "MINING_FORTUNE": 100,
+          "HEAT_RESISTANCE": 150
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
+          0.02
+        ],
+        "statNums": {
+          "MINING_FORTUNE": 1.0,
+          "HEAT_RESISTANCE": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          2
+        ],
+        "statNums": {
+          "MINING_FORTUNE": 100,
+          "HEAT_RESISTANCE": 150
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          0.02,
+          0.02
+        ],
+        "statNums": {
+          "MINING_FORTUNE": 1.0,
+          "HEAT_RESISTANCE": 1.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          2,
+          2
+        ],
+        "statNums": {
+          "MINING_FORTUNE": 100,
+          "HEAT_RESISTANCE": 150
+        }
+      }
+    },
     "EPIC": {
       "1": {
         "otherNums": [
@@ -2158,6 +2220,46 @@
     }
   },
   "FLYING_FISH": {
+    "COMMON": {
+      "1": {
+        "otherNums": [
+          0.4
+        ],
+        "statNums": {
+          "DEFENSE": 0.5,
+          "STRENGTH": 0.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          40
+        ],
+        "statNums": {
+          "DEFENSE": 50.0,
+          "STRENGTH": 50.0
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
+          0.6
+        ],
+        "statNums": {
+          "DEFENSE": 0.5,
+          "STRENGTH": 0.5
+        }
+      },
+      "100": {
+        "otherNums": [
+          60
+        ],
+        "statNums": {
+          "DEFENSE": 50.0,
+          "STRENGTH": 50.0
+        }
+      }
+    },
     "RARE": {
       "1": {
         "otherNums": [
@@ -2444,6 +2546,32 @@
     }
   },
   "GHOUL": {
+    "COMMON": {
+      "1": {
+        "otherNums": [
+          0.3
+        ],
+        "statNums": {
+          "HEALTH": 1.0,
+          "FEROCITY": 0.05,
+          "INTELLIGENCE": 0.75,
+          "VITALITY": 0.15,
+          "MENDING": 0.25
+        }
+      },
+      "100": {
+        "otherNums": [
+          30
+        ],
+        "statNums": {
+          "HEALTH": 100.0,
+          "FEROCITY": 5.0,
+          "INTELLIGENCE": 75.0,
+          "VITALITY": 15,
+          "MENDING": 25
+        }
+      }
+    },
     "EPIC": {
       "1": {
         "otherNums": [
@@ -3372,7 +3500,7 @@
     "COMMON": {
       "1": {
         "otherNums": [
-          0.1
+          0.5
         ],
         "statNums": {
           "BONUS_ATTACK_SPEED": 0.25,
@@ -3383,7 +3511,57 @@
       },
       "100": {
         "otherNums": [
-          3
+          50
+        ],
+        "statNums": {
+          "BONUS_ATTACK_SPEED": 25.0,
+          "FEROCITY": 5.0,
+          "STRENGTH": 40.0,
+          "SPEED": 10
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
+          0.8
+        ],
+        "statNums": {
+          "BONUS_ATTACK_SPEED": 0.25,
+          "FEROCITY": 0.05,
+          "STRENGTH": 0.4,
+          "SPEED": 0.1
+        }
+      },
+      "100": {
+        "otherNums": [
+          80
+        ],
+        "statNums": {
+          "BONUS_ATTACK_SPEED": 25.0,
+          "FEROCITY": 5.0,
+          "STRENGTH": 40.0,
+          "SPEED": 10
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          0.8,
+          0.2
+        ],
+        "statNums": {
+          "BONUS_ATTACK_SPEED": 0.25,
+          "FEROCITY": 0.05,
+          "STRENGTH": 0.4,
+          "SPEED": 0.1
+        }
+      },
+      "100": {
+        "otherNums": [
+          80,
+          20
         ],
         "statNums": {
           "BONUS_ATTACK_SPEED": 25.0,
@@ -3396,8 +3574,8 @@
     "EPIC": {
       "1": {
         "otherNums": [
-          0.1,
-          1
+          1,
+          0.3
         ],
         "statNums": {
           "BONUS_ATTACK_SPEED": 0.25,
@@ -3408,7 +3586,7 @@
       },
       "100": {
         "otherNums": [
-          5,
+          100,
           30
         ],
         "statNums": {
@@ -3422,9 +3600,9 @@
     "LEGENDARY": {
       "1": {
         "otherNums": [
-          0.1,
+          1,
           0.3,
-          1.005
+          0.5
         ],
         "statNums": {
           "BONUS_ATTACK_SPEED": 0.25,
@@ -3435,9 +3613,9 @@
       },
       "100": {
         "otherNums": [
-          5,
+          100,
           30,
-          1.5
+          50
         ],
         "statNums": {
           "BONUS_ATTACK_SPEED": 25.0,
@@ -6019,11 +6197,10 @@
     }
   },
   "SLUG": {
-    "EPIC": {
+    "COMMON": {
       "1": {
         "otherNums": [
-          1,
-          0.4
+          0.2
         ],
         "statNums": {
           "DEFENSE": 0.2,
@@ -6032,8 +6209,7 @@
       },
       "100": {
         "otherNums": [
-          50,
-          40
+          20
         ],
         "statNums": {
           "DEFENSE": 20.0,
@@ -6041,10 +6217,51 @@
         }
       }
     },
-    "LEGENDARY": {
+    "UNCOMMON": {
       "1": {
         "otherNums": [
-          1,
+          0.2
+        ],
+        "statNums": {
+          "DEFENSE": 0.2,
+          "INTELLIGENCE": 0.25
+        }
+      },
+      "100": {
+        "otherNums": [
+          20
+        ],
+        "statNums": {
+          "DEFENSE": 20.0,
+          "INTELLIGENCE": 25.0
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          0.3,
+          0.75
+        ],
+        "statNums": {
+          "DEFENSE": 0.2,
+          "INTELLIGENCE": 0.25
+        }
+      },
+      "100": {
+        "otherNums": [
+          20,
+          75
+        ],
+        "statNums": {
+          "DEFENSE": 20.0,
+          "INTELLIGENCE": 25.0
+        }
+      }
+    },
+    "EPIC": {
+      "1": {
+        "otherNums": [
           0.4,
           1
         ],
@@ -6055,9 +6272,32 @@
       },
       "100": {
         "otherNums": [
-          50,
           40,
           100
+        ],
+        "statNums": {
+          "DEFENSE": 20.0,
+          "INTELLIGENCE": 25.0
+        }
+      }
+    },
+    "LEGENDARY": {
+      "1": {
+        "otherNums": [
+          0.4,
+          1,
+          0.5
+        ],
+        "statNums": {
+          "DEFENSE": 0.2,
+          "INTELLIGENCE": 0.25
+        }
+      },
+      "100": {
+        "otherNums": [
+          40,
+          100,
+          50
         ],
         "statNums": {
           "DEFENSE": 20.0,
@@ -6389,10 +6629,10 @@
     }
   },
   "SCATHA": {
-    "RARE": {
+    "COMMON": {
       "1": {
         "otherNums": [
-          0.3
+          0.2
         ],
         "statNums": {
           "MINING_SPEED": 1.0,
@@ -6401,7 +6641,29 @@
       },
       "100": {
         "otherNums": [
-          30
+          20
+        ],
+        "statNums": {
+          "MINING_SPEED": 100,
+          "MINING_FORTUNE": 125
+        }
+      }
+    },
+    "RARE": {
+      "1": {
+        "otherNums": [
+          0.4,
+          0.75
+        ],
+        "statNums": {
+          "MINING_SPEED": 1.0,
+          "MINING_FORTUNE": 1.25
+        }
+      },
+      "100": {
+        "otherNums": [
+          40,
+          75
         ],
         "statNums": {
           "MINING_SPEED": 100,
@@ -6412,7 +6674,7 @@
     "EPIC": {
       "1": {
         "otherNums": [
-          0.4,
+          0.5,
           1
         ],
         "statNums": {
@@ -6422,7 +6684,7 @@
       },
       "100": {
         "otherNums": [
-          40,
+          50,
           100
         ],
         "statNums": {
@@ -6621,10 +6883,32 @@
     }
   },
   "TARANTULA": {
+    "COMMON": {
+      "1": {
+        "otherNums": [
+          0.25
+        ],
+        "statNums": {
+          "CRIT_CHANCE": 0.1,
+          "CRIT_DAMAGE": 0.3,
+          "STRENGTH": 0.1
+        }
+      },
+      "100": {
+        "otherNums": [
+          25
+        ],
+        "statNums": {
+          "CRIT_CHANCE": 10.0,
+          "CRIT_DAMAGE": 30.0,
+          "STRENGTH": 10.0
+        }
+      }
+    },
     "EPIC": {
       "1": {
         "otherNums": [
-          0.3,
+          0.5,
           0.5
         ],
         "statNums": {
@@ -6635,7 +6919,7 @@
       },
       "100": {
         "otherNums": [
-          30,
+          50,
           50
         ],
         "statNums": {
@@ -6648,9 +6932,9 @@
     "LEGENDARY": {
       "1": {
         "otherNums": [
-          0.3,
           0.5,
-          0.5
+          0.5,
+          0.3
         ],
         "statNums": {
           "CRIT_CHANCE": 0.1,
@@ -6660,9 +6944,9 @@
       },
       "100": {
         "otherNums": [
-          30,
           50,
-          50
+          50,
+          30
         ],
         "statNums": {
           "CRIT_CHANCE": 10.0,
@@ -6674,9 +6958,9 @@
     "MYTHIC": {
       "1": {
         "otherNums": [
+          0.5,
+          0.5,
           0.3,
-          0.5,
-          0.5,
           0.06
         ],
         "statNums": {
@@ -6687,9 +6971,9 @@
       },
       "100": {
         "otherNums": [
+          50,
+          50,
           30,
-          50,
-          50,
           6
         ],
         "statNums": {
