@@ -7422,6 +7422,30 @@
     "COMMON": {
       "1": {
         "otherNums": [
+          0.05
+        ],
+        "statNums": {
+          "CRIT_DAMAGE": 0.1,
+          "HEALTH": 0.5,
+          "SPEED": 0.2,
+          "TRUE_DEFENSE": 0.1
+        }
+      },
+      "100": {
+        "otherNums": [
+          5
+        ],
+        "statNums": {
+          "CRIT_DAMAGE": 10.0,
+          "HEALTH": 50.0,
+          "SPEED": 20.0,
+          "TRUE_DEFENSE": 10.0
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
           0.1
         ],
         "statNums": {
@@ -7443,34 +7467,10 @@
         }
       }
     },
-    "UNCOMMON": {
-      "1": {
-        "otherNums": [
-          0.2
-        ],
-        "statNums": {
-          "CRIT_DAMAGE": 0.1,
-          "HEALTH": 0.5,
-          "SPEED": 0.2,
-          "TRUE_DEFENSE": 0.1
-        }
-      },
-      "100": {
-        "otherNums": [
-          20
-        ],
-        "statNums": {
-          "CRIT_DAMAGE": 10.0,
-          "HEALTH": 50.0,
-          "SPEED": 20.0,
-          "TRUE_DEFENSE": 10.0
-        }
-      }
-    },
     "RARE": {
       "1": {
         "otherNums": [
-          0.2,
+          0.1,
           0.1
         ],
         "statNums": {
@@ -7482,7 +7482,7 @@
       },
       "100": {
         "otherNums": [
-          20,
+          10,
           10
         ],
         "statNums": {
@@ -7496,7 +7496,7 @@
     "EPIC": {
       "1": {
         "otherNums": [
-          0.3,
+          0.15,
           0.1
         ],
         "statNums": {
@@ -7508,7 +7508,7 @@
       },
       "100": {
         "otherNums": [
-          30,
+          15,
           15
         ],
         "statNums": {
@@ -7522,7 +7522,7 @@
     "LEGENDARY": {
       "1": {
         "otherNums": [
-          0.3,
+          0.15,
           0.1,
           0.3
         ],
@@ -7535,7 +7535,7 @@
       },
       "100": {
         "otherNums": [
-          30,
+          15,
           15,
           30
         ],
