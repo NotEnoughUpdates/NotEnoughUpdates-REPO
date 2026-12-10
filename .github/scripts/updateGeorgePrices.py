@@ -12,11 +12,16 @@ petPriceOverrides = {
 }
 
 petNameOverrides = {
+    "IRON_GOLEM;0": "GOLEM;0",
+    "IRON_GOLEM;1": "GOLEM;1",
+    "IRON_GOLEM;2": "GOLEM;2",
+    "IRON_GOLEM;3": "GOLEM;3",
+    "IRON_GOLEM;4": "GOLEM;4",
+    "T-REX;4": "TYRANNOSAURUS;4",
     "WISP;1": "DROPLET_WISP;1",
     "WISP;2": "FROST_WISP;2",
     "WISP;3": "GLACIAL_WISP;3",
     "WISP;4": "SUBZERO_WISP;4",
-    "T-REX;4": "TYRANNOSAURUS;4"
 }
 
 
@@ -70,7 +75,7 @@ def processHtmlText(html):
         for i, price in enumerate(sellPrices):
             if price is None:
                 continue
-            offset = 1 if i > 5 else 0 # account for the gap from divine rarity not being listed
+            offset = 1 if i > 5 else 0  # account for the gap from divine rarity not being listed
             indexedPetId = petId + ";" + str(i + offset)
             indexedPetId = petNameOverrides.get(indexedPetId, indexedPetId)
             result[indexedPetId] = price
