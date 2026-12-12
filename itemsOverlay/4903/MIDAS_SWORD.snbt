@@ -1,8 +1,9 @@
 {
 	components: {
 		"minecraft:custom_data": {
-			id: "TORRHUS_SAFARI_ENTRANCE_TRAVEL_SCROLL"
+			id: "MIDAS_SWORD"
 		},
+		"minecraft:item_model": "hypixel_skyblock:item/uncategorized/midas_sword",
 		"minecraft:tooltip_display": {
 			hidden_components: [
 				"minecraft:jukebox_playable",
@@ -19,12 +20,14 @@
 				"minecraft:charged_projectiles"
 			]
 		},
-		"minecraft:tooltip_style": "hypixel_skyblock:rare"
+		"minecraft:tooltip_style": "hypixel_skyblock:legendary",
+		"minecraft:unbreakable": {
+		}
 	},
 	count: 1,
-	id: "minecraft:map",
+	id: "minecraft:golden_sword",
 	source: {
-		dataVersion: 4790,
-		modVersion: "Firmament 44.2.0-dev+mc26.1.2+g02e85d46"
+		dataVersion: 4903,
+		modVersion: "Firmament 44.2.0-dev+mc26.2+gce43999d"
 	}
 }
