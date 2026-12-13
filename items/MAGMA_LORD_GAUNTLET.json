@@ -31,20 +31,25 @@
   "internalname": "MAGMA_LORD_GAUNTLET",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 44.2.0-dev+mc26.2+g695a31df",
+  "modver": "Firmament 44.2.0-dev+mc26.2+gce43999d",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Magma_Lord_Necklace"
   ],
-  "recipe": {
-    "A1": "MAGMA_LORD_FRAGMENT:1",
-    "A2": "MAGMA_LORD_FRAGMENT:1",
-    "A3": "",
-    "B1": "",
-    "B2": "",
-    "B3": "MAGMA_LORD_FRAGMENT:1",
-    "C1": "MAGMA_LORD_FRAGMENT:1",
-    "C2": "MAGMA_LORD_FRAGMENT:1",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "MAGMA_LORD_FRAGMENT:1",
+      "A2": "",
+      "A3": "MAGMA_LORD_FRAGMENT:1",
+      "B1": "MAGMA_LORD_FRAGMENT:1",
+      "B2": "",
+      "B3": "MAGMA_LORD_FRAGMENT:1",
+      "C1": "",
+      "C2": "MAGMA_LORD_FRAGMENT:1",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "MAGMA_LORD_GAUNTLET"
+    }
+  ]
 }
