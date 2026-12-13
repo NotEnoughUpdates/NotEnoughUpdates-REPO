@@ -1608,7 +1608,7 @@
       "1": {
         "otherNums": [
           1,
-          0.05
+          0.04
         ],
         "statNums": {
           "FISHING_SPEED": 0.2,
@@ -1619,7 +1619,7 @@
       "100": {
         "otherNums": [
           2,
-          5
+          4
         ],
         "statNums": {
           "FISHING_SPEED": 20,
@@ -1632,7 +1632,7 @@
       "1": {
         "otherNums": [
           1,
-          0.05,
+          0.04,
           0.05
         ],
         "statNums": {
@@ -1644,7 +1644,7 @@
       "100": {
         "otherNums": [
           2.5,
-          5,
+          4,
           5
         ],
         "statNums": {
@@ -1658,7 +1658,7 @@
       "1": {
         "otherNums": [
           1,
-          0.05,
+          0.04,
           0.05,
           0.2
         ],
@@ -1671,7 +1671,7 @@
       "100": {
         "otherNums": [
           2.5,
-          5,
+          4,
           5,
           20
         ],
@@ -2944,7 +2944,7 @@
     }
   },
   "GOLD_GOLEM": {
-    "VERY_SPECIAL": {
+    "SPECIAL": {
       "1": {
         "otherNums": [
           0.6
@@ -7542,6 +7542,30 @@
     "COMMON": {
       "1": {
         "otherNums": [
+          0.05
+        ],
+        "statNums": {
+          "CRIT_DAMAGE": 0.1,
+          "HEALTH": 0.5,
+          "SPEED": 0.2,
+          "TRUE_DEFENSE": 0.1
+        }
+      },
+      "100": {
+        "otherNums": [
+          5
+        ],
+        "statNums": {
+          "CRIT_DAMAGE": 10.0,
+          "HEALTH": 50.0,
+          "SPEED": 20.0,
+          "TRUE_DEFENSE": 10.0
+        }
+      }
+    },
+    "UNCOMMON": {
+      "1": {
+        "otherNums": [
           0.1
         ],
         "statNums": {
@@ -7563,34 +7587,10 @@
         }
       }
     },
-    "UNCOMMON": {
-      "1": {
-        "otherNums": [
-          0.2
-        ],
-        "statNums": {
-          "CRIT_DAMAGE": 0.1,
-          "HEALTH": 0.5,
-          "SPEED": 0.2,
-          "TRUE_DEFENSE": 0.1
-        }
-      },
-      "100": {
-        "otherNums": [
-          20
-        ],
-        "statNums": {
-          "CRIT_DAMAGE": 10.0,
-          "HEALTH": 50.0,
-          "SPEED": 20.0,
-          "TRUE_DEFENSE": 10.0
-        }
-      }
-    },
     "RARE": {
       "1": {
         "otherNums": [
-          0.2,
+          0.1,
           0.1
         ],
         "statNums": {
@@ -7602,7 +7602,7 @@
       },
       "100": {
         "otherNums": [
-          20,
+          10,
           10
         ],
         "statNums": {
@@ -7616,7 +7616,7 @@
     "EPIC": {
       "1": {
         "otherNums": [
-          0.3,
+          0.15,
           0.1
         ],
         "statNums": {
@@ -7628,7 +7628,7 @@
       },
       "100": {
         "otherNums": [
-          30,
+          15,
           15
         ],
         "statNums": {
@@ -7642,7 +7642,7 @@
     "LEGENDARY": {
       "1": {
         "otherNums": [
-          0.3,
+          0.15,
           0.1,
           0.3
         ],
@@ -7655,7 +7655,7 @@
       },
       "100": {
         "otherNums": [
-          30,
+          15,
           15,
           30
         ],
