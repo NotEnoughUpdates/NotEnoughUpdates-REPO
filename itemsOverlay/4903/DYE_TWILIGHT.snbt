@@ -1,0 +1,45 @@
+{
+	components: {
+		"minecraft:custom_data": {
+			id: "DYE_TWILIGHT"
+		},
+		"minecraft:profile": {
+			id: [I;
+				979610296,
+				-1551417812,
+				-1560429131,
+				-355491437
+			],
+			properties: [
+				{
+					name: "textures",
+					signature: "n7RAGDIhY+ARJA8aIwVGsq4yZfN+zLikuUolVNhpZ0Kku0/UcFLpW2Lr5TwvpGSwQYxBKxVFHXY+wh3xYYeClUpvH2I+mlMH8WPvD1CD4V0STFWQZ+3f9+a/JtiXk2v+UMnjewXGB9gENkQBZXjYL/oGCfgRI0Mr6MpydwneAhLmy9+wEH3jAIdeb0OqghAsGwC8XZTPNE45KjF4Qgw7EnjfcWQiD1LeZRZG4UfJjz5gaOYIOZXWwhS8pvaTl4ZP5tEMaOB/Em7AsvIo1D2XPjVpy4ySnZXqHXfeY551/Vi35CKFLlBnuIQc5DbYjTGWT9lIe/p221CG0D5MOQ52BzejNONXvlDB9pge29tEg5v7NokMlIvwyyx74Drr3AmEtJ03ZsB2HJe+C6FnXrgjbpThelTf5/7Xll6ge/zP17LrQBe7pJki5m5DY/2w+28jYKb/qkhZFs1SS+0wKvPr8A/uvqkkYIKzD0B31wPusbzYYi+nGpYaz9nfYOXVtHUqy833VNf9p1JbQ9odQX1iHph8zk+TJDYM2Tw3xXTloJ5mrDuGZ8vp/iwea8nfHcyoNYPatZPpE4klA3btk+fFA9gcerNcGBIhLzuNAJeWmvMrjLuqXnHpwYih3rWv6yKdz4JUVnLVOZTv63DxiaiSzivoSB4RZ39q9mPDEojUrig=",
+					value: "ewogICJ0aW1lc3RhbXAiIDogMTc5NjE4NzkzNTM4MiwKICAicHJvZmlsZUlkIiA6ICIxODE0MDdlM2VkYmE0ZTU4YmFiYTE1ZDJhNWQ4YzU2YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJBdGxhc19zXyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNTY2ODYyMzU0MzIzY2RlNDdjMDZmMTE2YTI0ZTYzZDYwZmUxYmE4ODc5ZmQ4MDAzODZiNGM3MWI2ZjYwYThlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+				}
+			]
+		},
+		"minecraft:tooltip_display": {
+			hidden_components: [
+				"minecraft:jukebox_playable",
+				"minecraft:painting/variant",
+				"minecraft:map_id",
+				"minecraft:fireworks",
+				"minecraft:attribute_modifiers",
+				"minecraft:unbreakable",
+				"minecraft:written_book_content",
+				"minecraft:banner_patterns",
+				"minecraft:trim",
+				"minecraft:potion_contents",
+				"minecraft:dyed_color",
+				"minecraft:charged_projectiles"
+			]
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:mythic"
+	},
+	count: 1,
+	id: "minecraft:player_head",
+	source: {
+		dataVersion: 4903,
+		modVersion: "Firmament 44.3.0-dev+mc26.2+g60a6a1b9"
+	}
+}
