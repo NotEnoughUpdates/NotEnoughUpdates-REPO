@@ -34,11 +34,13 @@
   "recipes": [
     {
       "type": "katgrade",
-      "coins": 1000000,
-      "time": 172800,
+      "coins": 1000,
+      "time": 60,
       "input": "DOLPHIN;1",
       "output": "DOLPHIN;2",
-      "items": []
+      "items": [
+        "MEDIUM_DOLPHIN_CHARM:1"
+      ]
     }
   ]
 }
