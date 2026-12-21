@@ -1,8 +1,9 @@
 {
 	components: {
 		"minecraft:custom_data": {
-			id: "ANVIL"
+			id: "FORAGING_WISDOM_BOOSTER"
 		},
+		"minecraft:item_model": "hypixel_skyblock:item/boosters/common/booster_foraging_wisdom",
 		"minecraft:tooltip_display": {
 			hidden_components: [
 				"minecraft:jukebox_playable",
@@ -15,16 +16,16 @@
 				"minecraft:banner_patterns",
 				"minecraft:trim",
 				"minecraft:potion_contents",
-				"minecraft:block_entity_data",
-				"minecraft:dyed_color"
+				"minecraft:dyed_color",
+				"minecraft:charged_projectiles"
 			]
 		},
 		"minecraft:tooltip_style": "hypixel_skyblock:common"
 	},
 	count: 1,
-	id: "minecraft:anvil",
+	id: "minecraft:paper",
 	source: {
-		dataVersion: 4440,
-		modVersion: "Firmament 42.0.0+mc1.21.7"
+		dataVersion: 4903,
+		modVersion: "Firmament 44.3.0-dev+mc26.2+g60a6a1b9"
 	}
 }
