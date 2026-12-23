@@ -46,7 +46,7 @@ jobs:
       - name: Setup Java
         uses: actions/setup-java@v5
         with:
-          distribution: 'microsoft'
+          distribution: 'temurin'
           java-version: '25'
       - name: Run Checks
         run: ${{ github.workspace }}/dist/bin/Workflow
