@@ -1,9 +1,10 @@
 {
 	components: {
 		"minecraft:custom_data": {
-			id: "REALITY_HOPPER_SILVER"
+			id: "HERRING_THE_FISH",
+			not_a_hint: "f(x,y)=x^3+xy^2+y^2, u=(-125)i+(230)j"
 		},
-		"minecraft:item_model": "hypixel_skyblock:item/fishing/trophy/frog/reality_hopper_silver",
+		"minecraft:enchantment_glint_override": 1b,
 		"minecraft:tooltip_display": {
 			hidden_components: [
 				"minecraft:jukebox_playable",
@@ -20,12 +21,12 @@
 				"minecraft:charged_projectiles"
 			]
 		},
-		"minecraft:tooltip_style": "hypixel_skyblock:uncommon"
+		"minecraft:tooltip_style": "hypixel_skyblock:special"
 	},
 	count: 1,
-	id: "minecraft:paper",
+	id: "minecraft:salmon",
 	source: {
-		dataVersion: 4790,
-		modVersion: "Firmament 44.2.0-dev+mc26.1.2+g00fd3323"
+		dataVersion: 4903,
+		modVersion: "Firmament 44.3.0-dev+mc26.2+g60a6a1b9"
 	}
 }
