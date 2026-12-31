@@ -154,7 +154,7 @@ def findAppropriateId(setName):
 
     priorityMap = {part: index for index, part in enumerate(setPriorityList)}
 
-    sortedParts = sorted(partsMap.keys(), key=lambda part: priorityMap.get(partsMap[part], float('inf')))
+    sortedParts = sorted(partsMap.keys(), key=lambda part: (priorityMap.get(partsMap[part], float('inf')), part))
 
     highestPriorityPart = sortedParts[0] if sortedParts else None
 
