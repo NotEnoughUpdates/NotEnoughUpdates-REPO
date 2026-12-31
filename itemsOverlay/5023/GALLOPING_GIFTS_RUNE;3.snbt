@@ -1,0 +1,49 @@
+{
+	components: {
+		"minecraft:custom_data": {
+			id: "UNIQUE_RUNE",
+			runes: {
+				GALLOPING_GIFTS: 3
+			}
+		},
+		"minecraft:enchantment_glint_override": 1b,
+		"minecraft:profile": {
+			id: [I;
+				-443023385,
+				-958909372,
+				-1699132419,
+				474301398
+			],
+			properties: [
+				{
+					name: "textures",
+					signature: "O7Q7VORXXy1J1hVSG8DparQ0HoCWXa8ABJkWFKhh+kr8iW/H+X3yKjtiAVZ7bADPSQa0HjzMTalH430gzgB1eT/3zsiFIx4YZ05vpqfb3uTbcCAPHSkEkCNN8srjdDfbk7EEzyyl0+g+yU0dvbOw/3aVNOeX5HYjl5SFwQ71XMvlAPj6R1ogJZH0b3KUavTspMAbAMOP2qXHHqCGeEoFoHuL5lhB/q8ccCD6RxXgKTkcOQTPW6wVowTPGJdFEnG1zgqaruPXzlk6GVo7JlvWWMUIXlNex1cNZwnUBZwUJzSlbyI2fScKcTN4WgPyyn+kxeRsOWo4KPwRRNRQXOqxt5zgqhpzqbJ2G8akPz4OLoYwcnEuxmzC0NOPXjiXZgF1fJKk/1IVkqYwOCOzC+p9vGNXZcDXlgdbFDWsqYszK8s8wxboOIieOk+WzaGO9Tb8Ge4shsBlo507gPEk4H1ayY+IAfa/qAZ79/DrY1VvuyEyr5TKNRkBE+6NoaAigk8vv4gO9xj3ZE4rpsQktFsBTLMEaL06sJFy5MUvPLXwHn6IqUvl0Bk9kcU96uRAkgGfKCMXTh0DmBhOmVblrkgW/e8Y49wnLo1M2UTLy+wQ0ua+OkULYxU1TGVvgZkpZTOYXD3pULT9VfyzvH3M1Rncvw1qp+z/CE+dG4DIHPQu9dQ=",
+					value: "ewogICJ0aW1lc3RhbXAiIDogMTc5NzYxODk5MjIxOCwKICAicHJvZmlsZUlkIiA6ICI3NjFjOTZhOTgzNzc0ODUwODc4ZjgwYWY4MzIyMzgxZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhOCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mMTc2Y2NlNzViOWFhNjU1MTY5MDY1MmJlMWZmZWIxYWViMDBlYTIwM2E1MGYyM2ZiMWZhYmM1MDkyMGRhN2I5IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+				}
+			]
+		},
+		"minecraft:tooltip_display": {
+			hidden_components: [
+				"minecraft:jukebox_playable",
+				"minecraft:painting/variant",
+				"minecraft:map_id",
+				"minecraft:fireworks",
+				"minecraft:attribute_modifiers",
+				"minecraft:unbreakable",
+				"minecraft:written_book_content",
+				"minecraft:banner_patterns",
+				"minecraft:trim",
+				"minecraft:potion_contents",
+				"minecraft:dyed_color",
+				"minecraft:charged_projectiles"
+			]
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:legendary"
+	},
+	count: 1,
+	id: "minecraft:player_head",
+	source: {
+		dataVersion: 5023,
+		modVersion: "Firmament 44.2.0-dev+mc26.3+gebe6ef66"
+	}
+}
