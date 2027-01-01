@@ -6,6 +6,10 @@ on:
   workflow_dispatch:
   merge_group:
 
+permissions:
+  contents: read
+  pull-requests: read
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -30,6 +34,7 @@ jobs:
         with:
           ref: ${{ steps.sha.outputs.sha }}
           path: 'repo'
+          persist-credentials: false
       - name: Checkout Workflow
         id: checkout-workflow
         uses: actions/checkout@v7
@@ -37,10 +42,11 @@ jobs:
           repository: 'NotEnoughUpdates/NEU-REPO-Workflow'
           ref: 'dist'
           path: 'dist'
+          persist-credentials: false
       - name: Setup Java
         uses: actions/setup-java@v5
         with:
-          distribution: 'microsoft'
+          distribution: 'temurin'
           java-version: '25'
       - name: Run Checks
         run: ${{ github.workspace }}/dist/bin/Workflow
@@ -48,17 +54,29 @@ jobs:
           REPO_BASE_PATH: ${{ github.workspace }}/repo
           GITHUB_EVENT_NAME: ${{ github.event_name }}
           GITHUB_EVENT_PATH: ${{ github.event_path }}
+          GITHUB_TOKEN: ${{ github.token }}
 
   save_pr:
     runs-on: ubuntu-latest
     name: Log Failure
     needs: check
-    if: failure() && github.event_name == 'pull_request'
+    if: failure() && (github.event_name == 'pull_request' || github.event_name == 'merge_group')
     steps:
       - name: Save PR Number
-        run: "echo $PR_NUMBER > ${{ runner.temp }}/pr-number"
+        shell: bash
+        run: |
+          if [[ "$TYPE" == 'pull_request' ]]; then
+            echo "$PR_NUMBER" > "${{ runner.temp }}/pr-number"
+          elif [[ "$BRANCH_NAME" =~ /pr-([0-9]+)-[0-9a-f]+$ ]]; then
+            echo "${BASH_REMATCH[1]}" > "${{ runner.temp }}/pr-number"
+          else
+            echo "Failed to determine PR number (event='$TYPE', branch='$BRANCH_NAME')" >&2
+            exit 1
+          fi
         env:
+          TYPE: ${{ github.event_name }}
           PR_NUMBER: ${{ github.event.number }}
+          BRANCH_NAME: ${{ github.ref_name }}
       - name: Upload Artifact
         uses: actions/upload-artifact@v7
         with:
