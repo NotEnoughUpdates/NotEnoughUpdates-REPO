@@ -1,19 +1,18 @@
 {
   "itemid": "minecraft:potion",
-  "displayname": "§aPet Luck III Potion",
-  "nbttag": "{CustomPotionEffects:[0:{Ambient:0b,Duration:20,Id:9b,Amplifier:2b}],HideFlags:254,display:{Lore:[0:\"\",1:\"§bPet Luck III §f(3:00)\",2:\"§7Gain §a+15% §7chance to find pets and\",3:\"§7craft higher tier pets.\",4:\"\",5:\"§a§lUNCOMMON\"],Name:\"§aPet Luck III Potion\"},ExtraAttributes:{potion_level:3,potion:\"pet_luck\",effects:[0:{level:3,effect:\"pet_luck\",duration_ticks:3600}],potion_type:\"POTION\",id:\"POTION_PET_LUCK;3\"}}",
+  "displayname": "§aPet Growth III Potion",
+  "nbttag": "{CustomPotionEffects:[0:{Ambient:0B,Amplifier:2B,Duration:20,Id:9B}],ExtraAttributes:{effects:[0:{duration_ticks:3600,effect:\"pet_luck\",level:3}],id:\"POTION_PET_LUCK;3\",potion:\"pet_luck\",potion_level:3,potion_type:\"POTION\"},HideFlags:254,ItemModel:\"minecraft:potion\",display:{Lore:[0:\"§bPet Growth III §f(3:00)\",1:\"§7Gain §d+7.5 Pet Growth§7.\",2:\"\",3:\"§a§lUNCOMMON\"],Name:\"§aPet Growth III Potion\"}}",
   "damage": 0,
   "lore": [
-    "",
-    "§bPet Luck III §f(3:00)",
-    "§7Gain §a+15% §7chance to find pets and",
-    "§7craft higher tier pets.",
+    "§bPet Growth III §f(3:00)",
+    "§7Gain §d+7.5 Pet Growth§7.",
     "",
     "§a§lUNCOMMON"
   ],
   "internalname": "POTION_PET_LUCK;3",
-  "crafttext": "",
   "clickcommand": "viewpotion",
-  "modver": "",
-  "infoType": ""
+  "crafttext": "",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
+  "infoType": "",
+  "info": []
 }

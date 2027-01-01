@@ -1,7 +1,7 @@
 {
   "itemid": "minecraft:bow",
   "displayname": "§6 Spirit Shortbow",
-  "nbttag": "{ExtraAttributes:{id:\"STARRED_ITEM_SPIRIT_BOW\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/dungeons/spirit_shortbow\",Unbreakable:1B,display:{Lore:[0:\"§7Gear Score: §d370\",1:\"§7Damage: §c+220\",2:\"§7Strength: §c+110\",3:\"§7Shot Cooldown: §a0.7s\",4:\"\",5:\"§7Deals §a+2% §7damage to §2 Undead §7Mobs\",6:\"§7for every §a1% §7of your missing health.\",7:\"\",8:\"§bSpirit Item: §7When turned into a ghost,\",9:\"§7this item becomes a Ghost Ability.\",10:\"\",11:\"§6Spirit Ability: Spirit Bomb \",12:\"§7Shoots a spirit that deals §c8000\",13:\"§7damage on impact.\",14:\"\",15:\"§6Shortbow: Instantly shoots!\",16:\"\",17:\"§8This item can be reforged!\",18:\"§4❣ §cRequires The Catacombs Floor IV Completion.\",19:\"§6§lLEGENDARY DUNGEON BOW\"],Name:\"§6 Spirit Shortbow\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"STARRED_ITEM_SPIRIT_BOW\"},HideFlags:254,ItemModel:\"hypixel_skyblock:item/island_relevant/dungeons/spirit_shortbow\",Unbreakable:1B,display:{Lore:[0:\"§7Gear Score: §d370\",1:\"§7Damage: §c+220\",2:\"§7Strength: §c+110\",3:\"§7Shot Cooldown: §a0.7s\",4:\"\",5:\"§7Deals §a+2% §7damage to §2 Undead §7Mobs\",6:\"§7for every §a1% §7of your missing health.\",7:\"\",8:\"§bSpirit Item: §7When turned into a ghost,\",9:\"§7this item becomes a Ghost Ability.\",10:\"\",11:\"§6Spirit Ability: Spirit Bomb\",12:\"§7Shoots a spirit that deals §c8000\",13:\"§7damage on impact.\",14:\"\",15:\"§6Shortbow: Instantly shoots!\",16:\"\",17:\"§8This item can be reforged!\",18:\"§4❣ §cRequires The Catacombs Floor IV Completion.\",19:\"§6§lLEGENDARY DUNGEON BOW\"],Name:\"§6 Spirit Shortbow\"}}",
   "damage": 0,
   "lore": [
     "§7Gear Score: §d370",
@@ -15,7 +15,7 @@
     "§bSpirit Item: §7When turned into a ghost,",
     "§7this item becomes a Ghost Ability.",
     "",
-    "§6Spirit Ability: Spirit Bomb ",
+    "§6Spirit Ability: Spirit Bomb",
     "§7Shoots a spirit that deals §c8000",
     "§7damage on impact.",
     "",
@@ -33,15 +33,20 @@
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Spirit_Shortbow"
   ],
-  "recipe": {
-    "A1": "THORN_FRAGMENT:1",
-    "A2": "THORN_FRAGMENT:1",
-    "A3": "THORN_FRAGMENT:1",
-    "B1": "THORN_FRAGMENT:1",
-    "B2": "ITEM_SPIRIT_BOW:1",
-    "B3": "THORN_FRAGMENT:1",
-    "C1": "THORN_FRAGMENT:1",
-    "C2": "THORN_FRAGMENT:1",
-    "C3": "THORN_FRAGMENT:1"
-  }
+  "recipes": [
+    {
+      "A1": "THORN_FRAGMENT:1",
+      "A2": "THORN_FRAGMENT:1",
+      "A3": "THORN_FRAGMENT:1",
+      "B1": "THORN_FRAGMENT:1",
+      "B2": "ITEM_SPIRIT_BOW:1",
+      "B3": "THORN_FRAGMENT:1",
+      "C1": "THORN_FRAGMENT:1",
+      "C2": "THORN_FRAGMENT:1",
+      "C3": "THORN_FRAGMENT:1",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "STARRED_ITEM_SPIRIT_BOW"
+    }
+  ]
 }

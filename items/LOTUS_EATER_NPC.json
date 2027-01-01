@@ -12,7 +12,7 @@
   "internalname": "LOTUS_EATER_NPC",
   "clickcommand": "",
   "crafttext": "",
-  "modver": "Firmament 44.1.0-dev+mc1.21.11+gf6d72409",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/The_Lotus_Eater"
@@ -21,9 +21,10 @@
     {
       "type": "npc_shop",
       "cost": [
-        "LOTUS_DIAMOND:1"
+        "LOTUS_DIAMOND",
+        "CONDENSED_WATER_LILY:8"
       ],
-      "result": "GENERATOR_UPGRADE_STONE_LILY_PAD_12:1"
+      "result": "BUCKET_OF_FROGSPAWN"
     }
   ],
   "island": "lotus_atoll",

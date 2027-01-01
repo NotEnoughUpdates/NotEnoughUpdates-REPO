@@ -62,9 +62,48 @@
         "POLISHED_PUMPKIN"
       ]
     },
+    "Bait": {
+      "item": "LARGE_BAIT_SACK",
+      "contents": [
+        "MINNOW_BAIT",
+        "BLESSED_BAIT",
+        "CARROT_BAIT",
+        "COMMON_BAIT",
+        "CORRUPTED_BAIT",
+        "DARK_BAIT",
+        "FISH_BAIT",
+        "FROZEN_BAIT",
+        "GLOWY_CHUM_BAIT",
+        "GOLDEN_BAIT",
+        "HOT_BAIT",
+        "HOTSPOT_BAIT",
+        "ICE_BAIT",
+        "LIGHT_BAIT",
+        "MYTHIC_BAIT",
+        "RARE_BAIT",
+        "SHARK_BAIT",
+        "SPIKED_BAIT",
+        "SPOOKY_BAIT",
+        "TREASURE_BAIT",
+        "UNCOMMON_BAIT",
+        "WHALE_BAIT",
+        "WOODEN_BAIT",
+        "WORM_BAIT",
+        "OBFUSCATED_FISH_1_BRONZE",
+        "OBFUSCATED_FISH_1_SILVER",
+        "OBFUSCATED_FISH_1_GOLD",
+        "OBFUSCATED_FISH_1_DIAMOND",
+        "OBFUSCATED_FISH_2_BRONZE",
+        "OBFUSCATED_FISH_2_SILVER",
+        "OBFUSCATED_FISH_2_GOLD",
+        "OBFUSCATED_FISH_2_DIAMOND"
+      ]
+    },
     "Combat": {
       "item": "LARGE_COMBAT_SACK",
       "contents": [
+        "ARACHNE_FRAGMENT",
+        "ARACHNE_KEEPER_FRAGMENT",
         "BLAZE_ROD",
         "BONE",
         "CHILI_PEPPER",
@@ -74,6 +113,7 @@
         "MAGMA_CREAM",
         "ROTTEN_FLESH",
         "SLIME_BALL",
+        "SOUL_STRING",
         "SPIDER_EYE",
         "STRING"
       ]
@@ -201,6 +241,7 @@
         "BLUE_ICE_HUNK",
         "ICE_HUNK",
         "JACOBS_TICKET",
+        "MIRIA_COUPON",
         "MYTHOS_FRAGMENT",
         "NURSE_SHARK_TOOTH",
         "PARTY_GIFT",
@@ -235,9 +276,13 @@
         "CLAY_BALL",
         "DIVER_FRAGMENT",
         "FROGCOIN",
+        "GLISTENING_SCALE",
         "GLOWING_MUSHROOM",
         "HALF_EATEN_MUSHROOM",
+        "HYDRA_HEART",
         "INK_SACK",
+        "INK_SPLAT",
+        "LEECH_SUCKER",
         "WATER_LILY",
         "LOTUS",
         "NURSE_SHARK_TOOTH",
@@ -249,10 +294,12 @@
         "RAW_FISH-1",
         "RUSTY_COIN",
         "SHARK_FIN",
+        "SOGGY_SKULL",
         "SPONGE",
         "TIGER_SHARK_TOOTH",
         "TORN_CLOTH",
         "RAW_FISH-2",
+        "WALKER_SCUTE",
         "WORM_MEMBRANE",
         "REVERSE_REFORGE_STONE_CORE"
       ]
@@ -261,10 +308,13 @@
       "item": "LARGE_ENCHANTED_FISHING_SACK",
       "contents": [
         "CONDENSED_WATER_LILY",
-        "ENCHANTED_CLAY_BALL",
         "ENCHANTED_CLAY_BLOCK",
+        "ENCHANTED_CLAY_BALL",
         "ENCHANTED_COOKED_FISH",
+        "ENCHANTED_COOKED_PUFFERFISH",
         "ENCHANTED_COOKED_SALMON",
+        "ENCHANTED_COOKED_TROPICAL_FISH",
+        "ENCHANTED_INK_PUDDLE",
         "ENCHANTED_INK_SACK",
         "ENCHANTED_WATER_LILY",
         "ENCHANTED_PRISMARINE_CRYSTALS",
@@ -499,8 +549,10 @@
     "Mining": {
       "item": "LARGE_MINING_SACK",
       "contents": [
+        "BIOFUEL",
         "COAL",
         "COBBLESTONE",
+        "COPPER_INGOT",
         "DIAMOND",
         "EMERALD",
         "ENDER_STONE",
@@ -534,8 +586,7 @@
         "TREASURITE",
         "TUNGSTEN",
         "UMBER",
-        "VOLTA",
-        "BIOFUEL"
+        "VOLTA"
       ]
     },
     "Enchanted Mining": {
@@ -545,6 +596,8 @@
         "ENCHANTED_COAL",
         "ENCHANTED_COAL_BLOCK",
         "ENCHANTED_COBBLESTONE",
+        "ENCHANTED_COPPER_BLOCK",
+        "ENCHANTED_COPPER_INGOT",
         "ENCHANTED_DIAMOND",
         "ENCHANTED_DIAMOND_BLOCK",
         "ENCHANTED_EMERALD",
@@ -686,6 +739,10 @@
         "CRUDE_GABAGOOL_DISTILLATE",
         "GLOWSTONE_DUST_DISTILLATE",
         "GOLDEN_TOOTH",
+        "HEMOBOMB",
+        "HEMOGLASS",
+        "HEMOVIBE",
+        "INFERNO_FRAGMENT",
         "MAGMA_CREAM_DISTILLATE",
         "MOLTEN_POWDER",
         "NETHER_STALK_DISTILLATE",
@@ -695,15 +752,19 @@
         "RAW_SOULFLOW",
         "REVENANT_CATALYST",
         "REVENANT_FLESH",
+        "REVENANT_FRAGMENT",
         "REVENANT_VISCERA",
         "SOULFLOW",
         "SPIDER_CATALYST",
+        "SVEN_FRAGMENT",
         "TARANTULA_CATALYST",
+        "TARANTULA_FRAGMENT",
         "TARANTULA_SILK",
         "TARANTULA_WEB",
         "TOXIC_ARROW_POISON",
         "TWILIGHT_ARROW_POISON",
         "UNDEAD_CATALYST",
+        "VOIDGLOOM_FRAGMENT",
         "WOLF_TOOTH"
       ]
     },
@@ -765,6 +826,58 @@
         "OBFUSCATED_FISH_3_SILVER"
       ]
     },
+    "Bronze Trophy Frog": {
+      "item": "BRONZE_TROPHY_FROG_SACK",
+      "contents": [
+        "COMMON_FROG_BRONZE",
+        "LEAP_FROG_BRONZE",
+        "EXPLODING_FROG_BRONZE",
+        "REALITY_HOPPER_BRONZE",
+        "WETLANDS_FROG_BRONZE",
+        "SEA_FROG_BRONZE",
+        "BULLFROG_BRONZE",
+        "BLESSED_FROG_BRONZE",
+        "TREE_FROG_BRONZE",
+        "CAVE_FROG_BRONZE",
+        "HIGHLANDS_FROG_BRONZE",
+        "PUDDLE_JUMPER_BRONZE"
+      ]
+    },
+    "Silver Trophy Frog": {
+      "item": "SILVER_TROPHY_FROG_SACK",
+      "contents": [
+        "COMMON_FROG_SILVER",
+        "LEAP_FROG_SILVER",
+        "EXPLODING_FROG_SILVER",
+        "REALITY_HOPPER_SILVER",
+        "WETLANDS_FROG_SILVER",
+        "SEA_FROG_SILVER",
+        "BULLFROG_SILVER",
+        "BLESSED_FROG_SILVER",
+        "TREE_FROG_SILVER",
+        "CAVE_FROG_SILVER",
+        "HIGHLANDS_FROG_SILVER",
+        "PUDDLE_JUMPER_SILVER"
+      ]
+    },
+    "Vinyl": {
+      "item": "VINYL_SACK",
+      "contents": [
+        "VINYL_BUZZIN_BEATS",
+        "VINYL_CICADA_SYMPHONY",
+        "VINYL_CRICKET_CHOIR",
+        "VINYL_DYNAMITES",
+        "VINYL_EARTHWORM_ENSEMBLE",
+        "VINYL_FIREFLY",
+        "VINYL_IMAGINE_DRAGONFLIES",
+        "VINYL_BEETLE",
+        "VINYL_PRAY_FOR_ME",
+        "VINYL_PRETTY_FLY",
+        "VINYL_RODENT_REVOLUTION",
+        "VINYL_SLOW_AND_GROOVY",
+        "VINYL_WINGS_OF_HARMONY"
+      ]
+    },
     "Winter": {
       "item": "LARGE_WINTER_SACK",
       "contents": [
@@ -810,40 +923,6 @@
         "VOID_OOZE",
         "WARMED_FLAKES",
         "WATERBORNE_LICE"
-      ]
-    },
-    "Bronze Trophy Frog": {
-      "item": "BRONZE_TROPHY_FROG_SACK",
-      "contents": [
-        "COMMON_FROG_BRONZE",
-        "LEAP_FROG_BRONZE",
-        "EXPLODING_FROG_BRONZE",
-        "REALITY_HOPPER_BRONZE",
-        "WETLANDS_FROG_BRONZE",
-        "SEA_FROG_BRONZE",
-        "BULLFROG_BRONZE",
-        "BLESSED_FROG_BRONZE",
-        "TREE_FROG_BRONZE",
-        "CAVE_FROG_BRONZE",
-        "HIGHLANDS_FROG_BRONZE",
-        "PUDDLE_JUMPER_BRONZE"
-      ]
-    },
-    "Silver Trophy Frog": {
-      "item": "SILVER_TROPHY_FROG_SACK",
-      "contents": [
-        "COMMON_FROG_SILVER",
-        "LEAP_FROG_SILVER",
-        "EXPLODING_FROG_SILVER",
-        "REALITY_HOPPER_SILVER",
-        "WETLANDS_FROG_SILVER",
-        "SEA_FROG_SILVER",
-        "BULLFROG_SILVER",
-        "BLESSED_FROG_SILVER",
-        "TREE_FROG_SILVER",
-        "CAVE_FROG_SILVER",
-        "HIGHLANDS_FROG_SILVER",
-        "PUDDLE_JUMPER_SILVER"
       ]
     }
   }

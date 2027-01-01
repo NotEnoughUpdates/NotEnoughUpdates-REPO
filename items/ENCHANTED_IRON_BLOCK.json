@@ -9,22 +9,27 @@
     "§9§lRARE ORE"
   ],
   "internalname": "ENCHANTED_IRON_BLOCK",
-  "clickcommand": "viewrecipe",
+  "clickcommand": "",
   "crafttext": "Requires: Iron Ingot VII",
   "modver": "Firmament 3.4.0-dev+mc1.21.5+g4cd6602",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Iron_Block"
   ],
-  "recipe": {
-    "A1": "",
-    "A2": "ENCHANTED_IRON:32",
-    "A3": "",
-    "B1": "ENCHANTED_IRON:32",
-    "B2": "ENCHANTED_IRON:32",
-    "B3": "ENCHANTED_IRON:32",
-    "C1": "",
-    "C2": "ENCHANTED_IRON:32",
-    "C3": ""
-  }
+  "recipes": [
+    {
+      "A1": "",
+      "A2": "ENCHANTED_IRON:32",
+      "A3": "",
+      "B1": "ENCHANTED_IRON:32",
+      "B2": "ENCHANTED_IRON:32",
+      "B3": "ENCHANTED_IRON:32",
+      "C1": "",
+      "C2": "ENCHANTED_IRON:32",
+      "C3": "",
+      "type": "crafting",
+      "count": 1,
+      "overrideOutputId": "ENCHANTED_IRON_BLOCK"
+    }
+  ]
 }

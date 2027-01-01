@@ -1,36 +1,41 @@
 {
   "itemid": "minecraft:skull",
-  "displayname": "§9Lapis Zombie (Monster)",
-  "nbttag": "{ExtraAttributes:{id:\"LAPIS_ZOMBIE_MONSTER\"},HideFlags:254,ItemModel:\"minecraft:zombie_head\",display:{Lore:[0:\"§7These zombies adapted to their\",1:\"§7environment, using the lapis\",2:\"§7around them as a defense\",3:\"§7mechanism.\",4:\"\",5:\"§7Mob Type: §2༕ Undead\",6:\"§c❤ Health§8: §c200\"],Name:\"§9Lapis Zombie (Monster)\"}}",
-  "damage": 2,
+  "displayname": "§bLapis Zombie §7(§cMonster§7)",
+  "nbttag": "{ExtraAttributes:{id:\"LAPIS_ZOMBIE_MONSTER\"},HideFlags:254,ItemModel:\"minecraft:player_head\",SkullOwner:{Id:\"ee6446cb-0784-385b-af7a-47d5d8d5b5b9\",Properties:{textures:[0:{Name:\"textures\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTY4Nzk4NjYxNDAwOCwKICAicHJvZmlsZUlkIiA6ICJjYTU4NzNhYmY0Y2U0YWUxODAxZmVmODgzNjhlMWExNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEZXRocm9uZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTlmNzk3OWIyNTAwMTA4Nzk2OWQ1OGMwNmUxNGQwMGI4ZGFiNTdkYWIwNjBiNGM4YjQ4M2MxYjdmODY5OTQwIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=\"}]},hypixelPopulated:1B},display:{Lore:[0:\"§7Mob Type: §2 Undead\",1:\"\",2:\"§7These zombies adapted to their\",3:\"§7environment, using the lapis around\",4:\"§7them as a defense mechanism.\",5:\"\",6:\"§7Found in the  §9Lapis Quarry §7of the\",7:\"§7 §eDeep Caverns§7.\"],Name:\"§bLapis Zombie §7(§cMonster§7)\"}}",
+  "damage": 3,
   "lore": [
-    "§7These zombies adapted to their",
-    "§7environment, using the lapis",
-    "§7around them as a defense",
-    "§7mechanism.",
+    "§7Mob Type: §2 Undead",
     "",
-    "§7Mob Type: §2༕ Undead",
-    "§c❤ Health§8: §c200"
+    "§7These zombies adapted to their",
+    "§7environment, using the lapis around",
+    "§7them as a defense mechanism.",
+    "",
+    "§7Found in the  §9Lapis Quarry §7of the",
+    "§7 §eDeep Caverns§7."
   ],
   "internalname": "LAPIS_ZOMBIE_MONSTER",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 3.7.1-dev+mc1.21.5+g19c6b28",
+  "modver": "Firmament 44.2.0-dev+mc26.2+g613848a",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Lapis_Zombie"
   ],
   "recipes": [
     {
-      "level": 17,
-      "coins": 5,
-      "xp": 10,
-      "combat_xp": 12,
-      "name": "§cLapis Zombie",
+      "level": 6,
+      "coins": 2,
+      "combat_xp": 9,
+      "xp": 6,
+      "name": "§bLapis Zombie",
       "render": "@neurepo:mobs/lapis_zombie.json",
       "panorama": "mining_2",
       "type": "drops",
       "drops": [
+        {
+          "id": "INK_SACK-4:4",
+          "chance": "100%"
+        },
         {
           "id": "ROTTEN_FLESH",
           "chance": "100%"
@@ -40,32 +45,19 @@
           "chance": "1%"
         },
         {
-          "id": "LAPIS_ARMOR_HELMET",
+          "id": "ENCHANTED_LAPIS_LAZULI",
           "chance": "1%"
         },
         {
-          "id": "LAPIS_ARMOR_CHESTPLATE",
-          "chance": "1%"
-        },
-        {
-          "id": "LAPIS_ARMOR_LEGGINGS",
-          "chance": "1%"
-        },
-        {
-          "id": "LAPIS_ARMOR_BOOTS",
-          "chance": "1%"
-        },
-        {
-          "id": "PET_ITEM_EXP_SHARE_DROP:1",
+          "id": "PET_ITEM_EXP_SHARE_DROP",
           "chance": "0.01%"
         },
         {
-          "id": "ATTRIBUTE_SHARD_EXPERIENCE;1:1",
+          "id": "ATTRIBUTE_SHARD_EXPERIENCE;1",
           "extra": [
-            "§7 §7- §7Catch with §cPocket Black Hole§7.",
-            "§7 §7- §7Kill Lapis Zombie §7while using §cSalts§7."
-          ],
-          "chance": "100%"
+            "§7 - Catch with §cPocket Black Hole§7.",
+            "§7 - Charm §cLapis Zombie§7."
+          ]
         }
       ]
     }

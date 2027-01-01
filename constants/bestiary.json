@@ -142,9 +142,9 @@
       5,
       7,
       9,
-      14,
-      17,
-      21,
+      12,
+      16,
+      20,
       25,
       50,
       80,
@@ -221,27 +221,27 @@
     "CRITTERS": {
       "1": [
         1,
+        5,
         10,
-        25,
+        20,
+        35,
         50,
-        75,
-        100,
-        150,
-        200,
-        250,
-        300
+        65,
+        85,
+        105,
+        125
       ],
       "2": [
         1,
+        5,
         10,
-        20,
-        30,
-        45,
-        60,
-        80,
-        100,
-        125,
-        150
+        15,
+        25,
+        40,
+        55,
+        70,
+        85,
+        100
       ],
       "3": [
         1,
@@ -682,7 +682,8 @@
         "cap": 1000,
         "mobs": [
           "random_slime_8",
-          "random_slime_20"
+          "random_slime_20",
+          "slimey_slime_50"
         ],
         "bracket": 4
       },
@@ -860,7 +861,8 @@
         "cap": 10000,
         "mobs": [
           "zealot_bruiser_100",
-          "zealot_enderman_55"
+          "zealot_enderman_55",
+          "zealot_special_enderman_55"
         ],
         "bracket": 5
       }
@@ -1132,7 +1134,7 @@
         "bracket": 1
       },
       {
-        "name": "§aRedstone Pigman",
+        "name": "§aRedstone Piglin",
         "skullOwner": "3fc29372-e78e-3ad6-b0b0-05ca0a84babd",
         "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzRlOWM2ZTk4NTgyZmZkOGZmOGZlYjMzMjJjZDE4NDljNDNmYjE2YjE1OGFiYjExY2E3YjQyZWRhNzc0M2ViIn19fQ===",
         "cap": 200,
@@ -1379,7 +1381,8 @@
       },
       {
         "name": "§aKey Guardian",
-        "item": "tripwire_hook",
+        "skullOwner": "2a567836-5a05-3e73-8232-06d37d745778",
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc5MzAyMDQzMTkxNSwKICAicHJvZmlsZUlkIiA6ICI0MDUxNzNiODY0OTM0NTUxOThlOGMzOGJmNmJmNjZiMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGFjZWNhZGV0MTgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWNjNGNlYmE1MTRkMGYxOTJhZDQzNjY1ZmYwN2ZmYzE2MTFiNTg4ZjAxZjZiZGQ3M2Q0M2UyMGI3YzRhZGIyNCIKICAgIH0KICB9Cn0=",
         "cap": 100,
         "mobs": [
           "key_guardian_100"
@@ -1409,9 +1412,9 @@
         "bracket": 5
       },
       {
-        "name": "§aWorm",
-        "skullOwner": "29f95759-1a6f-3e85-9941-91a7a2275274",
-        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDQ0NTc2NDQ1MSwKICAicHJvZmlsZUlkIiA6ICJmNDY0NTcxNDNkMTU0ZmEwOTkxNjBlNGJmNzI3ZGNiOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZWxhcGFnbzA1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RmMDNhZDk2MDkyZjNmNzg5OTAyNDM2NzA5Y2RmNjlkZTZiNzI3YzEyMWIzYzJkYWVmOWZmYTFjY2FlZDE4NmMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "name": "§aStoneworm",
+        "skullOwner": "0f719636-79aa-318b-8b74-72c98c4779e1",
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MzYxMzUwNTQ5MiwKICAicHJvZmlsZUlkIiA6ICIzN2VhNTQ5MTE3MTU0NDgzYmY0N2VmNGM3MzMwMWIzYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJSeXV6bG4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODE4MDdmZDA2NjYwMDI5MDg0MmFmYzMwZjAxNTJhYjlkODUyODMxMjQ2M2M2YjU3YzhkYjY1MDNhOWQ5NTM5NyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
         "cap": 250,
         "mobs": [
           "worm_5",
@@ -1439,34 +1442,26 @@
     },
     "mobs": [
       {
-        "name": "§bHowling Spirit",
-        "skullOwner": "7e9af289-f295-3f8c-bd54-58b7667d5759",
-        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjlkMWQzMTEzZWM0M2FjMjk2MWRkNTlmMjgxNzVmYjQ3MTg4NzNjNmM0NDhkZmNhODcyMjMxN2Q2NyJ9fX0",
+        "name": "§bPark Spirits",
+        "skullOwner": "2e5d31d5-1f5c-3ec2-9dcd-27907d8c7a87",
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyNzE0Mjk1Mzg1NiwKICAicHJvZmlsZUlkIiA6ICIxNzM1MGE5OWQ3MzQ0NDBjYTY0YzJjMDU3YTNjMWM4ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHaWxkZWRoZXJvNTY5MSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84ZjBiMjIxNzg2ZjE5M2MwNmRkMTlhNzg3NWE5MDM2MzUxMTNmODQ1MjM5MjdiYjY5NzY0MjM3ZmUyMDcwM2RlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
         "cap": 4000,
         "mobs": [
-          "howling_spirit_35"
+          "howling_spirit_35",
+          "pack_spirit_30",
+          "wild_spirit_40"
         ],
         "bracket": 3
       },
       {
-        "name": "§bPack Spirit",
-        "skullOwner": "7e9af289-f295-3f8c-bd54-58b7667d5759",
-        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjlkMWQzMTEzZWM0M2FjMjk2MWRkNTlmMjgxNzVmYjQ3MTg4NzNjNmM0NDhkZmNhODcyMjMxN2Q2NyJ9fX0",
-        "cap": 4000,
-        "mobs": [
-          "pack_spirit_30"
-        ],
-        "bracket": 3
-      },
-      {
-        "name": "§bSoul of the Alpha",
-        "skullOwner": "26e6f2d9-8a27-3a77-965c-5bd2b5d2dc93",
-        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDM1OTUzN2MxNTUzNGY2MWMxY2Q4ODZiYzExODc3NGVkMjIyODBlN2NkYWI2NjEzODcwMTYwYWFkNGNhMzkifX19",
-        "cap": 1000,
+        "name": "§3Soul of the Alpha",
+        "skullOwner": "9779e89d-9178-3d13-8f9b-b1d5ef14f264",
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc1MDIxNjEzMjYzMSwKICAicHJvZmlsZUlkIiA6ICJmNTBjOGRkN2FiN2Y0ZmUyYWI4ZGI1M2NjYzRiYWQxMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJtYWNoYWRvVF9UIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE3ZGRjNTFmYWViZGE4YThlOTEwMWE5MDBlMWFlZjMzNzgxOWE4ZDBlM2U5MTU2NjBmNmYzN2RmOWEzOThhNDkiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "cap": 400,
         "mobs": [
           "soul_of_the_alpha_55"
         ],
-        "bracket": 4
+        "bracket": 5
       }
     ]
   },
@@ -1481,7 +1476,7 @@
         "name": "§aAzure",
         "skullOwner": "f82007c1-fc4b-3eb9-b494-9c7ef6590fb4",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMTc2NDk3MTM1NSwKICAicHJvZmlsZUlkIiA6ICIxMWNkOTMzYmU1OGQ0MzYxOTdlYTc1MjU4MzM2Mzg0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNb29ubGl0TUMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGM3NTkwNzY2ZTkzNzBlOWU2ZjJiOTk4YTM0ZTkzMzE1ZDhkMzM0ZWFmYzBmN2UzODk0YjkwNjFkOWU1YzZkNyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "azure_2"
         ],
@@ -1492,7 +1487,7 @@
         "name": "§aBambuleaf",
         "skullOwner": "80d1c85e-089a-3916-9a47-285a30a9b01b",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyNTUxNTM2NTA1MCwKICAicHJvZmlsZUlkIiA6ICJjNmViMzdjNmE4YjM0MDI3OGJjN2FmZGE3ZjMxOWJmMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJFbFJleUNhbGFiYXphbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jNWQ4MGQyMGQyMWUyY2EzN2Y2OGRmOTFhZmY5OTc0Y2I1MWE5ZDU5MGMwZmExNDFiNTQ0ZDdlZjkwNTY4MjMyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "bambuleaf_5"
         ],
@@ -1503,7 +1498,7 @@
         "name": "§aBirries",
         "skullOwner": "39594654-7420-3a80-aa44-4b8440071d47",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY1ODE3MzI0NDIxNywKICAicHJvZmlsZUlkIiA6ICIwYWMwY2IxMTI1MWE0ZjAwOTJjNjIyNzM2NjczMDNmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJDbG91Y2wiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTg3MDM1ZjUzNTIzMzRjMmNiYTZhYzRjNjVjMmI5MDU5NzM5ZDZkMGU4MzljMWRkOThkNzVkMmU3Nzk1Nzg0NyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "birries_10"
         ],
@@ -1514,7 +1509,7 @@
         "name": "§aBogged",
         "skullOwner": "96240cd8-ce57-3364-a480-57aebf107be8",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcxMzk1ODQ4NzgzNSwKICAicHJvZmlsZUlkIiA6ICI0MDNlYmEzYjhkODg0MDVlYjhjMDlkNTQ4NmFjYzdiZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJWb3J0ZXh0dHYiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTNiOTAwM2JhMmQwNTU2MmM3NTExOWI4YTYyMTg1YzY3MTMwZTkyODJmN2FjYmFjNGJjMjgyNGMyMWViOTVkOSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 3000,
+        "cap": 1000,
         "mobs": [
           "bogged_10"
         ],
@@ -1524,7 +1519,7 @@
         "name": "§aChill",
         "skullOwner": "45731600-b2d0-3797-82ce-8d152d671547",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTczMDMyMDYwMTk3MCwKICAicHJvZmlsZUlkIiA6ICJjNWVmOGQ1NDIwOWY0OTdlYWYzYzA1NjA3MjZhYTMwNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaXNoX0RheCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82NTcyNzQ3YTYzOWQyMjQwZmVlYWU1YzgxYzY4NzRlNmVlNzU0N2I1OTllNzQ1NDY0OTBkYzc1ZmEyMDg5MTg2IgogICAgfQogIH0KfQ==",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "chillblade_31",
           "chillshot_31"
@@ -1536,7 +1531,7 @@
         "name": "§aCod",
         "skullOwner": "04815146-43c1-347b-8824-b5f2a6f16ed4",
         "texture": "eyJ0aW1lc3RhbXAiOjE1MzIyODg0MTA0ODYsInByb2ZpbGVJZCI6ImUzYjQ0NWM4NDdmNTQ4ZmI4YzhmYTNmMWY3ZWZiYThlIiwicHJvZmlsZU5hbWUiOiJNaW5pRGlnZ2VyVGVzdCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTVlZWY1MmE0NjhmNjgxZmFiNmE1NmJmNWNjOTk4NmMxODY4ZmYwNzk1ZDExNWM2YWIwMDA5ZDhmYWY5NzJhNCJ9fX0=",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "cod_2"
         ],
@@ -1547,7 +1542,7 @@
         "name": "§aCoralot",
         "skullOwner": "cb275a61-6979-374f-b55d-27d43b3469fd",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMTgyMjg0NjM0NCwKICAicHJvZmlsZUlkIiA6ICI3YjA5ZDg5NWQyYjc0NTU3YmM0YTkzNWYyNjU0NWNjNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJBaXJwbGFuZUdvQnJyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2VjNjMzOTc2MzRmN2EyMjg5MDUwZTExNmM1YTVmY2U3YzMyYzc2OTY4YWZmYWMyN2FmZDExNjAzYjY4MDhkZDciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "coralot_1"
         ],
@@ -1584,13 +1579,13 @@
           "hewver_69"
         ],
         "bracketType": "CRITTERS",
-        "bracket": 3
+        "bracket": 4
       },
       {
         "name": "§aHideonleaf",
         "skullOwner": "2835a0dd-53c3-3b89-b392-5950e58b7aff",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMzA4Mjc2NzIzNSwKICAicHJvZmlsZUlkIiA6ICI5OWY1MzhjMDhlN2E0NTg3YmU4MGJjNGVmNzU0ZmQyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTb2xvV1MyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzkwYjNiZGM5ODFiODE3NTRhMjU2MzViZWEyZGVmOTNmOTkyYzA0MDc5ODFjZDdjNTAwYWQ0OWQxY2FkYTA0YWYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "hideonleaf_12"
         ],
@@ -1601,11 +1596,12 @@
         "name": "§aHoneyhog",
         "skullOwner": "2a928c58-95d1-303e-9156-2b2e7c3e57e7",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDEyNjM3MTg0MiwKICAicHJvZmlsZUlkIiA6ICI1MTAwZGZmZDI0NDI0M2I0OGQxMmVkZTVkMjgxMzk2ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJFbGVjdHJvbmljU2V4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4N2JlNDVlNDUzYjgzMmY5YWNjZWU1NzA5Yjk0MzEzZjcxNjU1NGU5M2JmYWRiNmQzNjdhODNlNDNhZDZkOTciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "honeyhog_32"
         ],
-        "bracket": 1
+        "bracketType": "CRITTERS",
+        "bracket": 2
       },
       {
         "name": "§aHoneymite",
@@ -1616,7 +1612,7 @@
           "honeymite_52"
         ],
         "bracketType": "CRITTERS",
-        "bracket": 2
+        "bracket": 3
       },
       {
         "name": "§aInvisibug",
@@ -1655,7 +1651,7 @@
         "name": "§aMochibear",
         "skullOwner": "3754cb08-2e43-3aff-9f93-64659d771412",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyNTUxNTM0MTk5NCwKICAicHJvZmlsZUlkIiA6ICJjMTJkMmY5ZWJhZGI0ZTllYTIxZmM2M2M3YWY3M2E5NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEcmVhbXlOZW9uIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y2Yzc0N2YyM2JmMWIxM2ExYWRiNGE2YWNjZWZkZDkzYWU4ZWMxMGQzMGQ5NGNkMWYxYWQ0YzM3YTZjNzNiOTEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "mochibear_5"
         ],
@@ -1666,7 +1662,7 @@
         "name": "§aMossybit",
         "skullOwner": "ee9577ee-a26f-32c9-b102-1f4fc909b60e",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMTc0MDA5MDYwMSwKICAicHJvZmlsZUlkIiA6ICI0NDAzZGM1NDc1YmM0YjE1YTU0OGNmZGE2YjBlYjdkOSIsCiAgInByb2ZpbGVOYW1lIiA6ICI4Qml0czFCeXRlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E2YjM0NGM3MjZjZDkzOTc5ZmY1MDA0OTA5YTFjMWU1MmI1YTQxZDU2ZDJmNGRhNTFlNmY2OWU0MjgzODIzOGEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "mossybit_9"
         ],
@@ -1682,7 +1678,7 @@
           "murkbat_58"
         ],
         "bracketType": "CRITTERS",
-        "bracket": 3
+        "bracket": 4
       },
       {
         "name": "§aNessie",
@@ -1698,7 +1694,7 @@
         "name": "§aPhanflare",
         "skullOwner": "cdda66c7-ab44-3fc2-bea2-674d377fa6fb",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcxNjQzNzczNzc5MiwKICAicHJvZmlsZUlkIiA6ICI2NWUxN2M2Njk5NDU0ODQxYTdhNjc4ZWY2YzBhNGY1ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJPbGRSZWRUViIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80MTNiZTIyZDI3NzU2NTAxYmYxMWFjYWIwYjg5ZWRlZGQwNWQxOTM5N2JjMmNmN2Y5MjJhNjk4ZjUxYWEyZjFiIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "phanflare_10"
         ],
@@ -1709,7 +1705,7 @@
         "name": "§aPhanpyre",
         "skullOwner": "09ce5486-9cb7-307c-9653-2729e611e55c",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcxNjQzNzcwMjMwNSwKICAicHJvZmlsZUlkIiA6ICJiOThjNGFkOGM2MjY0NGYxOWUzYzhhZTE0ZThhMDI1OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ5cnRlZGR5IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2UzMWNjNzExOGU0YzQwYjM5OGZmODBkMjNmNWVlNTA3OTdmYzRjMjYwOWZlZDkwM2ZlNWViNzUyOGJhYmExMTAiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "phanpyre_10"
         ],
@@ -1717,10 +1713,30 @@
         "bracket": 1
       },
       {
+        "name": "§9Poochtergeist",
+        "skullOwner": "ed14ab66-b98f-3953-b5d6-419399455dcb",
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjE0OTE0Mjc3OCwKICAicHJvZmlsZUlkIiA6ICJjNGRiNjkxZDNkYmU0ZWI5YThiNjgzM2I4ODNkYmM0NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJpbW5reXkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzVkYzU5OWJmNzJjMTFlNzA5MTlmMzc0OGIxY2RkYjg1ZTBkZDJhZDA5OWMyY2U1YTVlMmY0NzY3NjBkOTBlMCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+        "cap": 400,
+        "mobs": [
+          "poochtergeist_120"
+        ],
+        "bracket": 5
+      },
+      {
+        "name": "§3Restless Spirit",
+        "skullOwner": "9779e89d-9178-3d13-8f9b-b1d5ef14f264",
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc1MDIxNjEzMjYzMSwKICAicHJvZmlsZUlkIiA6ICJmNTBjOGRkN2FiN2Y0ZmUyYWI4ZGI1M2NjYzRiYWQxMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJtYWNoYWRvVF9UIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE3ZGRjNTFmYWViZGE4YThlOTEwMWE5MDBlMWFlZjMzNzgxOWE4ZDBlM2U5MTU2NjBmNmYzN2RmOWEzOThhNDkiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "cap": 4000,
+        "mobs": [
+          "restless_spirit_120"
+        ],
+        "bracket": 3
+      },
+      {
         "name": "§aSalmon",
         "skullOwner": "32b81391-36f2-382c-88e6-b36c145b9810",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY5ODMxNTUyMjUzNCwKICAicHJvZmlsZUlkIiA6ICIyMWUzNjdkNzI1Y2Y0ZTNiYjI2OTJjNGEzMDBhNGRlYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHZXlzZXJNQyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kNGQwMDE1ODliODZjMjJjZjI0ZjE2MThmZTdlZmVmMTI5MzJhYTkxNDhiNWU0ZmM2ZmY0YTYxNGI5OTBhZTEyIgogICAgfQogIH0KfQ==",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "salmon_2"
         ],
@@ -1755,12 +1771,12 @@
         "name": "§aStag Beetle",
         "skullOwner": "9e0fbacc-86f2-3a06-9373-c2f8db8541d0",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MzcwODg3MTA0MiwKICAicHJvZmlsZUlkIiA6ICI5MTU1ZmYzNTNlMzc0ZmZlYjE0MmE5NmU2MzU2ZjA4NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJlbG5hZFhCIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzc1NGI1NGU1YmZmZmU3MjUwYWEzYTA5MWI2OGYxZGQzZjUxZmZjNzY5N2QyZTNmMjFhZDAzOTI1ODllYjYxMzEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "stag_beetle_29"
         ],
         "bracketType": "CRITTERS",
-        "bracket": 1
+        "bracket": 2
       },
       {
         "name": "§aStridersurfer",
@@ -1799,19 +1815,20 @@
         "name": "§aTidetot",
         "skullOwner": "56d4934d-df3f-38ce-9070-8e167d391eb1",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY0MjE3MTI5NzQ5MiwKICAicHJvZmlsZUlkIiA6ICJiNjc3NTgwYzExYmU0ZjNiODI1OGM0YjBkNzNhNzg0ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJPZmZpY2lhbGx5SksiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODYyZjQwODMzNzM0ZjdkOWZmYTVlODEwMDVlOWIzMTIzNDgxNTE4ODYyODk4MDA3NzI2N2YxM2MwZTU2MGVjNiIKICAgIH0KICB9Cn0=",
-        "cap": 1000,
+        "cap": 50,
         "mobs": [
           "tidetot_10",
           "seacurse_15",
           "hydrospear_25"
         ],
+        "bracketType": "CRITTERS",
         "bracket": 4
       },
       {
         "name": "§aVerdant",
         "skullOwner": "ab9680e5-f026-3f17-96cf-9be8b593aad8",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMTc2NDgwMzYyNywKICAicHJvZmlsZUlkIiA6ICIzMTdkODc2MjZjYWM0Mjk0ODBiOTI4NGE4Y2ZjMWRlOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOaWFtb1IzMjAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU3YjE2YTFmYjgyYmFmZGUwZDc4NzU2NDFhZDQ4ZGM4MGVlNGI0NzE1NzRkNWJmNmE1YTFlNGMxNmMzNzU1NSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "verdant_2"
         ],
@@ -1837,7 +1854,7 @@
           "woodlouse_1"
         ],
         "bracketType": "CRITTERS",
-        "bracket": 2
+        "bracket": 3
       }
     ]
   },
@@ -1958,6 +1975,7 @@
         "cap": 1000,
         "mobs": [
           "minos_hunter_15",
+          "minos_hunter_25",
           "minos_hunter_60",
           "minos_hunter_125",
           "minos_hunter_200"
@@ -1995,6 +2013,7 @@
         "mobs": [
           "siamese_lynx_15",
           "siamese_lynx_25",
+          "siamese_lynx_55",
           "siamese_lynx_85",
           "siamese_lynx_155",
           "siamese_lynx_200"
@@ -2007,10 +2026,12 @@
         "texture": "eyJ0aW1lc3RhbXAiOjE0OTg2ODk0MDczOTQsInByb2ZpbGVJZCI6ImYxNTliMjc0YzIyZTQzNDBiN2MxNTJhYmRlMTQ3NzEzIiwicHJvZmlsZU5hbWUiOiJNSEZfQ293Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81ZDZjNmVkYTk0MmY3ZjVmNzFjMzE2MWM3MzA2ZjRhZWQzMDdkODI4OTVmOWQyYjA3YWI0NTI1NzE4ZWRjNSJ9fX0=",
         "cap": 1000,
         "mobs": [
+          "cretan_bull_40",
+          "cretan_bull_70",
           "cretan_bull_150",
           "cretan_bull_250"
         ],
-        "bracket": 4
+        "bracket": 5
       },
       {
         "name": "§aHarpy",
@@ -2062,10 +2083,12 @@
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc1NTY0NTU0ODAxMSwKICAicHJvZmlsZUlkIiA6ICI1ZjU5NmViY2JlOTQ0NmQxYmI0M2JlNGYzZjRiOGJlNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJUZWlsMHNzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU1OTZiMDVhMTZiMzQzMTBhNDQ4NTI2MjM4YjJmYzY1NWM4OTU1Yzg1NjY5OGM3ZDZiMWRiOWFkOWU0MjI3ZmIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
         "cap": 1000,
         "mobs": [
+          "stranded_nymph_40",
+          "stranded_nymph_70",
           "stranded_nymph_150",
           "stranded_nymph_250"
         ],
-        "bracket": 4
+        "bracket": 5
       }
     ]
   },
@@ -3973,7 +3996,8 @@
         "mobs": [
           "flip_flopper_10"
         ],
-        "bracket": 7
+        "bracketType": "CRITTERS",
+        "bracket": 2
       },
       {
         "name": "§aFrog Prince",
@@ -3993,7 +4017,8 @@
         "mobs": [
           "lotus_jumping_frog_5"
         ],
-        "bracket": 7
+        "bracketType": "CRITTERS",
+        "bracket": 2
       },
       {
         "name": "§aLotus Guardian",
@@ -4009,11 +4034,12 @@
         "name": "§aLotusfish",
         "skullOwner": "a35dfa36-c2f4-3b1c-a31a-796efb601c1b",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc3ODY1NjE5OTQ1OSwKICAicHJvZmlsZUlkIiA6ICIyYmQyZTAxNGI5YWE0YzRjYmRmMzdmZjc5MzE2NDE5MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBdXRvU2tpbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jNWMwMjRhZWVjMWM4ZGM5OGYyYjQyYWRkNWIwZjAyMDc4OGMzZjk4MGRmZjVlODYzNjM2NzYxZTYwYzVlZmZlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "lotus_fish_1"
         ],
-        "bracket": 3
+        "bracketType": "CRITTERS",
+        "bracket": 1
       },
       {
         "name": "§aPuddle Jumper",
@@ -4068,7 +4094,7 @@
         "name": "§aAnt",
         "skullOwner": "e01b619d-7612-3c2b-aec9-130f3082f72b",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA0Mzk0OCwKICAicHJvZmlsZUlkIiA6ICIzN2VhNTQ5MTE3MTU0NDgzYmY0N2VmNGM3MzMwMWIzYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJSeXV6bG4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODhhNTEyMDg4ODU1NDhmYmJlMDgyNzExNDhkYjM2OTFmNTllMjc1YThkNzIzYmUwOTRiNDRkMzRjY2ZkOWM4NSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "ant_32"
         ],
@@ -4079,18 +4105,18 @@
         "name": "§aBeeheemoth",
         "skullOwner": "74bb3ed0-5c43-3718-96a0-1a3f4ea59cf1",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDIxNTk4NzI4NSwKICAicHJvZmlsZUlkIiA6ICJjODVhZTlmOWJkNTU0YzFmYjk1ZTg3ZDI2Zjg2MGFmNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdGV2ZW4xNzUzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdhOTYzMmMxOGJmZTViZGIwMjA1MzY2YjViMDhlYzFiMmM5YTk2OGFhNmNkYjg4YmI3ZjgzZTg4OThlM2FhZDAiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 25,
+        "cap": 50,
         "mobs": [
           "beeheemoth_158"
         ],
         "bracketType": "CRITTERS",
-        "bracket": 5
+        "bracket": 4
       },
       {
         "name": "§aBlue Jay",
         "skullOwner": "cca73cac-6179-383b-a796-d9a367c42bea",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDIxNTk4NzcxMywKICAicHJvZmlsZUlkIiA6ICI0YTQ1ZmY3NDM2Njk0YTNiYTc3OTdhYTgyN2IwNDM1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhNSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81YThjNDA1Y2ExN2Y4YTk2ZDdhMDg4MTRmMDJmMGE3YzcyZGNiMGUzZjY2MDVmYmJjZDkwZTU2Y2MxYzI4NjUwIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "blue_jay_9"
         ],
@@ -4109,9 +4135,9 @@
       },
       {
         "name": "§aBunbun",
-        "skullOwner": "143ba372-5468-3c61-9449-6554074e4b4d",
-        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDEyNjM3MDk2OCwKICAicHJvZmlsZUlkIiA6ICJhYzY1NDYwOWVkZjM0ODhmOTM0ZWNhMDRmNjlkNGIwMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGFjZUd1cmxTa3kiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JhYjI2ZWExZTk1NDY4MWU1ZmQ4MmY3M2QwMTVjNTM3MDIxMjFjYzFjYzIxOGViYTUxY2I3Y2ZiMTA2MWFiYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 300,
+        "skullOwner": "c8dc5db0-48b7-34c2-9253-4ba046346921",
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDIxNTk4NzIyMSwKICAicHJvZmlsZUlkIiA6ICI0MmU4MDAxM2I3ZWE0Y2FkYmE1NDJhZWJmNDVhNjBkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUYW1hcmlpaWlpaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82MzE4N2E3NzRmNzQ2YjU5ZjE0M2JjMDVjNDY4NDUxMTdhNjk1NDAyYWI2YTkwMWNkYjY2MmJkNTNhZWM5MThmIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+        "cap": 125,
         "mobs": [
           "bunbun_4"
         ],
@@ -4133,7 +4159,7 @@
         "name": "§aDustybit",
         "skullOwner": "68265e00-b6e2-3678-a369-b240b5f94e2e",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMTc0MDEwODY2OCwKICAicHJvZmlsZUlkIiA6ICJkNzJlNGJjZDIyZGI0NjQ4OTUxNTc0M2UyYTRmMWFjMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJhdnZheSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85YmNiNjU0MDg2OTIxMmMwZjk2MjYxZjcxYzZmMTk5Njc1YjIyMzQ0NzM4NWEyNjU0YTExZjQxZGM1NmEzNzdlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "dustybit_9"
         ],
@@ -4144,7 +4170,7 @@
         "name": "§aEmber",
         "skullOwner": "59fb26c3-128c-3a33-bdd3-5d530a4b9dcd",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MzcwMzI2MDgyNSwKICAicHJvZmlsZUlkIiA6ICJlODE1MGY1MjlmZGU0YzdkYjI3OTAyZjJjNmU3NTc5ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCcmFkQm90XzIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmY1MWRjNDhmMTQxMDcyMzVkYTQwNjAxODc2MmU4YjMxOWMxMDM2Yzc4NThhYjc0NTk5ZWZiOTNkM2FmNzBlZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "ember_4"
         ],
@@ -4155,7 +4181,7 @@
         "name": "§aFirefox",
         "skullOwner": "c3bc8906-6d26-3636-8524-9c17ba94fdbf",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDEyNjAwNTIwMywKICAicHJvZmlsZUlkIiA6ICJhYzY1NDYwOWVkZjM0ODhmOTM0ZWNhMDRmNjlkNGIwMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGFjZUd1cmxTa3kiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzIyZmMwMjQ4MTAxNjQ1ODhmYzE1M2E4ZTUxNjBlMWQwM2M3NTA5ZGJiZjg4Yjg3MGFkZGJlNmY1YTI5MjY0NyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "firefox_32"
         ],
@@ -4173,31 +4199,21 @@
         "bracket": 8
       },
       {
-        "name": "§aGoldolot",
-        "skullOwner": "1d8be9e1-32e0-3659-b725-3b1b4bd3cf97",
-        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMTgyMjg2ODE0NywKICAicHJvZmlsZUlkIiA6ICI0MmIwOTMyZDUwMWI0MWQ1YTM4YjEwOTcxYTYwYmYxMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJBaXJib2x0MDc4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ0MjM1ZGE3YjNhMGFhY2NjZGJhM2Q4ZTEzYzYxZWNjODc0YzdhZWZhNDk0MzM5MDNiOGNmNDM3NGE5YmY1NmEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 75,
-        "mobs": [
-          "goldolot_13"
-        ],
-        "bracketType": "CRITTERS",
-        "bracket": 3
-      },
-      {
         "name": "§aGrizzly Bear",
-        "skullOwner": "2bc90ca9-8654-38ce-aaf2-c00def7e8b6c",
-        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDIxNTk4ODIzNiwKICAicHJvZmlsZUlkIiA6ICIwNTljODIxYzhhODU0NGJiOWJiODVhOGMxNjVhYTc5YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJoZWxsc3RydWNrZWR6IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzczNjIxYmIwMmI4NmJmMzU4MzRjOWM0NzU3ZDNmNWUwYzNmODcwYTNjMjMwMDQ0YWEyMTMwNGNlODlkNDY3YTAiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "skullOwner": "0796c6a0-d60e-32ec-9d2c-08a984ec851f",
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NjAzMzc5NjI5NywKICAicHJvZmlsZUlkIiA6ICJjMjVlMWMxZTE1YTQ0N2IwOTQ2Zjg2YzYzYzhjYjZkOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJiaWdpYm9zMzIxIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU0MDYxMDhhYTZiZGRhNzNkZjEyMjQ1NGFhNDI1MGVjMGNkNDU3ZmQzMThhODkzZDlkN2M1NGQ5YzA3NjExNjgiCiAgICB9CiAgfQp9",
         "cap": 25,
         "mobs": [
           "grizzly_bear_101"
         ],
+        "bracketType": "CRITTERS",
         "bracket": 5
       },
       {
         "name": "§aGroundhog",
         "skullOwner": "e8ccec5b-3ec7-3768-8858-256758ab9be0",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDEyNjAwNTc3NSwKICAicHJvZmlsZUlkIiA6ICI3NzQ3ODc3M2ExZTE0NzUxODE0M2Q5ZDA5YTc1NmQ2MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJ3aGF0YXJlZmVycmV0cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81YzcxYWQxNzQyYTUxMzc4NTU5YjA1MjFlNDRkZGJkNWM3ODhjNzM0YWU1ZmJkZDU4ZDEwNDQzY2YwOTY3N2M4IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "groundhog_42"
         ],
@@ -4218,7 +4234,7 @@
         "name": "§aHideonsun",
         "skullOwner": "9905bf3a-dc3d-3ab9-ad84-5ddc2a11d793",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMzA4Mjg0NzA3NywKICAicHJvZmlsZUlkIiA6ICI4NDIzMzM5MTYwMjY0NjBiOWQ1MGFjZWU3MThiMjkxNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJmaXJlc2xpbmdlciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82MzM3ODFkYTUzYmUwNGNkN2I0ODMzNWRlNzIxMTIxNWQ3OTk2OGRjNzYyMjcwYWFhOTkyYzNlMzU0ZDcwNDUxIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "hideonsun_24"
         ],
@@ -4240,7 +4256,7 @@
         "name": "§aHoneybuzz",
         "skullOwner": "c3dd4dc5-04a1-3924-a9ec-1471cb9b445a",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc3NjgwNDIzOTU2NywKICAicHJvZmlsZUlkIiA6ICJkNGUwNTFjZGRhNDU0NTUxYjk1ZWRiZjdkNTM1ZTA3ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJFbGVtZW50YWxfTWF4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5MGVmYzhhYTVhYWMyNzQyYWIwNDU2NDUwMWM0ZjU2ZTljNzE2OWIyNzJkMDUzMGY3OGMyMDk4NjU1Nzc5MjgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "honeybuzz_9"
         ],
@@ -4277,13 +4293,14 @@
         "mobs": [
           "parched_58"
         ],
+        "bracketType": "CRITTERS",
         "bracket": 3
       },
       {
         "name": "§aPollendart",
         "skullOwner": "f5e30a09-9173-3dbf-bc61-019b6d03e8bc",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDEyNjgwMzc4OCwKICAicHJvZmlsZUlkIiA6ICI4OGQ1NDUxYjFlZjg0MjdlYWZmMmVlNDEwZjMzNDJmMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJEb25hbGRUcnVtcDQyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgxNTBhYmExMDY5NDQ4MDRjMzkwZTdkYzcwMmRhMzY0NTVlZmRjMDE2OTZmMzNkZjE0ZDdmMTQ0NjY5YWIxYTYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "pollendart_24"
         ],
@@ -4309,15 +4326,16 @@
         "mobs": [
           "queen_ant_69"
         ],
-        "bracket": 4
+        "bracket": 2
       },
       {
         "name": "§aSepialot",
         "skullOwner": "65d22760-271d-3393-bb19-9d6f87fcc2c1",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMTgyMjg4ODg3OSwKICAicHJvZmlsZUlkIiA6ICJjMzI3NDg4ZmRlOTg0MzMyYjljMzNjNzRkN2IyNWNkZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJBTVlfVXdVMTQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzZhZTFkOWZlN2I2YWM1MGVhNDY1NDFmYTAxZDZmZjc1YTIzNmYyYTMzN2Q4NDU2NWU5MTg3OGYyZTc5ZmVkZSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
-          "sepialot_9"
+          "sepialot_9",
+          "goldolot_13"
         ],
         "bracketType": "CRITTERS",
         "bracket": 2
@@ -4336,7 +4354,7 @@
         "name": "§aSolar",
         "skullOwner": "1a201ebd-81e5-34d4-977b-c6c079cbc89a",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMTc2NDkxMTE5MiwKICAicHJvZmlsZUlkIiA6ICJiZWNlZGU1YmRkODY0YTkwOTc3MTRmODk0ZWUxNmE3MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW1hQ29tcG9zZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I2YjE4N2RmNjc0MTRiNWU5MjJiMzRmMGIwZjdhYTU4MDFjMzFhYzZlMjExMjM0Y2VmMDlmYzZlYzg5MjYyOCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "solar_2"
         ],
@@ -4347,17 +4365,17 @@
         "name": "§aSprawl",
         "skullOwner": "2caf57da-1517-3035-aea7-03878941d68b",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDEyNjYyNzI0NywKICAicHJvZmlsZUlkIiA6ICI4ODYyYjU4ZWI4YjE0MTg5OGY3MWE0YjI2MDA3ZWVkNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHYWJyaWV3RiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82YmJlNmE3OGI4YjliMWJlZTQ0NThmYWU2MzNkZWNhN2RjOWRhMzE1ODliOTg5MDNjOWU4NzFlZmNiNDE2YWVhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 1000,
+        "cap": 750,
         "mobs": [
           "sprawl_71"
         ],
-        "bracket": 4
+        "bracket": 6
       },
       {
         "name": "§aTiki",
         "skullOwner": "ae7e4d37-10f9-3d37-b440-ca96f1ffe354",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4NDEyNzcyNzQ3NiwKICAicHJvZmlsZUlkIiA6ICIyM2RjZjc3NWQ5YzQ0MGE1ODc3MjE4ZjU3NzNlMTUzNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEZWx1c2lvblNrZXRjaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kMGZhZDBjMWViNDI2MzM2MTBkZjdlM2YyN2Q3YzM4Y2E5YzNlNjUzMGJmZTFiYWI1YTNkNTIzODgyNGE3MzA3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "sneaky_tiki_71",
           "shrieky_tiki_71",
@@ -4370,7 +4388,7 @@
         "name": "§aTimil",
         "skullOwner": "a35dfa36-c2f4-3b1c-a31a-796efb601c1b",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc3ODY1NjE5OTQ1OSwKICAicHJvZmlsZUlkIiA6ICIyYmQyZTAxNGI5YWE0YzRjYmRmMzdmZjc5MzE2NDE5MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBdXRvU2tpbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jNWMwMjRhZWVjMWM4ZGM5OGYyYjQyYWRkNWIwZjAyMDc4OGMzZjk4MGRmZjVlODYzNjM2NzYxZTYwYzVlZmZlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-        "cap": 300,
+        "cap": 125,
         "mobs": [
           "timil_1"
         ],
@@ -4391,7 +4409,7 @@
         "name": "§aWater Snake",
         "skullOwner": "1c5b1500-18be-378f-ad31-3948762c6efd",
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MzY4OTcwNjk0NywKICAicHJvZmlsZUlkIiA6ICI2NmRmYzFmNTRlNTU0ZTZmODJjNTA5ZjM1NTJiYTkwZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJadWFyaWciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWIwNmQxNTE1NWM2MGQwZjBmMjY3YmUwNWM4NDM2YzVhMWU3NjRhOGM4YWNhMjM2YmIzNzIyM2Y0OWQ5YTFkMCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-        "cap": 150,
+        "cap": 100,
         "mobs": [
           "water_snake_35"
         ],
@@ -4418,7 +4436,7 @@
           "name": "§aCavernfish",
           "skullOwner": "39813a47-3c4e-3200-8d02-965eab1fbcce",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA0OTk5OCwKICAicHJvZmlsZUlkIiA6ICIxNzNkZTMxZjIzODE0YzY1YjVmZWMyMTAyYmIxZjExNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJCSVROVyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mMTFlYjUxYzQ0ZjIwYTY2NDg2NzlmZTllZjk4NDBkZWNjZTQzMjMxYTZhYTIxNjNmMGIzYTExMWIwOTdjY2M2IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-          "cap": 300,
+          "cap": 125,
           "mobs": [
             "cavernfish_1"
           ],
@@ -4440,7 +4458,7 @@
           "name": "§aDriftling",
           "skullOwner": "e01abd76-3ba4-3e06-8a87-730727c80c86",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1MjgyNiwKICAicHJvZmlsZUlkIiA6ICJlY2ExZDJjMWU4ODg0ZjA3OGQxZTBlZGU2ODE4MGRhZCIsCiAgInByb2ZpbGVOYW1lIiA6ICI0MDRDb3NtaWNhbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mNGM0ZjhlNWZjZTFlYzJkMjk5Y2I4YTM5NTc5MmVjZGRjNDk3YTFkOGFmODZmYWFhNWUyMDM3MzAxNmM3MjI1IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "driftling_1"
           ],
@@ -4451,7 +4469,7 @@
           "name": "§aFlitter",
           "skullOwner": "6a9db6a1-a1a2-313a-85b7-5b1d4f398010",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA3MjczNCwKICAicHJvZmlsZUlkIiA6ICI5MDczN2E1N2RlYjk0MWYxYTEyMzE1MmJkZmZjMTBmYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5lU2tpbl8xNCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hODlhNzZkZWVkZDQyYjQxMDM0NDEwMGRmMmZhNzliNmVlYWM3ZTZmMjg3NzQ1ZDY1NjE3OTM2ODM0MGZmYWRlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-          "cap": 300,
+          "cap": 125,
           "mobs": [
             "flitter_1"
           ],
@@ -4495,7 +4513,7 @@
           "name": "§aShyworm",
           "skullOwner": "bbee419e-845c-3b0d-bdc8-9f2f7def2bc5",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzODQwMDA4NCwKICAicHJvZmlsZUlkIiA6ICIzYzBkZWU0NzE5MDM0OTc5OWE1ZmJlYTE2NTgwZmRmMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJEZXF1YXJpIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I0Mjg3YjhhMGE2NDJkYWM1MzVhNmVlMjk0NTllZmQxN2Q1Y2VlMWViMzU5ZTQzNmJjOGU3YWJiYTNkYTE0YjciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-          "cap": 300,
+          "cap": 125,
           "mobs": [
             "shyworm_1"
           ],
@@ -4526,7 +4544,7 @@
           "name": "§aBluebird",
           "skullOwner": "68027986-a3db-3e5b-b933-e5860e04a6e4",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMjk2OTE2OSwKICAicHJvZmlsZUlkIiA6ICIwNDg0N2ZjNWM5YjY0NTQ1YjI1ZWJkYmJiNzdjNjg2NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOYXFsdWEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJkYjI3YjM1YTVlYWI1MjEzNGExYTMzN2VmNTE4Njc2NDE1YjllZDg0MDE4MzE3NWQwNTliYzE1N2JlYTcyYiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "bluebird_1"
           ],
@@ -4548,7 +4566,7 @@
           "name": "§aFoxtrot",
           "skullOwner": "6367e74d-fdb3-3283-9f74-01f310b744b9",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1Mjk3NSwKICAicHJvZmlsZUlkIiA6ICJlZDUzZGQ4MTRmOWQ0YTNjYjRlYjY1MWRjYmE3N2U2NiIsCiAgInByb2ZpbGVOYW1lIiA6ICI0MTQxNDE0MWgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYxYTZhZmJmNjVhODcxNzQyNWY4MDRjOTVmOWRlNTAzZDk1YjQzZGJlNDk3NDYxM2JmNDI3ODhlM2NkY2FkNiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-          "cap": 300,
+          "cap": 125,
           "mobs": [
             "foxtrot_1"
           ],
@@ -4570,7 +4588,7 @@
           "name": "§aHoneybug",
           "skullOwner": "f7411e31-cb42-3d59-863f-afdd0dbd3d77",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA2MTg5MywKICAicHJvZmlsZUlkIiA6ICIwMzBlMDA1OWQwY2M0YTZhODY3N2RkZWU3MjEzMjg1MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJTbXVnRm9vZGllIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzc2M2FjNjU2ZTJhZDQ3N2U4MTIxNWQ1MGNmNTc4MzQxOTg1YjllZTQwNzNlZTdmMWQzZWQ1YThhNmY0ZTZmYzEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "honeybug_1"
           ],
@@ -4603,7 +4621,7 @@
           "name": "§aTreefrog",
           "skullOwner": "f3c6630d-0829-3103-acbe-0ed67a39334e",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMzYxMTc1MywKICAicHJvZmlsZUlkIiA6ICI0MjJlMzdiNjc4ZGU0OTA2YWFiMWU5NGY0N2E5NGM0OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhOSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lZTg5NWE3NTZjNzEzODFhNDBiOTQ5MjNhY2M5YzY4Njg3YzlhNDFhMzRjOTUzMDY1NWM0ZTRiMGMyNDk0YzE5IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "treefrog_1"
           ],
@@ -4614,7 +4632,7 @@
           "name": "§aWoodchucker",
           "skullOwner": "97ea3f62-3a5b-3194-915a-acb713846b2e",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA3MDAyNSwKICAicHJvZmlsZUlkIiA6ICJlODE1MGY1MjlmZGU0YzdkYjI3OTAyZjJjNmU3NTc5ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCcmFkQm90XzIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTJhMmI0Njc0YzQ3MzVhY2VlYWY1NmJjMWM4MzIzMDZjY2I3ZDU4YzBhM2Q2ZDIzYTA5NTIxY2NhNGY2NzhmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "woodchucker_1"
           ],
@@ -4634,7 +4652,7 @@
           "name": "§aAreita",
           "skullOwner": "a83c9446-fdd3-3beb-acec-5def9d45151d",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MzY4NzM1MzMyOSwKICAicHJvZmlsZUlkIiA6ICIwZWQ2MDFlMDhjZTM0YjRkYWUxZmI4MDljZmEwNTM5NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJOZWVkTW9yZUFjY291bnRzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2MzOGNjMTBjZTJmMTE4NWYzZDIxZWIxZjAxMDZmZWZhYzUwZGQ4MGJlMDk2N2Y5MzRhZDcxYTEwN2UwNGNiZjQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "areita_1"
           ],
@@ -4645,7 +4663,7 @@
           "name": "§aBloodbat",
           "skullOwner": "6a32a96c-991c-3cd6-97be-8fd3cd8e9492",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA0OTEzNiwKICAicHJvZmlsZUlkIiA6ICI3YmFiY2ExNGU2MDI0MTJlYTM3YjU5NjU1MGZkOWRiYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaWthX05vZWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODhkOWU5OGVkYTZlMjA4N2JlNmEzNjhhODc1NGU1MDUyNjg4Zjc3MDI2OGUwODNmYjQ3MDY2ZDNmZjU1MTljNCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "bloodbat_1"
           ],
@@ -4667,7 +4685,7 @@
           "name": "§aDuplico",
           "skullOwner": "deb03b10-67df-3fb2-b5cf-e2d4526c7ab4",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1MjM5NiwKICAicHJvZmlsZUlkIiA6ICIyMWUzNjdkNzI1Y2Y0ZTNiYjI2OTJjNGEzMDBhNGRlYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHZXlzZXJNQyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82OTdiYjk0ZDUxMWY0MTJmYjY4M2Q1YzczOTI0ZGQ3YzlkYzhkZmM2NGI0MzlmNTA0NjZmNWExMGM5YWVkMzkzIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "duplico_1"
           ],
@@ -4678,7 +4696,7 @@
           "name": "§aGazer",
           "skullOwner": "9300c3e7-d1fb-38a6-9ed8-75a9d4b0afca",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA1NDA0NiwKICAicHJvZmlsZUlkIiA6ICIzMzU3MWJiY2UyMDE0MTRiYmNkMDYyMjEyZTI4MjBlMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGFkb21JbmF0b3I0NzgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA3YjNjM2QyYzNmZTI1OWQ2OTIwN2ExNGNhNWNkOTk3MTNjNzA5NmJhMTIyYmI0MDMyNmYzNDg5ZTVkMGQ2YyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "gazer_1"
           ],
@@ -4711,18 +4729,18 @@
           "name": "§aHideyho",
           "skullOwner": "5c1f931b-b59f-3c50-9d69-307f379f0ee8",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMjk3MDkzNywKICAicHJvZmlsZUlkIiA6ICJmZDIwMGYwMDE4OTI0NzgxODI5OWIzZjE5Yzc4Y2E3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0dXNnIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM1MDRmMWYyMzI3YTUxMTBlNjQzYmI4NjY3MDgyNTEyODE1ZmE0MzRhMjllZDM3ZjRjYTgzYmIxNmQyZGI1MzMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-          "cap": 75,
+          "cap": 50,
           "mobs": [
             "hideyho_1"
           ],
           "bracketType": "CRITTERS",
-          "bracket": 3
+          "bracket": 4
         },
         {
           "name": "§aLitterbug",
           "skullOwner": "ae96c96a-6ac1-399d-b12a-1975c170716f",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMjk3NDYwNywKICAicHJvZmlsZUlkIiA6ICJjODVhZTlmOWJkNTU0YzFmYjk1ZTg3ZDI2Zjg2MGFmNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdGV2ZW4xNzUzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Q4NzhjNTc5NzcxYjgwMjQ3MDMwYzBmZWExMjIxMWYzZTAwNmEyZDllNjVkNGVkODk2YmE2ZTVhMWVkOTYxZGEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "litterbug_1"
           ],
@@ -4733,7 +4751,7 @@
           "name": "§aSolsnatcher",
           "skullOwner": "7b96e12a-c3d5-33d9-8fb4-2c051200a15f",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMzYxMDUzNiwKICAicHJvZmlsZUlkIiA6ICIxMTM0OTAxMTU3ZTE0Yzg0OTE1YTNjMGY3M2RmYzM0NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJab2xlZWV5IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE5NWQ4NThjYTk0NjM0ZTUxNWIxMDVkNWVlNDUyNjlmN2M0Njc1ZDg3N2IzMzhhYzVjMWMzODE1OGU1NDcwNTgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "solsnatcher_1"
           ],
@@ -4786,7 +4804,7 @@
           "name": "§aPolaris",
           "skullOwner": "a19fd47c-b2e0-35af-bd14-e5f67596a5cc",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMjk3Njc5OSwKICAicHJvZmlsZUlkIiA6ICIyZmI1ZGJhYTY2NTA0OGEyYjZhYzU5YWE2Nzk5MDYzNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJkcmFnbG9uZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQxNDU4ZGIyNzIxMGU4OTA1Nzk1YjBmMzM2ODAxNWNkMGYyN2Y2ODhmYjBhMTRmNThiN2E0NDcwNzlhZWQ4ZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "polaris_1"
           ],
@@ -4797,7 +4815,7 @@
           "name": "§aShuddersquid",
           "skullOwner": "24589b0f-9129-3db5-bc77-a75a2266ef83",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMzYwOTQwMiwKICAicHJvZmlsZUlkIiA6ICJjMWU1NzlmZjc0NjI0OTkzYTI5NTdlNjNjZGU5NDY1NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5lU2tpbl8xNiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81YTRkZmIwYjZjYTdlYTEyZWJmNDA2YzI5MTAxY2NlNjE4N2ZiOGZhZGZlNGU4MjY2NGEyMjVmNDU3NGUyOWU5IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-          "cap": 150,
+          "cap": 100,
           "mobs": [
             "shuddersquid_1"
           ],
@@ -4808,7 +4826,7 @@
           "name": "§aStrongarm",
           "skullOwner": "4e40eaa9-3b2d-32c0-b96d-272049986a1b",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjIzNDA2NzcwMywKICAicHJvZmlsZUlkIiA6ICIyNDY1ODI2NWVjMjg0NTY4YTg3MDJkOTVlYzdlYTc4MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcmdvc1oxMiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82Y2QyNjVjNGI5YTEzMjYyNTNlNjZiM2Y5Y2YxZTBiOGRlOGQwNzdlYjVjYmRhODc2NTRjNmRiYWM4NzVjOGRiIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-          "cap": 300,
+          "cap": 125,
           "mobs": [
             "strongarm_1"
           ],
@@ -4819,7 +4837,7 @@
           "name": "§aTepid",
           "skullOwner": "4b646d45-e8d5-364e-ae74-32dae6a0a5d8",
           "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgzMzYxMTM0OSwKICAicHJvZmlsZUlkIiA6ICI4MDQ2MzdjMTA1ZGY0MzM0ODE3YTNmMDcxMTMyOTYyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQcmluY2VDUiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85YTQyOTNmMmE4YTdhYWYyZmYwZmQ1ZTg4ZWYzZjUzNDlmZDY1OTQwMTVkNWY5NzU4NjJhMmE5YjU4NTZiMjVhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
-          "cap": 300,
+          "cap": 125,
           "mobs": [
             "tepid_1"
           ],

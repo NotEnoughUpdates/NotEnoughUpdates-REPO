@@ -39,24 +39,6 @@
     "special": "§c",
     "very special": "§c"
   },
-  "base_stats": {
-    "damage": 0,
-    "health": 100,
-    "defence": 0,
-    "effective_health": 100,
-    "strength": 0,
-    "damage_increase": 0,
-    "speed": 100,
-    "crit_chance": 30,
-    "crit_damage": 50,
-    "bonus_attack_speed": 0,
-    "intelligence": 0,
-    "sea_creature_chance": 20,
-    "magic_find": 10,
-    "pet_luck": 0,
-    "ferocity": 0,
-    "ability_damage": 0
-  },
   "slayer_cost": [
     2000,
     7500,
@@ -67,7 +49,7 @@
   "area_names": {
     "dynamic": "Private Island",
     "hub": "Hub",
-    "mining_1": "Gold Mine",
+    "mining_1": "Golemforge",
     "mining_2": "Deep Caverns",
     "mining_3": "Dwarven Mines",
     "combat_1": "Spider's Den",
@@ -165,7 +147,8 @@
       "RED_CLAW_ARTIFACT"
     ],
     "HUNTER_TALISMAN": [
-      "HUNTER_RING"
+      "HUNTER_RING",
+      "ETHOLOGIST_ARTIFACT"
     ],
     "ZOMBIE_RING": [
       "ZOMBIE_ARTIFACT"
@@ -849,9 +832,6 @@
     ],
     "PERSONAL_DELETOR_6000": [
       "PERSONAL_DELETOR_7000"
-    ],
-    "BAIT_RING": [
-      "SPIKED_ATROCITY"
     ],
     "MASTER_SKULL_TIER_1": [
       "MASTER_SKULL_TIER_2",
@@ -3219,6 +3199,10 @@
     "ARTIFACT_OF_COINS": [
       "RELIC_OF_COINS"
     ],
+    "EMERALD_TALISMAN": [
+      "EMERALD_RING",
+      "EMERALD_ARTIFACT"
+    ],
     "EMERALD_RING": [
       "EMERALD_ARTIFACT"
     ],
@@ -3231,6 +3215,10 @@
     ],
     "SCAVENGER_RING": [
       "SCAVENGER_ARTIFACT"
+    ],
+    "HASTE_TALISMAN": [
+      "HASTE_RING",
+      "HASTE_ARTIFACT"
     ],
     "HASTE_RING": [
       "HASTE_ARTIFACT"
@@ -4897,6 +4885,57 @@
       "CAKE_HAT_2026_PINK",
       "CAKE_HAT_2026_PURPLE",
       "CAKE_HAT_2026_RED"
+    ],
+    "HOTSPOT_TALISMAN": [
+      "HOTSPOT_RING",
+      "HOTSPOT_ARTIFACT"
+    ],
+    "HOTSPOT_RING": [
+      "HOTSPOT_ARTIFACT"
+    ],
+    "POWDER_OF_ONE": [
+      "POWDER_OF_THE_PEOPLE",
+      "POWDER_OF_THE_FEW",
+      "POWDER_OF_THE_MANY"
+    ],
+    "POWDER_OF_THE_PEOPLE": [
+      "POWDER_OF_THE_FEW",
+      "POWDER_OF_THE_MANY"
+    ],
+    "POWDER_OF_THE_FEW": [
+      "POWDER_OF_THE_MANY"
+    ],
+    "HUNTER_RING": [
+      "ETHOLOGIST_ARTIFACT"
+    ],
+    "SPIKED_TALISMAN": [
+      "SPIKED_RING",
+      "SPIKED_ATROCITY"
+    ],
+    "SPIKED_RING": [
+      "SPIKED_ATROCITY"
+    ],
+    "BAIT_TALISMAN": [
+      "BAIT_RING",
+      "BAIT_ARTIFACT"
+    ],
+    "BAIT_RING": [
+      "BAIT_ARTIFACT"
+    ],
+    "EXPERIENCE_RING": [
+      "EXPERIENCE_ARTIFACT"
+    ],
+    "POCKET_LIGHTNING_ROD": [
+      "EXPOSED_POCKET_LIGHTNING_ROD",
+      "WEATHERED_POCKET_LIGHTNING_ROD",
+      "OXIDIZED_POCKET_LIGHTNING_ROD"
+    ],
+    "EXPOSED_POCKET_LIGHTNING_ROD": [
+      "WEATHERED_POCKET_LIGHTNING_ROD",
+      "OXIDIZED_POCKET_LIGHTNING_ROD"
+    ],
+    "WEATHERED_POCKET_LIGHTNING_ROD": [
+      "OXIDIZED_POCKET_LIGHTNING_ROD"
     ]
   },
   "ignored_talisman": [
@@ -5202,7 +5241,6 @@
     "EMERALD_GENERATOR": 12,
     "ENDER_STONE_GENERATOR": 11,
     "ENDERMAN_GENERATOR": 11,
-    "FISHING_GENERATOR": 12,
     "FLOWER_GENERATOR": 12,
     "GHAST_GENERATOR": 12,
     "GLOWSTONE_GENERATOR": 12,
@@ -5244,7 +5282,13 @@
     "MYCELIUM_GENERATOR": 12,
     "INFERNO_GENERATOR": 11,
     "VAMPIRE_GENERATOR": 11,
-    "SUNFLOWER_GENERATOR": 12
+    "SUNFLOWER_GENERATOR": 12,
+    "SVEN_GENERATOR": 12,
+    "COD_GENERATOR": 12,
+    "PUFFERFISH_GENERATOR": 11,
+    "TROPICAL_FISH_GENERATOR": 11,
+    "SALMON_GENERATOR": 11,
+    "COPPER_GENERATOR": 11
   },
   "credits": {
     "itemid": "writable_book",
@@ -5283,19 +5327,5 @@
       "§aHelpers:",
       "§7 - §bmistercheezecake§7, §bseraid"
     ]
-  },
-  "minionXp": {
-    "1": 1,
-    "2": 1,
-    "3": 1,
-    "4": 1,
-    "5": 1,
-    "6": 1,
-    "7": 2,
-    "8": 3,
-    "9": 4,
-    "10": 6,
-    "11": 12,
-    "12": 24
   }
 }

@@ -1,15 +1,16 @@
 {
   "itemid": "minecraft:skull",
   "displayname": "§9Vargul (NPC)",
-  "nbttag": "{ExtraAttributes:{id:\"VARGUL_NPC\"},HideFlags:254,ItemModel:\"minecraft:zombie_head\",display:{Lore:[0:\"§7Only appears during §5Great Spook §7in October.\"],Name:\"§9Vargul (NPC)\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"VARGUL_NPC\"},HideFlags:254,ItemModel:\"minecraft:zombie_head\",display:{Lore:[0:\"§7Only appears during §5The Great Spook\",1:\"§7in §fOctober§7.\"],Name:\"§9Vargul (NPC)\"}}",
   "damage": 2,
   "lore": [
-    "§7Only appears during §5Great Spook §7in October."
+    "§7Only appears during §5The Great Spook",
+    "§7in §fOctober§7."
   ],
   "internalname": "VARGUL_NPC",
   "clickcommand": "",
   "crafttext": "",
-  "modver": "Firmament 3.7.1-dev+mc1.21.5+g19c6b28",
+  "modver": "Firmament 44.2.0-dev+mc26.2+gd594e7fb",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Vargul"
@@ -58,5 +59,9 @@
       ],
       "result": "SYPHON;5:1"
     }
-  ]
+  ],
+  "island": "hub",
+  "x": -118,
+  "y": 62,
+  "z": 103
 }

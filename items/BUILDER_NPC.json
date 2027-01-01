@@ -7,7 +7,7 @@
     ""
   ],
   "internalname": "BUILDER_NPC",
-  "clickcommand": "",
+  "clickcommand": "viewrecipe",
   "crafttext": "",
   "modver": "Firmament 43.0.0+mc1.21.10",
   "infoType": "WIKI_URL",
@@ -17,5 +17,14 @@
   "x": -9,
   "y": 71,
   "z": -62,
-  "island": "hub"
+  "island": "hub",
+  "recipes": [
+    {
+      "type": "npc_shop",
+      "cost": [
+        "SKYBLOCK_COIN:50"
+      ],
+      "result": "STONE_BRIDGE:1"
+    }
+  ]
 }

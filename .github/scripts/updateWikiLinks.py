@@ -3,12 +3,14 @@ import json
 import os
 import re
 import time
-from typing import Any
+from typing import Any, Optional
 from urllib.parse import quote
 
 import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
+
+from constants import userAgentHeaders
 
 # Constants
 batchSize = 50
@@ -18,13 +20,27 @@ apiUrl = "https://hypixelskyblock.minecraft.wiki/api.php"
 wikiUrlInfoType = "WIKI_URL"
 suffixesToRemove = [
     "(Monster)", "(NPC)", "(Rift NPC)", "(Boss)", "(Miniboss)", "(Sea Creature)", "(Animal)",
-    "(Mythological Creature)",
+    "(Mythological Creature)", "(Pest)",
 ]
 colourCodePattern = re.compile(r"§.")
 hoeTierPattern = re.compile(" Mk\\. I{1,3}$")
 minionLevelPattern = re.compile(r"Minion [IXVixv]+$")
 perfectArmorPattern = re.compile(r"Perfect (?:Helmet|Chestplate|Leggings|Boots) - Tier [A-Z]+")
 trophyPattern = re.compile("(?:[Ff](?:ish|rog)|Hopper|Jumper) (?:Diamond|Gold|Silver|Bronze)$")
+
+# Items whose page can't be found from their name, e.g. because the name leads to a disambiguation page
+pageOverrides = {
+    "BAT_CATACOMBS_CREATURE": "Bat (Catacombs)",
+    "BAT_CREATURE": "Bat (Private Island)",
+    "BINGO_CARD": "Bingo Card (Item)",
+    "DESK": "Desk (furniture)",
+    "FOLLOWER_SOUL_MINIBOSS": "Sven Packmaster#Minibosses",
+    "MOLE_RIFT_NPC": "Mole (NPC)",
+    "PRIMAL_SOUL_MINIBOSS": "Sven Packmaster#Minibosses",
+    "SKYBLOCK_SILVERFISH": "Infested House",
+    "SLIME_MONSTER": "Slime (Private Island)",
+    "UNDEAD_MONSTER": "Undead (Watcher)",
+}
 
 # Config
 recheckAllLinks = os.environ.get("SHOULD_RECHECK_ALL", "false") == "true"
@@ -33,8 +49,8 @@ recheckAllLinks = os.environ.get("SHOULD_RECHECK_ALL", "false") == "true"
 class ItemFile:
     name: str
     data: dict[str, Any]
-    candidate: dict[str, str | None]
-    page: dict[str, str | None]
+    candidates: list[str]
+    page: Optional[str]
 
     def __init__(self, path: str):
         self._path = path
@@ -58,9 +74,7 @@ class WikiLinkUpdater:
         allowed_methods={"GET", "POST"},
     )
     session.mount("https://", HTTPAdapter(max_retries=retries))
-    session.headers.update({
-        "user-agent": "NotEnoughUpdates-Repo-CI/1.0 (+https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO)",
-    })
+    session.headers.update(userAgentHeaders)
 
     attemptedLinks = {}
     modifiedCount = 0
@@ -70,14 +84,20 @@ class WikiLinkUpdater:
         self.files = [f for f in files if self.shouldProcess(f)]
 
     def shouldProcess(self, file: ItemFile) -> bool:
-        if file.name.startswith("ATTRIBUTE_"):
-            return False
-
         if "vanilla" in file.data:
             return False
 
         if file.data["itemid"] == "minecraft:potion":
             return False
+
+        if "FACTION_RABBIT" in file.data["internalname"]:
+            return False
+
+        if file.data["internalname"].startswith("ULTIMATE_WISDOM;"):
+            return False
+
+        if file.data["internalname"] in pageOverrides:
+            return True
 
         existingInfo = file.data.get("info", [])
         validLinks = [
@@ -90,7 +110,14 @@ class WikiLinkUpdater:
 
     def prepareWikiLinks(self) -> None:
         for file in self.files:
+            if override := pageOverrides.get(file.data["internalname"]):
+                file.page = override
+                continue
+
             formattedName = self.formatNameForSearch(file.data)
+            if self.stripColor(file.data["displayname"]).strip() == "Enchanted Book":
+                # Prefer the enchantment's own page when the bare name is taken, e.g. "Experience (Enchantment)"
+                file.candidates.append(f"{formattedName} (Enchantment)")
             file.candidates.append(formattedName)
 
     def fetchWikiLinks(self):
@@ -102,6 +129,7 @@ class WikiLinkUpdater:
                     candidate_to_files[candidate] = []
                 candidate_to_files[candidate].append(file)
         candidates = list(candidate_to_files.keys())
+        found: set[str] = set()
 
         for batch in itertools.batched(candidates, batchSize):
             print(f"\rFetching wiki pages... {done}/{len(candidates)}", end="", flush=True)
@@ -113,6 +141,8 @@ class WikiLinkUpdater:
                     "format": "json",
                     "titles": "|".join(batch),
                     # "redirects": 1,
+                    "prop": "pageprops",
+                    "ppprop": "disambiguation",
                     "formatversion": 2,
                 }
             )
@@ -123,36 +153,29 @@ class WikiLinkUpdater:
                 continue
 
             payload = response.json()
-            for page in payload["query"]["pages"]:
-                if page.get("missing"):
-                    continue
-
-                matches = {}
-                candidate = page["title"]
-                if files := candidate_to_files.get(candidate):
-                    for file in files:
-                        matches[file] = candidate
-                else:
-                    for transformation in payload["query"].get("normalized", []):
-                        candidate = transformation["from"]
-                        if files := candidate_to_files.get(candidate):
-                            for file in files:
-                                matches[file] = candidate
-
-                for file, candidate in matches.items():
-                    if not file.page:
-                        file.page = candidate
+            normalized = {n["from"]: n["to"] for n in payload["query"].get("normalized", [])}
+            existingTitles = {
+                page["title"] for page in payload["query"]["pages"]
+                if not page.get("missing") and not page.get("invalid")
+                and "disambiguation" not in page.get("pageprops", {})
+            }
+            for candidate in batch:
+                if normalized.get(candidate, candidate) in existingTitles:
+                    found.add(candidate)
 
             done += batchSize
             time.sleep(0.1)
 
         print()
 
+        # Use the first candidate that exists, in the order they were added
+        for file in self.files:
+            if not file.page:
+                file.page = next((c for c in file.candidates if c in found), None)
+
     def processItemFiles(self) -> None:
         for file in self.files:
             print(f"Processing {file.name}...")
-
-            formattedName = self.formatNameForSearch(file.data)
 
             fileModified = False
 
@@ -161,7 +184,7 @@ class WikiLinkUpdater:
                     file.data["infoType"] = wikiUrlInfoType
                     fileModified = True
             else:
-                print(f"Neither page exists for {file.name}, {formattedName}")
+                print(f"No page exists for {file.name}, {file.candidates}")
 
             wikiLink = self.getUrl(file.page)
 
@@ -192,14 +215,13 @@ class WikiLinkUpdater:
         itemId = data["internalname"]
         name = cls.stripColor(data["displayname"])
         name = name.strip()
-        if "[Lvl {LVL}] " in name:
-            name = name.replace("[Lvl {LVL}] ", "") + " Pet"
+        if name.startswith("[Lvl "):
+            name = name.split("] ", 1)[1] + " Pet"
 
         for suffix in suffixesToRemove:
             if name.endswith(suffix):
                 name = name.removesuffix(suffix).strip()
                 break
-        name = cls.capitalizeWords(name)
 
         if name == "Enchanted Book":
             for line in data["lore"]:
@@ -221,7 +243,8 @@ class WikiLinkUpdater:
         if " Balloon Hat " in name:
             return " ".join(name.split(" ")[1:])
 
-        if ("_GENERATOR_" in itemId and minionLevelPattern.search(name)) or " Rune " in name or trophyPattern.search(name):
+        if ("_GENERATOR_" in itemId and minionLevelPattern.search(name)) or " Rune " in name or trophyPattern.search(
+                name):
             return " ".join(name.split(" ")[:-1])
 
         if name.endswith("Minion Xii Upgrade Stone"):
@@ -237,11 +260,7 @@ class WikiLinkUpdater:
         return colourCodePattern.sub("", string)
 
     @staticmethod
-    def capitalizeWords(string: str) -> str:
-        return "".join(word.capitalize() for word in re.split(r"([ _-])", string) if word not in ["of", "the", "to"])
-
-    @staticmethod
-    def getUrl(page: str | None) -> str | None:
+    def getUrl(page: Optional[str]) -> Optional[str]:
         if not page:
             return None
         return urlPrefix + quote(page.replace(" ", "_"), safe='"#()+,/:')
