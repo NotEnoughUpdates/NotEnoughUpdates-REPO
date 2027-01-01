@@ -17,9 +17,30 @@
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
   "info": [],
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD","CHEAP_COFFEE","BLACK_COFFEE","DECENT_COFFEE"],
-    "ingredient":"COCOA"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "COCOA",
+      "output": "POTION_ADRENALINE;1"
+    },
+    {
+      "type": "brewing",
+      "base": "CHEAP_COFFEE",
+      "ingredient": "COCOA",
+      "output": "POTION_ADRENALINE;1"
+    },
+    {
+      "type": "brewing",
+      "base": "BLACK_COFFEE",
+      "ingredient": "COCOA",
+      "output": "POTION_ADRENALINE;1"
+    },
+    {
+      "type": "brewing",
+      "base": "DECENT_COFFEE",
+      "ingredient": "COCOA",
+      "output": "POTION_ADRENALINE;1"
+    }
+  ]
 }

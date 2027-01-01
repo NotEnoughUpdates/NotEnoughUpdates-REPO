@@ -16,9 +16,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-    "ingredient":"INK_SACK"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "INK_SACK",
+      "output": "POTION_BLINDNESS;1"
+    }
+  ]
 }

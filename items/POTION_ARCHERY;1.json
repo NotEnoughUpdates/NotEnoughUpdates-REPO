@@ -15,9 +15,18 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD","TUTTI_FRUTTI_POISON"],
-    "ingredient":"FEATHER"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "FEATHER",
+      "output": "POTION_ARCHERY;1"
+    },
+    {
+      "type": "brewing",
+      "base": "TUTTI_FRUTTI_POISON",
+      "ingredient": "FEATHER",
+      "output": "POTION_ARCHERY;1"
+    }
+  ]
 }

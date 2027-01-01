@@ -15,9 +15,18 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD","SCARLETON_PREMIUM"],
-    "ingredient":"NETHERRACK"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "NETHERRACK",
+      "output": "POTION_WOUNDED;1"
+    },
+    {
+      "type": "brewing",
+      "base": "SCARLETON_PREMIUM",
+      "ingredient": "NETHERRACK",
+      "output": "POTION_WOUNDED;1"
+    }
+  ]
 }

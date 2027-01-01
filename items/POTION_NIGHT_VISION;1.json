@@ -15,9 +15,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-  "ingredient":"GOLDEN_CARROT"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "GOLDEN_CARROT",
+      "output": "POTION_NIGHT_VISION;1"
+    }
+  ]
 }

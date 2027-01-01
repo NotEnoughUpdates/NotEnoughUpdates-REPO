@@ -17,9 +17,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-    "ingredient":"SAND-1"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "SAND-1",
+      "output": "POTION_BURNING;1"
+    }
+  ]
 }

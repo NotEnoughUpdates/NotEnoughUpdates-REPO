@@ -16,9 +16,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-  "ingredient":"RAW_FISH-1"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "RAW_FISH-1",
+      "output": "POTION_DODGE;1"
+    }
+  ]
 }

@@ -15,9 +15,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-  "ingredient":"SPIDER_EYE"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "SPIDER_EYE",
+      "output": "POTION_POISON;1"
+    }
+  ]
 }

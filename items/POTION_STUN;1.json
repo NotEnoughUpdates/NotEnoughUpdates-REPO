@@ -18,9 +18,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-    "ingredient":"OBSIDIAN"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "OBSIDIAN",
+      "output": "POTION_STUN;1"
+    }
+  ]
 }

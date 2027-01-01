@@ -16,9 +16,12 @@
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
   "info": [],
-    "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_SPEED;2"],
-    "ingredient":"FERMENTED_SPIDER_EYE"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_SPEED;2",
+      "ingredient": "FERMENTED_SPIDER_EYE",
+      "output": "POTION_SLOWNESS;2"
+    }
+  ]
 }

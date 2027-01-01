@@ -15,9 +15,18 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD","BITTER_ICE_TEA"],
-  "ingredient":"ENCHANTED_MUTTON"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_MUTTON",
+      "output": "POTION_MANA;3"
+    },
+    {
+      "type": "brewing",
+      "base": "BITTER_ICE_TEA",
+      "ingredient": "ENCHANTED_MUTTON",
+      "output": "POTION_MANA;3"
+    }
+  ]
 }

@@ -16,9 +16,24 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD","PULPOUS_ORANGE_JUICE","BITTER_ICE_TEA"],
-    "ingredient":"FOUL_FLESH"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "FOUL_FLESH",
+      "output": "POTION_STAMINA;1"
+    },
+    {
+      "type": "brewing",
+      "base": "PULPOUS_ORANGE_JUICE",
+      "ingredient": "FOUL_FLESH",
+      "output": "POTION_STAMINA;1"
+    },
+    {
+      "type": "brewing",
+      "base": "BITTER_ICE_TEA",
+      "ingredient": "FOUL_FLESH",
+      "output": "POTION_STAMINA;1"
+    }
+  ]
 }

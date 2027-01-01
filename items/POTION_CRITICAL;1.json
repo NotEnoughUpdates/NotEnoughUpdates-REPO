@@ -17,9 +17,12 @@
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
   "info": [],
-    "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-  "ingredient":"FLINT"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "FLINT",
+      "output": "POTION_CRITICAL;1"
+    }
+  ]
 }

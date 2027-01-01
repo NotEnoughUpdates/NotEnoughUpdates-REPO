@@ -16,9 +16,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-    "ingredient":"ENCHANTED_RAW_FISH-3"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_RAW_FISH-3",
+      "output": "POTION_WATER_BREATHING;3"
+    }
+  ]
 }

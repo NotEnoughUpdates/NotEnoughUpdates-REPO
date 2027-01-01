@@ -16,9 +16,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_NIGHT_VISION;1"],
-  "ingredient":"FERMENTED_SPIDER_EYE"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_NIGHT_VISION;1",
+      "ingredient": "FERMENTED_SPIDER_EYE",
+      "output": "POTION_INVISIBILITY;1"
+    }
+  ]
 }

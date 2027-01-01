@@ -15,9 +15,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_HEALING;7"],
-  "ingredient":"FERMENTED_SPIDER_EYE"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_HEALING;7",
+      "ingredient": "FERMENTED_SPIDER_EYE",
+      "output": "POTION_DAMAGE;7"
+    }
+  ]
 }

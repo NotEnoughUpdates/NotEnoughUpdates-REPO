@@ -15,9 +15,18 @@
   "clickcommand": "",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD","DR_PAPER"],
-    "ingredient":"ENCHANTED_GOLD"
-  }] 
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_GOLD",
+      "output": "POTION_ABSORPTION;3"
+    },
+    {
+      "type": "brewing",
+      "base": "DR_PAPER",
+      "ingredient": "ENCHANTED_GOLD",
+      "output": "POTION_ABSORPTION;3"
+    }
+  ]
 }

@@ -18,9 +18,12 @@
   "info": [
     "viewpotion"
   ],
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_SPEED;8"],
-    "ingredient":"FERMENTED_SPIDER_EYE"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_SPEED;8",
+      "ingredient": "FERMENTED_SPIDER_EYE",
+      "output": "POTION_SLOWNESS;8"
+    }
+  ]
 }

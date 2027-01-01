@@ -15,9 +15,12 @@
   "clickcommand": "viewpotion",
   "modver": "",
   "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-  "ingredient":"INK_SACK-4"
-  }]
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "INK_SACK-4",
+      "output": "POTION_EXPERIENCE;1"
+    }
+  ]
 }

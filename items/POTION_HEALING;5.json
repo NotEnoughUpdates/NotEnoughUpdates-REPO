@@ -12,15 +12,16 @@
   ],
   "internalname": "POTION_HEALING;5",
   "clickcommand": "viewpotion",
-  "modver": "",
-  "infoType": "",
-  "recipies": [{
-    "type":"brewing",
-    "bases":["POTION_AWKWARD"],
-  "ingredient":"ENCHANTED_GLISTERING_MELON"
-  }],
-  "crafttext": "",
   "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
   "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_GLISTERING_MELON",
+      "output": "POTION_HEALING;5"
+    }
+  ],
+  "crafttext": "",
   "info": []
 }
