@@ -84,9 +84,6 @@ class WikiLinkUpdater:
         self.files = [f for f in files if self.shouldProcess(f)]
 
     def shouldProcess(self, file: ItemFile) -> bool:
-        if "vanilla" in file.data:
-            return False
-
         if file.data["itemid"] == "minecraft:potion":
             return False
 
