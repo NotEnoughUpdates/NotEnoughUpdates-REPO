@@ -11,8 +11,28 @@
     "§9§lRARE"
   ],
   "internalname": "POTION_ABSORPTION;5",
-  "crafttext": "",
+  "crafttext": "Requires: Gold Ingot VI",
   "clickcommand": "viewpotion",
   "modver": "",
-  "infoType": ""
+  "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_GOLD_BLOCK",
+      "output": "POTION_ABSORPTION;5"
+    },
+    {
+      "type": "brewing",
+      "base": "DR_PAPER",
+      "ingredient": "ENCHANTED_GOLD_BLOCK",
+      "output": "POTION_ABSORPTION;5"
+    },
+    {
+      "type": "brewing",
+      "base": "PULPOUS_ORANGE_JUICE",
+      "ingredient": "ENCHANTED_GOLD_BLOCK",
+      "output": "POTION_ABSORPTION;5"
+    }
+  ]
 }

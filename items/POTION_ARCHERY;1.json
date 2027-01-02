@@ -11,8 +11,22 @@
     "§f§lCOMMON"
   ],
   "internalname": "POTION_ARCHERY;1",
-  "crafttext": "",
+  "crafttext": "Requires: Feather III",
   "clickcommand": "viewpotion",
   "modver": "",
-  "infoType": ""
+  "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "FEATHER",
+      "output": "POTION_ARCHERY;1"
+    },
+    {
+      "type": "brewing",
+      "base": "TUTTI_FRUTTI_POISON",
+      "ingredient": "FEATHER",
+      "output": "POTION_ARCHERY;1"
+    }
+  ]
 }

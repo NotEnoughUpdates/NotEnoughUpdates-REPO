@@ -12,8 +12,34 @@
   ],
   "internalname": "POTION_RESISTANCE;3",
   "clickcommand": "viewpotion",
-  "crafttext": "",
+  "crafttext": "Requires: Cactus III",
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_CACTUS_GREEN",
+      "output": "POTION_RESISTANCE;3"
+    },
+    {
+      "type": "brewing",
+      "base": "TEPID_GREEN_TEA",
+      "ingredient": "ENCHANTED_CACTUS_GREEN",
+      "output": "POTION_RESISTANCE;3"
+    },
+    {
+      "type": "brewing",
+      "base": "RED_THORNLEAF_TEA",
+      "ingredient": "ENCHANTED_CACTUS_GREEN",
+      "output": "POTION_RESISTANCE;3"
+    },
+    {
+      "type": "brewing",
+      "base": "SLAYER_ENERGY_DRINK",
+      "ingredient": "ENCHANTED_CACTUS_GREEN",
+      "output": "POTION_RESISTANCE;3"
+    }
+  ]
 }

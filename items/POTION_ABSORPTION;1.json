@@ -12,8 +12,28 @@
   ],
   "internalname": "POTION_ABSORPTION;1",
   "clickcommand": "viewpotion",
-  "crafttext": "",
+  "crafttext": "Requires: Gold Ingot VI",
   "modver": "Firmament 44.3.0-dev+mc26.2+g8dd91b6e",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "GOLD_INGOT",
+      "output": "POTION_ABSORPTION;1"
+    },
+    {
+      "type": "brewing",
+      "base": "DR_PAPER",
+      "ingredient": "GOLD_INGOT",
+      "output": "POTION_ABSORPTION;1"
+    },
+    {
+      "type": "brewing",
+      "base": "PULPOUS_ORANGE_JUICE",
+      "ingredient": "GOLD_INGOT",
+      "output": "POTION_ABSORPTION;1"
+    }
+  ]
 }

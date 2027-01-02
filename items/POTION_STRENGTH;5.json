@@ -15,5 +15,19 @@
   "crafttext": "",
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_BLAZE_ROD",
+      "output": "POTION_STRENGTH;5"
+    },
+    {
+      "type": "brewing",
+      "base": "KNOCKOFF_COLA",
+      "ingredient": "ENCHANTED_BLAZE_ROD",
+      "output": "POTION_STRENGTH;5"
+    }
+  ]
 }

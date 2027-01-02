@@ -15,5 +15,19 @@
   "crafttext": "",
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "BLAZE_POWDER",
+      "output": "POTION_STRENGTH;1"
+    },
+    {
+      "type": "brewing",
+      "base": "KNOCKOFF_COLA",
+      "ingredient": "BLAZE_POWDER",
+      "output": "POTION_STRENGTH;1"
+    }
+  ]
 }

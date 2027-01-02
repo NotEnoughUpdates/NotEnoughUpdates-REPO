@@ -11,8 +11,22 @@
     "§f§lCOMMON"
   ],
   "internalname": "POTION_WOUNDED;1",
-  "crafttext": "",
+  "crafttext": "Requires: Netherrack II",
   "clickcommand": "viewpotion",
   "modver": "",
-  "infoType": ""
+  "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "NETHERRACK",
+      "output": "POTION_WOUNDED;1"
+    },
+    {
+      "type": "brewing",
+      "base": "SCARLETON_PREMIUM",
+      "ingredient": "NETHERRACK",
+      "output": "POTION_WOUNDED;1"
+    }
+  ]
 }

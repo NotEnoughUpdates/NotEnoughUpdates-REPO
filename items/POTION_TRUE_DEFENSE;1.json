@@ -12,8 +12,16 @@
   ],
   "internalname": "POTION_TRUE_DEFENSE;1",
   "clickcommand": "viewpotion",
-  "crafttext": "",
   "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
   "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "TRUE_ESSENCE",
+      "output": "POTION_TRUE_DEFENSE;1"
+    }
+  ],
+  "crafttext": "",
   "info": []
 }

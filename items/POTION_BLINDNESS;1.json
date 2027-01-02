@@ -12,8 +12,16 @@
     "§f§lCOMMON"
   ],
   "internalname": "POTION_BLINDNESS;1",
-  "crafttext": "",
+  "crafttext": "Requires: Ink Sac VI",
   "clickcommand": "viewpotion",
   "modver": "",
-  "infoType": ""
+  "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "INK_SACK",
+      "output": "POTION_BLINDNESS;1"
+    }
+  ]
 }

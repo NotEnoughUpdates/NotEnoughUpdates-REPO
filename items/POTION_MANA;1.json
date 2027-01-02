@@ -11,8 +11,22 @@
     "§f§lCOMMON"
   ],
   "internalname": "POTION_MANA;1",
-  "crafttext": "",
+  "crafttext": "Requires: Raw Mutton IV",
   "clickcommand": "viewpotion",
   "modver": "",
-  "infoType": ""
+  "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "MUTTON",
+      "output": "POTION_MANA;1"
+    },
+    {
+      "type": "brewing",
+      "base": "BITTER_ICE_TEA",
+      "ingredient": "MUTTON",
+      "output": "POTION_MANA;1"
+    }
+  ]
 }

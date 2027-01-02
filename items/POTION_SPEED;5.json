@@ -15,5 +15,31 @@
   "crafttext": "",
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_SUGAR_CANE",
+      "output": "POTION_SPEED;5"
+    },
+    {
+      "type": "brewing",
+      "base": "CHEAP_COFFEE",
+      "ingredient": "ENCHANTED_SUGAR_CANE",
+      "output": "POTION_SPEED;5"
+    },
+    {
+      "type": "brewing",
+      "base": "DECENT_COFFEE",
+      "ingredient": "ENCHANTED_SUGAR_CANE",
+      "output": "POTION_SPEED;5"
+    },
+    {
+      "type": "brewing",
+      "base": "BLACK_COFFEE",
+      "ingredient": "ENCHANTED_SUGAR_CANE",
+      "output": "POTION_SPEED;5"
+    }
+  ]
 }

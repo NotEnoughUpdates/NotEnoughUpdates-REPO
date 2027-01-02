@@ -12,8 +12,16 @@
   ],
   "internalname": "POTION_HASTE;1",
   "clickcommand": "viewpotion",
-  "crafttext": "",
+  "crafttext": "Requires: Coal III",
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "COAL",
+      "output": "POTION_HASTE;1"
+    }
+  ]
 }

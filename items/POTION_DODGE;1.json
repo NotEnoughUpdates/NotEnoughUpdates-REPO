@@ -12,8 +12,16 @@
     "§f§lCOMMON"
   ],
   "internalname": "POTION_DODGE;1",
-  "crafttext": "",
+  "crafttext": "Requires: Raw Salmon II",
   "clickcommand": "viewpotion",
   "modver": "",
-  "infoType": ""
+  "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "RAW_FISH-1",
+      "output": "POTION_DODGE;1"
+    }
+  ]
 }

@@ -13,8 +13,34 @@
   ],
   "internalname": "POTION_RABBIT;1",
   "clickcommand": "viewpotion",
-  "crafttext": "",
+  "crafttext": "Requires: Raw Rabbit III",
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "RABBIT",
+      "output": "POTION_RABBIT;1"
+    },
+    {
+      "type": "brewing",
+      "base": "CHEAP_COFFEE",
+      "ingredient": "RABBIT",
+      "output": "POTION_RABBIT;1"
+    },
+    {
+      "type": "brewing",
+      "base": "DECENT_COFFEE",
+      "ingredient": "RABBIT",
+      "output": "POTION_RABBIT;1"
+    },
+    {
+      "type": "brewing",
+      "base": "BLACK_COFFEE",
+      "ingredient": "RABBIT",
+      "output": "POTION_RABBIT;1"
+    }
+  ]
 }

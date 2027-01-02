@@ -12,8 +12,16 @@
   ],
   "internalname": "POTION_COLD_RESISTANCE;1",
   "clickcommand": "viewpotion",
-  "crafttext": "",
+  "crafttext": "Requires: Glacite II",
   "modver": "Firmament 44.3.0-dev+mc26.2+g3fba44e7",
   "infoType": "",
-  "info": []
+  "info": [],
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_GLACITE",
+      "output": "POTION_COLD_RESISTANCE;1"
+    }
+  ]
 }

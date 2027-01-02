@@ -11,8 +11,22 @@
     "§9§lRARE"
   ],
   "internalname": "POTION_MANA;5",
-  "crafttext": "",
+  "crafttext": "Requires: Raw Mutton IV",
   "clickcommand": "viewpotion",
   "modver": "",
-  "infoType": ""
+  "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "ENCHANTED_COOKED_MUTTON",
+      "output": "POTION_MANA;5"
+    },
+    {
+      "type": "brewing",
+      "base": "BITTER_ICE_TEA",
+      "ingredient": "ENCHANTED_COOKED_MUTTON",
+      "output": "POTION_MANA;5"
+    }
+  ]
 }

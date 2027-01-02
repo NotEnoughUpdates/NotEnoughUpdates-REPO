@@ -12,8 +12,22 @@
   ],
   "internalname": "POTION_HEALING;1",
   "clickcommand": "viewpotion",
-  "crafttext": "",
   "modver": "Firmament 44.2.0-dev+mc26.1.2+g00fd3323",
   "infoType": "",
+  "recipes": [
+    {
+      "type": "brewing",
+      "base": "POTION_AWKWARD",
+      "ingredient": "SPECKLED_MELON",
+      "output": "POTION_HEALING;1"
+    },
+    {
+      "type": "brewing",
+      "base": "PULPOUS_ORANGE_JUICE",
+      "ingredient": "SPECKLED_MELON",
+      "output": "POTION_HEALING;1"
+    }
+  ],
+  "crafttext": "",
   "info": []
 }
